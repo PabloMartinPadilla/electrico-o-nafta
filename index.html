@@ -68,6 +68,7 @@ body:not(.conVidrio):not(.simple) #vista{visibility:hidden}
 .dos input{position:absolute;inset:0;opacity:0;cursor:pointer;margin:0}
 .dos label:has(:checked){background:var(--claro);color:#0b0b0e}
 .dos label:has(:focus-visible){outline:2px solid #b9abff;outline-offset:2px}
+.dos label:has(:disabled){opacity:.38;cursor:not-allowed}.dos input:disabled{cursor:not-allowed}
 .esc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
 .esc button,.pares button{display:block;min-height:64px;text-align:left;padding:12px 14px;border:0;border-radius:12px;background:#ffffff0a;box-shadow:inset 0 0 0 1px #ffffff17;color:#b4b4bd;font-size:14px;line-height:1.35;transition:background .25s,box-shadow .25s,transform .25s}
 .esc button:hover,.pares button:hover{background:#ffffff14;transform:translateY(-2px)}

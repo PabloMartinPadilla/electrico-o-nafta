@@ -10,8 +10,11 @@ const QUIEN = { ev: 'Eléctrico', na: 'Nafta' };
 
 /* ---------- estado ---------- */
 const buscar = (k, id) => AUTOS[k].find(a => a.id === id);
-const datosDe = (k, id) => { const a = buscar(k, id); return { id, nombre: a.nombre, precio0: a.precio, ciudad: a.ciudad, ruta: a.ruta, kwh: a.kwh || 0, cubierta: a.cubierta }; };
-const autoInicial = (k, id) => ({ ...datosDe(k, id), usado: false, edad: 3, kmPrevios: null, precio: null,
+const datosDe = (k, id) => { const a = buscar(k, id); return { id, nombre: a.nombre, precio0: a.precio, ciudad: a.ciudad, ruta: a.ruta, kwh: a.kwh || 0, cubierta: a.cubierta, usados: a.usados || null }; };
+// Un auto que ya no se vende 0 km va siempre como usado, y solo de los años que tienen precio
+const edades = a => a.usados ? [ANIO_HOY - a.usados[a.usados.length - 1][0], ANIO_HOY - a.usados[0][0]] : [1, 15];
+const ajustarEdad = a => { if (a.usados) { const [mi, ma] = edades(a); a.usado = true; a.edad = Math.min(ma, Math.max(mi, a.edad)); } return a; };
+const autoInicial = (k, id) => ajustarEdad({ ...datosDe(k, id), usado: false, edad: 3, kmPrevios: null, precio: null,
   pago: 'contado', entrega: 20, entregaPlata: null, entregaMon: 'USD', moneda: 'USD', plazo: 60, tasa: G.tasas[k].USD, gastos: 3.05, vida: 0.1,
   seguro: null, patente: null, mantenimiento: null, reventa: null, gastosCompra: null });
 const inicial = () => ({ ver: 'USD', vista: 'sin', ...BASE, ev: autoInicial('ev', PARES[0].ev), na: autoInicial('na', PARES[0].na) });
@@ -19,7 +22,7 @@ let S = inicial();
 const tasaDe = (k, a) => (a.usado ? G.usado.tasas : G.tasas[k])[a.moneda];
 // Al cambiar de auto se conserva cómo se paga, y lo cargado a mano para el auto anterior vuelve a automático
 const conAuto = (k, a, id, usado = a.usado) => { const n = { ...a, usado, precio: null, kmPrevios: null, seguro: null, patente: null, mantenimiento: null, reventa: null, gastosCompra: null };
-  if (id === 'otro') Object.assign(n, { id, nombre: '', precio: precioDe(k, a, G) }); else Object.assign(n, datosDe(k, id));
+  if (id === 'otro') Object.assign(n, { id, nombre: '', precio: precioDe(k, a, G), usados: null }); else ajustarEdad(Object.assign(n, datosDe(k, id)));
   return conTasa(k, a, n); };
 const conTasa = (k, antes, n) => { if (antes.tasa === tasaDe(k, antes)) n.tasa = tasaDe(k, n); return n; };
 const conPar = (e, p) => ({ ...e, ev: conAuto('ev', e.ev, p.ev, false), na: conAuto('na', e.na, p.na, false) });
@@ -46,6 +49,7 @@ function restaurar(d) {
   document.querySelectorAll('input[type=number][data-r]').forEach(i => { const p = i.dataset.r.split('.'), u = p.pop(), o = p.length ? t[p[0]] : t;
     const [mi, ma] = i.dataset.inv ? [alReves(+i.max), alReves(+i.min)] : [+i.min, +i.max];
     if (typeof o[u] === 'number') { o[u] = isFinite(o[u]) ? Math.min(ma, Math.max(mi, o[u])) : mi; if (/anios|plazo|bateriaAnio|edad/.test(u)) o[u] = Math.round(o[u]); } });
+  for (const k of ['ev', 'na']) { r[k].usados = buscar(k, r[k].id)?.usados || null; ajustarEdad(r[k]); }
   if (r.casa + r.lenta + r.rapida !== 100) Object.assign(r, { casa: BASE.casa, lenta: BASE.lenta, rapida: BASE.rapida });
   return r;
 }
@@ -146,10 +150,12 @@ function pintarAuto(k) {
   const a = S[k], x = R[k], otro = a.id === 'otro', cat = buscar(k, a.id), P = $('auto_' + k);
   $('nom_' + k).textContent = otro ? nombreDe(k) : a.nombre;
   $(a.usado ? k + '_esUsado' : k + '_nuevo').checked = true;
+  $(k + '_nuevo').disabled = !!a.usados; [$(k + '_edad').min, $(k + '_edad').max] = edades(a);
   P.querySelectorAll('.siUsado').forEach(d => d.hidden = !a.usado);
   $('cn_' + k).hidden = !otro; if ($(k + '_nombre') !== document.activeElement) $(k + '_nombre').value = a.nombre;
   const sug = otro ? null : precioDe(k, { ...a, precio: null }, G), viejo = a.usado && a.kmPrevios == null ? ` Los km son un supuesto: ${num(G.usado.kmAnio)} por año.` : '';
-  let t = otro ? 'Poné el precio que te piden y el consumo.' : a.precio != null ? (a.usado ? `Precio que pusiste vos. Lo esperable para esa edad es ${usd(sug)}.` : `Precio que pusiste vos. El de lista es ${usd(sug)}.`)
+  let t = otro ? 'Poné el precio que te piden y el consumo.' : a.precio != null ? (a.usado ? `Precio que pusiste vos. ${a.usados ? `Los avisos de ${ANIO_HOY - a.edad} andan en` : 'Lo esperable para esa edad es'} ${usd(sug)}.` : `Precio que pusiste vos. El de lista es ${usd(sug)}.`)
+    : a.usados ? `Ya no se vende 0 km. ${a.usados.some(x => x[0] === ANIO_HOY - a.edad) ? `Es lo que piden por un ${ANIO_HOY - a.edad} en los avisos` : `No hay avisos de un ${ANIO_HOY - a.edad}: lo calculamos con los años vecinos`}. Poné el del que estés mirando.`
     : a.usado ? `Precio estimado por la edad: 0 km sale ${usd(a.precio0)}. Poné el del aviso que estés mirando.` : 'Precio de lista.';
   if (k === 'ev') t += ` Con la batería llena hace unos ${num(Math.round(x.autonomia / 10) * 10)} km.`;
   else if (cat?.hibrido) t += ' Es híbrido: se carga solo, con nafta.';
@@ -320,7 +326,7 @@ function trae() {
     return `<div style="--c:${COL[k]}"><p class="cual">${esc(nombreDe(k))}</p>${l.length ? `<ul>${l.map(t => `<li>${t}</li>`).join('')}</ul>` : '<p class="nota">Con estos datos no encontramos algo en lo que le gane al otro.</p>'}</div>`; }).join('');
   const fila = (t, f) => `<tr><th scope="row">${t}</th>${['ev', 'na'].map(k => `<td>${f(E[k], k)}</td>`).join('')}</tr>`;
   const sd = '<span class="sd">Sin dato</span>', si = c => x => !x.eq ? sd : x.eq.s.includes(c) ? 'Sí' : '<span class="sd">No figura</span>';
-  const nc = x => { const n = x.nc; if (!n) return '<span class="sd">Sin prueba</span>';
+  const nc = x => { const n = x.nc; if (!n) return `<span class="sd">${x.usados ? 'Sin dato' : 'Sin prueba'}</span>`;
     const dif = n.n != null && x.eq && n.n !== x.eq.a ? ` Probaron uno con ${n.n} airbags y este trae ${x.eq.a}.` : '', viejo = n.o === 'L' && n.a < 2020 ? ' Prueba vieja, menos exigente.' : '', eu = n.o === 'E' ? ' El de acá puede venir distinto.' : '';
     return `${estrellas(n.e[0])}${n.e.length > 1 ? `<small>Adultos ${n.e[0]}, niños ${n.e[1]}</small>` : ''}<small><a href="${esc(n.u)}" target="_blank" rel="noopener">${ORG[n.o]}, ${n.a}</a>.${eu}${n.t ? ' ' + esc(n.t) : ''}${dif}${viejo}</small>`; };
   const g = t => `<tr class="gr"><th colspan="3" scope="colgroup">${t}</th></tr>`;
@@ -448,15 +454,16 @@ document.addEventListener('click', e => {
 let eligiendo = 'ev';
 const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 function listar() {
-  const q = llano($('eBusca').value).split(/\s+/).filter(Boolean), L = AUTOS[eligiendo].filter(a => q.every(p => llano(a.nombre + ' ' + a.seg + (a.hibrido ? ' hibrido' : '')).includes(p)));
+  const q = llano($('eBusca').value).split(/\s+/).filter(Boolean), L = AUTOS[eligiendo].filter(a => q.every(p => llano(a.nombre + ' ' + a.seg + (a.hibrido ? ' hibrido' : '') + (a.usados ? ' usado' : '')).includes(p)));
   const un = eligiendo === 'ev' ? 'kWh' : 'litro', orden = document.querySelector('[name=orden]:checked').value, a0 = S[eligiendo], N = R.N;
   // Lo que valdría cada uno al final, si se compra como el que está elegido (0 km o usado de esa edad)
-  const queda = a => { const x = { ...autoInicial(eligiendo, a.id), usado: a0.usado, edad: a0.edad }; return precioDe(eligiendo, x, G) * conserva(eligiendo, x, S.curva, N, G); };
+  const comoVa = a => ajustarEdad({ ...autoInicial(eligiendo, a.id), usado: a0.usado, edad: a0.edad });
+  const queda = a => { const x = comoVa(a); return precioDe(eligiendo, x, G) * conserva(eligiendo, x, S.curva, N, G); };
   const marca = a => /^Lynk/.test(a.nombre) ? 'Lynk & Co' : /^MG/.test(a.nombre) ? 'MG' : /^Land R/.test(a.nombre) ? 'Land Rover' : a.nombre.split(' ')[0], grupo = orden === 'marca' ? marca : a => a.seg;
-  const precio = a => precioDe(eligiendo, { ...autoInicial(eligiendo, a.id), usado: a0.usado, edad: a0.edad }, G);
-  const O = orden === 'tam' ? L : [...L].sort((x, y) => (orden === 'marca' ? marca(x).localeCompare(marca(y)) : 0) || x.precio - y.precio);
-  const fila = a => `<button type="button" data-auto-id="${a.id}"${a.id === a0.id ? ' aria-current="true"' : ''}><b>${esc(a.nombre)}${a.hibrido ? '<i>Híbrido</i>' : ''}</b><span class="num">${usd(precio(a))}</span><small>${num(alReves(a.ciudad), 1)} km por ${un} en ciudad${a.kwh ? `, batería de ${num(a.kwh, 1)} kWh` : ''}. En ${tiempo(N)} vale ${usd(queda(a))}</small></button>`;
-  $('eCuantos').textContent = `${L.length} auto${L.length === 1 ? '' : 's'}${a0.usado ? `, con precio estimado de usado de ${a0.edad} año${a0.edad > 1 ? 's' : ''}` : ', precio 0 km'}`;
+  const precio = a => precioDe(eligiendo, comoVa(a), G);
+  const O = orden === 'tam' ? L : [...L].sort((x, y) => (orden === 'marca' ? marca(x).localeCompare(marca(y)) : 0) || precio(x) - precio(y));
+  const fila = a => `<button type="button" data-auto-id="${a.id}"${a.id === a0.id ? ' aria-current="true"' : ''}><b>${esc(a.nombre)}${a.hibrido ? '<i>Híbrido</i>' : ''}${a.usados ? `<i>Solo usado, ${ANIO_HOY - comoVa(a).edad}</i>` : ''}</b><span class="num">${usd(precio(a))}</span><small>${num(alReves(a.ciudad), 1)} km por ${un} en ciudad${a.kwh ? `, batería de ${num(a.kwh, 1)} kWh` : ''}. En ${tiempo(N)} vale ${usd(queda(a))}</small></button>`;
+  $('eCuantos').textContent = `${L.length} auto${L.length === 1 ? '' : 's'}${a0.usado ? `, con precio estimado de usado de ${a0.edad} año${a0.edad > 1 ? 's' : ''}` : ', precio 0 km'}${!a0.usado && L.some(a => a.usados) ? '. Los «Solo usado», al precio de los avisos' : ''}`;
   $('eLista').innerHTML = (orden === 'precio' ? O.map(fila).join('') : [...new Set(O.map(grupo))].map(g => `<h3>${esc(g)}</h3>` + O.filter(a => grupo(a) === g).map(fila).join('')).join('')) || '<p class="nota">No está en la lista. Tocá «Otro auto» y cargalo vos.</p>';
 }
 function abrirElector(k) {

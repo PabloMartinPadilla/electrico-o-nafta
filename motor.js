@@ -43,7 +43,16 @@ function prestamo(p, precio, g) {
 /* --- Usados --- */
 const edadDe = a => (a.usado ? a.edad : 0);
 // Precio que se pide por un usado de esa edad, partiendo del 0 km. La curva ya descuenta el regateo, por eso se divide.
-const precioSugerido = (tipo, a, g) => a.usado ? Math.round(a.precio0 * curvaEn(g.curvas[tipo].base, a.edad * 12) / g.usado.descuento / 50) * 50 : a.precio0;
+// Los que ya no se venden 0 km traen el precio por año de los avisos: [[año, precio], ...]
+const ANIO_HOY = 2026;
+function precioAvisos(t, anio) {
+  if (anio <= t[0][0]) return t[0][1];
+  const i = t.findIndex(x => x[0] >= anio);
+  if (i < 0) return t[t.length - 1][1];
+  const [a0, p0] = t[i - 1], [a1, p1] = t[i];
+  return Math.round((p0 + (p1 - p0) * (anio - a0) / (a1 - a0)) / 50) * 50;
+}
+const precioSugerido = (tipo, a, g) => a.usados ? precioAvisos(a.usados, ANIO_HOY - a.edad) : a.usado ? Math.round(a.precio0 * curvaEn(g.curvas[tipo].base, a.edad * 12) / g.usado.descuento / 50) * 50 : a.precio0;
 const precioDe = (tipo, a, g) => (a.precio == null ? precioSugerido(tipo, a, g) : a.precio);
 const kmPrevios = (a, g) => (a.usado ? (a.kmPrevios == null ? a.edad * g.usado.kmAnio : a.kmPrevios) : 0);
 

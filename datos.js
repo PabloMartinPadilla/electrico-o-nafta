@@ -8202,6 +8202,103 @@ const AUTOS = {
  ],
  "na": [
   {
+   "id": "uno",
+   "nombre": "Fiat Uno Way 1.4 M/T",
+   "precio": 9900,
+   "ciudad": 8.0,
+   "ruta": 5.4,
+   "garantia": "",
+   "seg": "Citycar",
+   "cubierta": 75,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2016,
+     8800
+    ],
+    [
+     2017,
+     9000
+    ],
+    [
+     2018,
+     9000
+    ],
+    [
+     2019,
+     9900
+    ]
+   ],
+   "eq": {
+    "a": 2,
+    "s": [
+     "alea"
+    ],
+    "p": null,
+    "b": 280,
+    "u": "https://www.autoblog.com.uy/2015/12/prueba-fiat-uno-way-14-semi-full.html",
+    "f": "2015-12",
+    "v": "La nota es de 2015. Mirá qué trae el que te ofrecen."
+   }
+  },
+  {
+   "id": "up",
+   "nombre": "Volkswagen up! 1.0 M/T",
+   "precio": 11500,
+   "ciudad": 7.7,
+   "ruta": 5.4,
+   "garantia": "",
+   "seg": "Citycar",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2016,
+     9500
+    ],
+    [
+     2017,
+     10000
+    ],
+    [
+     2018,
+     10000
+    ],
+    [
+     2019,
+     10500
+    ],
+    [
+     2020,
+     11500
+    ]
+   ],
+   "eq": {
+    "a": 2,
+    "s": [
+     "alea"
+    ],
+    "p": null,
+    "b": 285,
+    "u": "https://www.autoblog.com.uy/2015/06/prueba-volkswagen-high-up-10.html",
+    "f": "2015-06-12",
+    "v": "La nota es de 2015. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2014,
+    "e": [
+     5,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-up-2-airbags",
+    "t": ""
+   }
+  },
+  {
    "id": "alto",
    "nombre": "Suzuki Alto 1.0 GL M/T",
    "precio": 13990,
@@ -8469,6 +8566,423 @@ const AUTOS = {
     "b": 313,
     "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-suzuki-celerio-my2026.html",
     "f": "2025-08-18"
+   }
+  },
+  {
+   "id": "sandero16",
+   "nombre": "Renault Sandero Expression 1.6 M/T",
+   "precio": 8900,
+   "ciudad": 8.7,
+   "ruta": 6.6,
+   "garantia": "",
+   "seg": "Hatchback",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2015,
+     8500
+    ],
+    [
+     2016,
+     8700
+    ],
+    [
+     2017,
+     8400
+    ],
+    [
+     2018,
+     8900
+    ]
+   ],
+   "eq": {
+    "a": 2,
+    "s": [],
+    "p": null,
+    "b": 320,
+    "u": "https://www.autoblog.com.uy/2015/01/prueba-renault-sandero-expression-16-8v.html",
+    "f": "2015-01-26",
+    "v": "La nota es de 2015. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2018,
+    "e": [
+     1,
+     3
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-2-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "rio3",
+   "nombre": "Kia Rio 1.4 EX M/T",
+   "precio": 10400,
+   "ciudad": 7.6,
+   "ruta": 5.0,
+   "garantia": "",
+   "seg": "Hatchback",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2013,
+     10500
+    ],
+    [
+     2014,
+     10000
+    ],
+    [
+     2015,
+     10700
+    ],
+    [
+     2016,
+     11000
+    ],
+    [
+     2017,
+     10400
+    ]
+   ],
+   "eq": {
+    "a": 6,
+    "s": [
+     "alea"
+    ],
+    "p": null,
+    "b": 288,
+    "u": "https://www.autoblog.com.uy/2015/07/prueba-kia-rio-hatch-ex-14-cvvt.html",
+    "f": "2015-07-17",
+    "v": "La nota es de 2015. Mirá qué trae el que te ofrecen."
+   }
+  },
+  {
+   "id": "fiesta",
+   "nombre": "Ford Fiesta 1.6 SE M/T",
+   "precio": 10500,
+   "ciudad": 7.3,
+   "ruta": 5.6,
+   "garantia": "",
+   "seg": "Hatchback",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2014,
+     10000
+    ],
+    [
+     2015,
+     9700
+    ],
+    [
+     2016,
+     10000
+    ],
+    [
+     2017,
+     9500
+    ],
+    [
+     2018,
+     10500
+    ],
+    [
+     2019,
+     10500
+    ]
+   ],
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cp",
+     "alea"
+    ],
+    "p": 6.5,
+    "b": 281,
+    "u": "https://www.autoblog.com.uy/2018/09/prueba-ford-fiesta-16-se-mt.html",
+    "f": "2018-09-14",
+    "v": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2012,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/ford-fiesta-2-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "clio4",
+   "nombre": "Renault Clio IV Expression 1.2 M/T",
+   "precio": 11000,
+   "ciudad": 6.8,
+   "ruta": 5.5,
+   "garantia": "",
+   "seg": "Hatchback",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones. El precio puede mezclar avisos del Clio Mío, que es más barato.",
+   "usados": [
+    [
+     2015,
+     9900
+    ],
+    [
+     2016,
+     10900
+    ],
+    [
+     2017,
+     10200
+    ],
+    [
+     2018,
+     11000
+    ]
+   ],
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "alea"
+    ],
+    "p": 7,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2014/12/contacto-renault-clio-iv-expression-12.html",
+    "f": "2014-12-05",
+    "v": "La nota es de 2014. Mirá qué trae el que te ofrecen."
+   }
+  },
+  {
+   "id": "gol",
+   "nombre": "Volkswagen Gol 1.6 Trendline M/T",
+   "precio": 13500,
+   "ciudad": 9.0,
+   "ruta": 6.3,
+   "garantia": "",
+   "seg": "Hatchback",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones. Con caja automática gasta algo menos: 12,5 km por litro en ciudad.",
+   "usados": [
+    [
+     2013,
+     9000
+    ],
+    [
+     2014,
+     8900
+    ],
+    [
+     2015,
+     10500
+    ],
+    [
+     2016,
+     11200
+    ],
+    [
+     2017,
+     10200
+    ],
+    [
+     2018,
+     11500
+    ],
+    [
+     2019,
+     12200
+    ],
+    [
+     2020,
+     11900
+    ],
+    [
+     2021,
+     13700
+    ],
+    [
+     2022,
+     13500
+    ]
+   ],
+   "eq": {
+    "a": 2,
+    "s": [
+     "alea"
+    ],
+    "p": 5,
+    "b": 285,
+    "u": "https://www.autoblog.com.uy/2016/07/prueba-volkswagen-gol-hatch-16-trendline.html",
+    "f": "2016-07-29",
+    "v": "La nota es de 2016. Mirá qué trae el que te ofrecen."
+   }
+  },
+  {
+   "id": "focus",
+   "nombre": "Ford Focus 2.0 SE Plus PowerShift",
+   "precio": 14900,
+   "ciudad": 10.5,
+   "ruta": 6.7,
+   "garantia": "",
+   "seg": "Hatchback",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2017,
+     14300
+    ],
+    [
+     2018,
+     14900
+    ]
+   ],
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 8,
+    "b": 316,
+    "u": "https://www.autoblog.com.uy/2016/12/prueba-ford-focus-hatch-20-se-plus.html",
+    "f": "2016-12-15",
+    "v": "La nota es de 2016. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2013,
+    "e": [
+     5,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/ford-focus-iii-2-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "rio4",
+   "nombre": "Kia Rio 1.4 EX Plus M/T",
+   "precio": 15200,
+   "ciudad": 7.2,
+   "ruta": 5.2,
+   "garantia": "",
+   "seg": "Hatchback",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones. Salvo de 2019, hay un solo aviso de cada año.",
+   "usados": [
+    [
+     2018,
+     11800
+    ],
+    [
+     2019,
+     14400
+    ],
+    [
+     2020,
+     11900
+    ],
+    [
+     2021,
+     15200
+    ]
+   ],
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "techo",
+     "alea"
+    ],
+    "p": 5,
+    "b": 290,
+    "u": "https://www.autoblog.com.uy/2018/07/contacto-kia-rio-hatch-ex-plus-mt-14.html",
+    "f": "2018-07-05",
+    "v": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2017,
+    "e": [
+     2,
+     2
+    ],
+    "n": 1,
+    "u": "https://www.latinncap.com/es/resultado/kia-new-rio-sedan-1-airbag",
+    "t": ""
+   }
+  },
+  {
+   "id": "p308",
+   "nombre": "Peugeot 308 1.2 PureTech 130 A/T",
+   "precio": 15200,
+   "ciudad": 7.9,
+   "ruta": 5.2,
+   "garantia": "",
+   "seg": "Hatchback",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2016,
+     14800
+    ],
+    [
+     2017,
+     14800
+    ],
+    [
+     2018,
+     13500
+    ],
+    [
+     2019,
+     16000
+    ],
+    [
+     2020,
+     15200
+    ]
+   ],
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 9.7,
+    "b": 330,
+    "u": "https://www.autoblog.com.uy/2015/11/prueba-peugeot-new-308-12-puretech-130.html",
+    "f": "2015-11-20",
+    "v": "La nota es de 2015. Mirá qué trae el que te ofrecen."
    }
   },
   {
@@ -8861,6 +9375,71 @@ const AUTOS = {
     ],
     "n": null,
     "u": "https://www.euroncap.com/assessments/suzuki/swift/1036/"
+   }
+  },
+  {
+   "id": "cruze5",
+   "nombre": "Chevrolet Cruze 5 1.4 Turbo A/T",
+   "precio": 19500,
+   "ciudad": 7.8,
+   "ruta": 5.8,
+   "garantia": "",
+   "seg": "Hatchback",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2017,
+     15100
+    ],
+    [
+     2019,
+     16700
+    ],
+    [
+     2020,
+     18700
+    ],
+    [
+     2021,
+     17900
+    ],
+    [
+     2022,
+     17900
+    ],
+    [
+     2023,
+     19500
+    ]
+   ],
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 8,
+    "b": 290,
+    "u": "https://www.autoblog.com.uy/2017/05/prueba-chevrolet-cruze-5-ltz-14-turbo-at.html",
+    "f": "2017-05-25",
+    "v": "La nota es de 2017. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     5,
+     4
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-cruze-6-airbags-desde-21-05-2019-vin-8agbb69s0lr100117",
+    "t": ""
    }
   },
   {
@@ -10215,6 +10794,152 @@ const AUTOS = {
    }
   },
   {
+   "id": "prisma",
+   "nombre": "Chevrolet Prisma Joy 1.0 M/T",
+   "precio": 11000,
+   "ciudad": 7.2,
+   "ruta": 5.6,
+   "garantia": "",
+   "seg": "Sedán",
+   "cubierta": 75,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2017,
+     10400
+    ],
+    [
+     2018,
+     10600
+    ],
+    [
+     2019,
+     11000
+    ]
+   ],
+   "eq": {
+    "a": 2,
+    "s": [],
+    "p": null,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2017/02/prueba-chevrolet-prisma-joy-10.html",
+    "f": "2017-02-24",
+    "v": "La nota es de 2017. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2018,
+    "e": [
+     3,
+     3
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-onix-prisma-2-airbags-desde-15-01-2018-vin-9bgks48u0jg313644",
+    "t": ""
+   }
+  },
+  {
+   "id": "etios",
+   "nombre": "Toyota Etios Sedán 1.5 XLS M/T",
+   "precio": 12500,
+   "ciudad": 8.4,
+   "ruta": 5.3,
+   "garantia": "",
+   "seg": "Sedán",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones. Hay solo 2 o 3 avisos de cada año.",
+   "usados": [
+    [
+     2015,
+     11000
+    ],
+    [
+     2016,
+     10900
+    ],
+    [
+     2018,
+     12400
+    ],
+    [
+     2020,
+     12500
+    ]
+   ],
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "alea"
+    ],
+    "p": 7,
+    "b": 562,
+    "u": "https://www.autoblog.com.uy/2018/07/prueba-toyota-etios-sedan-15-xls-mt.html",
+    "f": "2018-07-06",
+    "v": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/toyota-etios-2-airbags-2019",
+    "t": ""
+   }
+  },
+  {
+   "id": "kamas",
+   "nombre": "Ford Ka+ 1.5 SEL M/T",
+   "precio": 13700,
+   "ciudad": 7.5,
+   "ruta": 5.5,
+   "garantia": "",
+   "seg": "Sedán",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones. Hay solo 4 avisos de cada año.",
+   "usados": [
+    [
+     2020,
+     11200
+    ],
+    [
+     2021,
+     13700
+    ]
+   ],
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 445,
+    "u": "https://www.autoblog.com.uy/2020/05/prueba-doble-ford-ka-15-sel-mt-y.html",
+    "f": "2020-05-21",
+    "v": "La nota es de 2020. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2020,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/ford-ka-2-airbags-2020",
+    "t": ""
+   }
+  },
+  {
    "id": "soluto",
    "nombre": "Kia Soluto LX Plus 1.4 M/T",
    "precio": 17990,
@@ -11488,6 +12213,118 @@ const AUTOS = {
     "u": "https://www.autoblog.com.uy/2022/12/lanzamiento-bmw-m340i-xdrive-lci.html",
     "f": "2022-12-15",
     "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "ecosport16",
+   "nombre": "Ford EcoSport 1.6 M/T",
+   "precio": 10900,
+   "ciudad": 8.3,
+   "ruta": 6.6,
+   "garantia": "",
+   "seg": "SUV chico",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones. De 2016 hay solo 2 avisos.",
+   "usados": [
+    [
+     2013,
+     9500
+    ],
+    [
+     2014,
+     11000
+    ],
+    [
+     2015,
+     10700
+    ],
+    [
+     2016,
+     13500
+    ],
+    [
+     2017,
+     10900
+    ]
+   ],
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "alea",
+     "sens"
+    ],
+    "p": null,
+    "b": 362,
+    "u": "https://www.autoblog.com.uy/2018/08/prueba-ford-ecosport-15-se-mt.html",
+    "f": "2018-08-24",
+    "v": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2013,
+    "e": [
+     5,
+     3
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/ford-ecosport-2-airbags-desde-agosto-de-2013",
+    "t": ""
+   }
+  },
+  {
+   "id": "ecosport15",
+   "nombre": "Ford EcoSport 1.5 SE M/T",
+   "precio": 15600,
+   "ciudad": 7.3,
+   "ruta": 5.8,
+   "garantia": "",
+   "seg": "SUV chico",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio junta todas las versiones.",
+   "usados": [
+    [
+     2018,
+     12700
+    ],
+    [
+     2019,
+     12900
+    ],
+    [
+     2020,
+     12500
+    ],
+    [
+     2021,
+     15600
+    ]
+   ],
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cp",
+     "alea"
+    ],
+    "p": 6.5,
+    "b": 362,
+    "u": "https://www.autoblog.com.uy/2018/08/prueba-ford-ecosport-15-se-mt.html",
+    "f": "2018-08-24",
+    "v": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2013,
+    "e": [
+     5,
+     3
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/ford-ecosport-2-airbags-desde-agosto-de-2013",
+    "t": ""
    }
   },
   {
@@ -36170,6 +37007,326 @@ const FUENTES = [
   "o": "Medido en otra versión: Zeekr 001 Long Range RWD."
  },
  {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford Fiesta 1.6 SE M/T: precio de usado según el año",
+  "v": "2014: USD 10.000; 2015: USD 9.700; 2016: USD 10.000; 2017: USD 9.500; 2018: USD 10.500; 2019: USD 10.500",
+  "f": "2026-12-26",
+  "l": "https://usadojusto.uy/precio/ford-fiesta",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford Fiesta 1.6 SE M/T: consumo en ciudad y en ruta",
+  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
+  "f": "2018-09-14",
+  "l": "https://www.autoblog.com.uy/2018/09/prueba-ford-fiesta-16-se-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford EcoSport 1.5 SE M/T: precio de usado según el año",
+  "v": "2018: USD 12.700; 2019: USD 12.900; 2020: USD 12.500; 2021: USD 15.600",
+  "f": "2026-12-27",
+  "l": "https://usadojusto.uy/precio/ford-ecosport",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford EcoSport 1.5 SE M/T: consumo en ciudad y en ruta",
+  "v": "13,7 y 17,2 km por litro (7,3 y 5,8 L/100 km)",
+  "f": "2018-08-24",
+  "l": "https://www.autoblog.com.uy/2018/08/prueba-ford-ecosport-15-se-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford EcoSport 1.6 M/T: precio de usado según el año",
+  "v": "2013: USD 9.500; 2014: USD 11.000; 2015: USD 10.700; 2016: USD 13.500; 2017: USD 10.900",
+  "f": "2026-12-27",
+  "l": "https://usadojusto.uy/precio/ford-ecosport",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford EcoSport 1.6 M/T: consumo en ciudad y en ruta",
+  "v": "12,0 y 15,2 km por litro (8,3 y 6,6 L/100 km)",
+  "f": "2018-08-24",
+  "l": "https://www.autoblog.com.uy/2018/08/prueba-ford-ecosport-15-se-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford Focus 2.0 SE Plus PowerShift: precio de usado según el año",
+  "v": "2017: USD 14.300; 2018: USD 14.900",
+  "f": "2026-12-27",
+  "l": "https://usadojusto.uy/precio/ford-focus",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford Focus 2.0 SE Plus PowerShift: consumo en ciudad y en ruta",
+  "v": "9,5 y 14,9 km por litro (10,5 y 6,7 L/100 km)",
+  "f": "2016-12-15",
+  "l": "https://www.autoblog.com.uy/2016/12/prueba-ford-focus-hatch-20-se-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford Ka+ 1.5 SEL M/T: precio de usado según el año",
+  "v": "2020: USD 11.200; 2021: USD 13.700",
+  "f": "2026-12-06",
+  "l": "https://usadojusto.uy/precio/ford-ka",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Ford Ka+ 1.5 SEL M/T: consumo en ciudad y en ruta",
+  "v": "13,3 y 18,2 km por litro (7,5 y 5,5 L/100 km)",
+  "f": "2020-05-21",
+  "l": "https://www.autoblog.com.uy/2020/05/prueba-doble-ford-ka-15-sel-mt-y.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Volkswagen Gol 1.6 Trendline M/T: precio de usado según el año",
+  "v": "2013: USD 9.000; 2014: USD 8.900; 2015: USD 10.500; 2016: USD 11.200; 2017: USD 10.200; 2018: USD 11.500; 2019: USD 12.200; 2020: USD 11.900; 2021: USD 13.700; 2022: USD 13.500",
+  "f": "2026-12-26",
+  "l": "https://usadojusto.uy/precio/volkswagen-gol",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Volkswagen Gol 1.6 Trendline M/T: consumo en ciudad y en ruta",
+  "v": "11,1 y 15,9 km por litro (9 y 6,3 L/100 km)",
+  "f": "2016-07-29",
+  "l": "https://www.autoblog.com.uy/2016/07/prueba-volkswagen-gol-hatch-16-trendline.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Volkswagen up! 1.0 M/T: precio de usado según el año",
+  "v": "2016: USD 9.500; 2017: USD 10.000; 2018: USD 10.000; 2019: USD 10.500; 2020: USD 11.500",
+  "f": "2026-12-25",
+  "l": "https://usadojusto.uy/precio/volkswagen-up",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Volkswagen up! 1.0 M/T: consumo en ciudad y en ruta",
+  "v": "13,0 y 18,5 km por litro (7,7 y 5,4 L/100 km)",
+  "f": "2015-06-12",
+  "l": "https://www.autoblog.com.uy/2015/06/prueba-volkswagen-high-up-10.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Fiat Uno Way 1.4 M/T: precio de usado según el año",
+  "v": "2016: USD 8.800; 2017: USD 9.000; 2018: USD 9.000; 2019: USD 9.900",
+  "f": "2026-10-26",
+  "l": "https://usadojusto.uy/precio/fiat-uno",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Fiat Uno Way 1.4 M/T: consumo en ciudad y en ruta",
+  "v": "12,5 y 18,5 km por litro (8 y 5,4 L/100 km)",
+  "f": "2015-12",
+  "l": "https://www.autoblog.com.uy/2015/12/prueba-fiat-uno-way-14-semi-full.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Chevrolet Cruze 5 1.4 Turbo A/T: precio de usado según el año",
+  "v": "2017: USD 15.100; 2019: USD 16.700; 2020: USD 18.700; 2021: USD 17.900; 2022: USD 17.900; 2023: USD 19.500",
+  "f": "2026-12-16",
+  "l": "https://usadojusto.uy/precio/chevrolet-cruze",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas. Los años que faltan los calculamos con los vecinos."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Chevrolet Cruze 5 1.4 Turbo A/T: consumo en ciudad y en ruta",
+  "v": "12,8 y 17,2 km por litro (7,8 y 5,8 L/100 km)",
+  "f": "2017-05-25",
+  "l": "https://www.autoblog.com.uy/2017/05/prueba-chevrolet-cruze-5-ltz-14-turbo-at.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Chevrolet Prisma Joy 1.0 M/T: precio de usado según el año",
+  "v": "2017: USD 10.400; 2018: USD 10.600; 2019: USD 11.000",
+  "f": "2026-12-16",
+  "l": "https://usadojusto.uy/precio/chevrolet-prisma",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Chevrolet Prisma Joy 1.0 M/T: consumo en ciudad y en ruta",
+  "v": "13,9 y 17,9 km por litro (7,2 y 5,6 L/100 km)",
+  "f": "2017-02-24",
+  "l": "https://www.autoblog.com.uy/2017/02/prueba-chevrolet-prisma-joy-10.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Renault Clio IV Expression 1.2 M/T: precio de usado según el año",
+  "v": "2015: USD 9.900; 2016: USD 10.900; 2017: USD 10.200; 2018: USD 11.000",
+  "f": "2026-12",
+  "l": "https://usadojusto.uy/precio/renault-clio",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Renault Clio IV Expression 1.2 M/T: consumo en ciudad y en ruta",
+  "v": "14,7 y 18,2 km por litro (6,8 y 5,5 L/100 km)",
+  "f": "2014-12-05",
+  "l": "https://www.autoblog.com.uy/2014/12/contacto-renault-clio-iv-expression-12.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Renault Sandero Expression 1.6 M/T: precio de usado según el año",
+  "v": "2015: USD 8.500; 2016: USD 8.700; 2017: USD 8.400; 2018: USD 8.900",
+  "f": "2026-12-23",
+  "l": "https://usadojusto.uy/precio/renault-sandero",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Renault Sandero Expression 1.6 M/T: consumo en ciudad y en ruta",
+  "v": "11,5 y 15,2 km por litro (8,7 y 6,6 L/100 km)",
+  "f": "2015-01-26",
+  "l": "https://www.autoblog.com.uy/2015/01/prueba-renault-sandero-expression-16-8v.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Kia Rio 1.4 EX M/T: precio de usado según el año",
+  "v": "2013: USD 10.500; 2014: USD 10.000; 2015: USD 10.700; 2016: USD 11.000; 2017: USD 10.400",
+  "f": "2026-12",
+  "l": "https://usadojusto.uy/precio/kia-rio",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Kia Rio 1.4 EX M/T: consumo en ciudad y en ruta",
+  "v": "13,2 y 20,0 km por litro (7,6 y 5 L/100 km)",
+  "f": "2015-07-17",
+  "l": "https://www.autoblog.com.uy/2015/07/prueba-kia-rio-hatch-ex-14-cvvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Kia Rio 1.4 EX Plus M/T: precio de usado según el año",
+  "v": "2018: USD 11.800; 2019: USD 14.400; 2020: USD 11.900; 2021: USD 15.200",
+  "f": "2026-12",
+  "l": "https://usadojusto.uy/precio/kia-rio",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Kia Rio 1.4 EX Plus M/T: consumo en ciudad y en ruta",
+  "v": "13,9 y 19,2 km por litro (7,2 y 5,2 L/100 km)",
+  "f": "2018-07-05",
+  "l": "https://www.autoblog.com.uy/2018/07/contacto-kia-rio-hatch-ex-plus-mt-14.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Toyota Etios Sedán 1.5 XLS M/T: precio de usado según el año",
+  "v": "2015: USD 11.000; 2016: USD 10.900; 2018: USD 12.400; 2020: USD 12.500",
+  "f": "2026-12-27",
+  "l": "https://usadojusto.uy/precio/toyota-etios",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas. Los años que faltan los calculamos con los vecinos."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Toyota Etios Sedán 1.5 XLS M/T: consumo en ciudad y en ruta",
+  "v": "11,9 y 18,9 km por litro (8,4 y 5,3 L/100 km)",
+  "f": "2018-07-06",
+  "l": "https://www.autoblog.com.uy/2018/07/prueba-toyota-etios-sedan-15-xls-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Peugeot 308 1.2 PureTech 130 A/T: precio de usado según el año",
+  "v": "2016: USD 14.800; 2017: USD 14.800; 2018: USD 13.500; 2019: USD 16.000; 2020: USD 15.200",
+  "f": "2026-12-27",
+  "l": "https://usadojusto.uy/precio/peugeot-308",
+  "t": "mercado",
+  "d": false,
+  "o": "Valor del medio de los avisos publicados, no de ventas cerradas."
+ },
+ {
+  "g": "Autos que solo se consiguen usados",
+  "n": "Peugeot 308 1.2 PureTech 130 A/T: consumo en ciudad y en ruta",
+  "v": "12,7 y 19,2 km por litro (7,9 y 5,2 L/100 km)",
+  "f": "2015-11-20",
+  "l": "https://www.autoblog.com.uy/2015/11/prueba-peugeot-new-308-12-puretech-130.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
   "g": "Autos usados",
   "n": "Escribano para la compraventa",
   "v": "2% del precio más IVA, mínimo 6, 8 o 12 UR",
@@ -40261,6 +41418,36 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Fiat Uno Way 1.4 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 280 litros",
+  "f": "2015-12",
+  "l": "https://www.autoblog.com.uy/2015/12/prueba-fiat-uno-way-14-semi-full.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2015. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen up! 1.0 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 285 litros",
+  "f": "2015-06-12",
+  "l": "https://www.autoblog.com.uy/2015/06/prueba-volkswagen-high-up-10.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2015. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen up! 1.0 M/T: Latin NCAP",
+  "v": "5 de 5 adultos y 4 de 5 niños",
+  "f": "2014",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-up-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Suzuki Alto 1.0 GL M/T: equipamiento y baúl",
   "v": "6 airbags, baúl de 214 litros",
   "f": "2025-09-03",
@@ -40398,6 +41585,126 @@ const FUENTES = [
   "t": "mercado",
   "d": false,
   "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Sandero Expression 1.6 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 320 litros",
+  "f": "2015-01-26",
+  "l": "https://www.autoblog.com.uy/2015/01/prueba-renault-sandero-expression-16-8v.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2015. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Sandero Expression 1.6 M/T: Latin NCAP",
+  "v": "1 de 5 adultos y 3 de 5 niños",
+  "f": "2018",
+  "l": "https://www.latinncap.com/es/resultado/renault-sandero-logan-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia Rio 1.4 EX M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 288 litros",
+  "f": "2015-07-17",
+  "l": "https://www.autoblog.com.uy/2015/07/prueba-kia-rio-hatch-ex-14-cvvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2015. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Fiesta 1.6 SE M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 281 litros",
+  "f": "2018-09-14",
+  "l": "https://www.autoblog.com.uy/2018/09/prueba-ford-fiesta-16-se-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Ford Fiesta 1.6 SE M/T: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2012",
+  "l": "https://www.latinncap.com/es/resultado/ford-fiesta-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Clio IV Expression 1.2 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 300 litros",
+  "f": "2014-12-05",
+  "l": "https://www.autoblog.com.uy/2014/12/contacto-renault-clio-iv-expression-12.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2014. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Gol 1.6 Trendline M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 285 litros",
+  "f": "2016-07-29",
+  "l": "https://www.autoblog.com.uy/2016/07/prueba-volkswagen-gol-hatch-16-trendline.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2016. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Focus 2.0 SE Plus PowerShift: equipamiento y baúl",
+  "v": "6 airbags, baúl de 316 litros",
+  "f": "2016-12-15",
+  "l": "https://www.autoblog.com.uy/2016/12/prueba-ford-focus-hatch-20-se-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2016. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Ford Focus 2.0 SE Plus PowerShift: Latin NCAP",
+  "v": "5 de 5 adultos y 4 de 5 niños",
+  "f": "2013",
+  "l": "https://www.latinncap.com/es/resultado/ford-focus-iii-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia Rio 1.4 EX Plus M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 290 litros",
+  "f": "2018-07-05",
+  "l": "https://www.autoblog.com.uy/2018/07/contacto-kia-rio-hatch-ex-plus-mt-14.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia Rio 1.4 EX Plus M/T: Latin NCAP",
+  "v": "2 de 5 adultos y 2 de 5 niños",
+  "f": "2017",
+  "l": "https://www.latinncap.com/es/resultado/kia-new-rio-sedan-1-airbag",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 308 1.2 PureTech 130 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 330 litros",
+  "f": "2015-11-20",
+  "l": "https://www.autoblog.com.uy/2015/11/prueba-peugeot-new-308-12-puretech-130.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2015. Mirá qué trae el que te ofrecen."
  },
  {
   "g": "Equipamiento",
@@ -40635,6 +41942,26 @@ const FUENTES = [
   "v": "3 de 5",
   "f": "2024",
   "l": "https://www.euroncap.com/assessments/suzuki/swift/1036/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Cruze 5 1.4 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 290 litros",
+  "f": "2017-05-25",
+  "l": "https://www.autoblog.com.uy/2017/05/prueba-chevrolet-cruze-5-ltz-14-turbo-at.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2017. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Cruze 5 1.4 Turbo A/T: Latin NCAP",
+  "v": "5 de 5 adultos y 4 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-cruze-6-airbags-desde-21-05-2019-vin-8agbb69s0lr100117",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -41261,6 +42588,66 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Chevrolet Prisma Joy 1.0 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 500 litros",
+  "f": "2017-02-24",
+  "l": "https://www.autoblog.com.uy/2017/02/prueba-chevrolet-prisma-joy-10.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2017. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Prisma Joy 1.0 M/T: Latin NCAP",
+  "v": "3 de 5 adultos y 3 de 5 niños",
+  "f": "2018",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-onix-prisma-2-airbags-desde-15-01-2018-vin-9bgks48u0jg313644",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota Etios Sedán 1.5 XLS M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 562 litros",
+  "f": "2018-07-06",
+  "l": "https://www.autoblog.com.uy/2018/07/prueba-toyota-etios-sedan-15-xls-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Etios Sedán 1.5 XLS M/T: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/toyota-etios-2-airbags-2019",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Ka+ 1.5 SEL M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 445 litros",
+  "f": "2020-05-21",
+  "l": "https://www.autoblog.com.uy/2020/05/prueba-doble-ford-ka-15-sel-mt-y.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2020. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Ford Ka+ 1.5 SEL M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2020",
+  "l": "https://www.latinncap.com/es/resultado/ford-ka-2-airbags-2020",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Kia Soluto LX Plus 1.4 M/T: equipamiento y baúl",
   "v": "2 airbags, baúl de 475 litros",
   "f": "2026-06-10",
@@ -41828,6 +43215,46 @@ const FUENTES = [
   "t": "mercado",
   "d": false,
   "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford EcoSport 1.6 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 362 litros",
+  "f": "2018-08-24",
+  "l": "https://www.autoblog.com.uy/2018/08/prueba-ford-ecosport-15-se-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Ford EcoSport 1.6 M/T: Latin NCAP",
+  "v": "5 de 5 adultos y 3 de 5 niños",
+  "f": "2013",
+  "l": "https://www.latinncap.com/es/resultado/ford-ecosport-2-airbags-desde-agosto-de-2013",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford EcoSport 1.5 SE M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 362 litros",
+  "f": "2018-08-24",
+  "l": "https://www.autoblog.com.uy/2018/08/prueba-ford-ecosport-15-se-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2018. Mirá qué trae el que te ofrecen."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Ford EcoSport 1.5 SE M/T: Latin NCAP",
+  "v": "5 de 5 adultos y 3 de 5 niños",
+  "f": "2013",
+  "l": "https://www.latinncap.com/es/resultado/ford-ecosport-2-airbags-desde-agosto-de-2013",
+  "t": "mercado",
+  "d": false,
+  "o": ""
  },
  {
   "g": "Equipamiento",

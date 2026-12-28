@@ -85,6 +85,8 @@ for u,f,n,c,q,ig,ot in N2.MED:
     for i in ot.split(): medir(i,float(c),float(q),N2.BL+u+'.html',f,n)
 for a in AU['na']:
     if a['id']=='yariscross': a['seg']=SEG['suv_chico']
+import usados as US
+for x in US.L: x['auto']['seg']=SEG[x['auto']['seg']]; AU['na'].append(x['auto'])
 AVISO={'yariscross':'El precio es de marzo de 2026. Confirmalo.','model3':'Precio estimado por Tesla para entregas desde el 1/1/2027. Antes era USD 38.240.','kwid':'Tiene caja manual y viene menos equipado que los eléctricos de su tamaño.',
  'onix':'Su consumo en ciudad va de 9,4 a 15,6 km por litro según quién lo midió. Usamos el que gasta menos.','yuanpro':'Hay fuentes que dan hasta USD 27.990.','ex5':'Podría subir entre USD 1.200 y 1.800 por el IMESI a eléctricos desde el 1/1/2027.',
  'ev3':'Podría subir por el IMESI a eléctricos desde el 1/1/2027.','mg4':'Es la versión de dos motores, que gasta más. Podría subir por el IMESI desde el 1/1/2027.'}
@@ -181,6 +183,10 @@ for x in NV.NUEVOS:
     o=x['auto'];g='Más autos eléctricos' if x['k']=='ev' else 'Más autos a nafta e híbridos'
     F.append(dict(g=g,n=f"{o['nombre']}: precio de lista 0 km",v=f"USD {nf(o['precio'])}",f=str(x['pf']),l=x['pl'],t='mercado',d=bool(x['pn']),o=x['pn']))
     F.append(dict(g=g,n=f"{o['nombre']}: consumo en ciudad y en ruta",v=porl(o,x['k']=='ev'),f=str(x['cf']),l=x['cl']or'',t=x['ct'],d=x['ct']=='estimado',o=x['cn']))
+for x in US.L:
+    o=x['auto'];g='Autos que solo se consiguen usados'
+    F.append(dict(g=g,n=f"{o['nombre']}: precio de usado según el año",v='; '.join(f"{y}: USD {nf(p)}" for y,p in o['usados']),f=x['pf'],l=x['pl'],t='mercado',d=False,o='Valor del medio de los avisos publicados, no de ventas cerradas. Los años que faltan los calculamos con los vecinos.' if len(o['usados'])<=o['usados'][-1][0]-o['usados'][0][0] else 'Valor del medio de los avisos publicados, no de ventas cerradas.'))
+    F.append(dict(g=g,n=f"{o['nombre']}: consumo en ciudad y en ruta",v=porl(o,False),f=x['cf'],l=x['cl'],t='mercado',d=False,o='Medido por Autoblog.'))
 def us(n,v_,k,o='',t=None):
     x=U[k];F.append(dict(g='Autos usados',n=n,v=v_,f=str(x['fecha']),l=x.get('link')or'',t=t or x['tipo'],d=x['veredicto']=='no_confirmado',o=o))
 us('Escribano para la compraventa','2% del precio más IVA, mínimo 6, 8 o 12 UR','transf_escribano','Faltan aportes y timbres, así que puede ser algo más. Suponemos que lo pagás vos.')
