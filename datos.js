@@ -13,7 +13,14 @@ const AUTOS = {
    "kwh": 13.9,
    "garantiaBat": "5 años o 120.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "dec": [
+    [
+     170,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "lumin",
@@ -27,7 +34,29 @@ const AUTOS = {
    "kwh": 17.65,
    "garantiaBat": "8 años o 120.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 8.5,
+    "b": 104,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-changan-lumin.html",
+    "f": "2026-04-08"
+   },
+   "dec": [
+    [
+     205,
+     "CLTC"
+    ],
+    [
+     190,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "pony",
@@ -41,7 +70,8 @@ const AUTOS = {
    "kwh": 13.7,
    "garantiaBat": "5 años sin límite de km",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "cm": "est"
   },
   {
    "id": "macaron",
@@ -55,7 +85,25 @@ const AUTOS = {
    "kwh": 17.3,
    "garantiaBat": "3 años o 100.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "cam",
+     "sens"
+    ],
+    "p": 8,
+    "b": 123,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-wuling-macaron.html",
+    "f": "2026-04-07"
+   },
+   "dec": [
+    [
+     215,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "jmev2",
@@ -69,7 +117,30 @@ const AUTOS = {
    "kwh": 15.86,
    "garantiaBat": "8 años o 120.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "cam",
+     "sens",
+     "alea"
+    ],
+    "p": 9,
+    "b": 105,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-jmc-jmev-2.html",
+    "f": "2026-06-09"
+   },
+   "dec": [
+    [
+     200,
+     "CLTC"
+    ],
+    [
+     177,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "bawe7",
@@ -83,7 +154,14 @@ const AUTOS = {
    "kwh": 18.72,
    "garantiaBat": "5 años sin límite de km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "dec": [
+    [
+     220,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "mcrown",
@@ -97,7 +175,25 @@ const AUTOS = {
    "kwh": 16.2,
    "garantiaBat": "",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam"
+    ],
+    "p": 8,
+    "b": 123,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-mcrown-mini-ev4.html",
+    "f": "2026-11-04"
+   },
+   "dec": [
+    [
+     205,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "wulingmini",
@@ -111,7 +207,25 @@ const AUTOS = {
    "kwh": 26.0,
    "garantiaBat": "3 años o 100.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam"
+    ],
+    "p": 8,
+    "b": 123,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-mini-ev.html",
+    "f": "2026-05-14"
+   },
+   "dec": [
+    [
+     301,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "bawe7pro",
@@ -125,7 +239,26 @@ const AUTOS = {
    "kwh": 22.29,
    "garantiaBat": "5 años sin límite de km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "cam",
+     "sens",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-baw-e7-pro.html",
+    "f": "2026-07-06"
+   },
+   "dec": [
+    [
+     260,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "kaiyi28",
@@ -139,7 +272,28 @@ const AUTOS = {
    "kwh": 28.08,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp"
+    ],
+    "p": 10.25,
+    "b": 237,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
+    "f": "2026-06-12"
+   },
+   "dec": [
+    [
+     301,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "kaiyi39",
@@ -153,7 +307,28 @@ const AUTOS = {
    "kwh": 39.82,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp"
+    ],
+    "p": 10.25,
+    "b": 237,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
+    "f": "2026-06-12"
+   },
+   "dec": [
+    [
+     401,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "jmev3",
@@ -167,7 +342,27 @@ const AUTOS = {
    "kwh": 30.24,
    "garantiaBat": "8 años o 120.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 250,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
+    "f": "2026-12-21"
+   },
+   "dec": [
+    [
+     320,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "seagull",
@@ -181,7 +376,28 @@ const AUTOS = {
    "seg": "Citycar",
    "cubierta": 75,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 230,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-byd-seagull-my2025.html",
+    "f": "2025-06-30"
+   },
+   "dec": [
+    [
+     300,
+     ""
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "jmev3p",
@@ -195,7 +411,33 @@ const AUTOS = {
    "kwh": 30.24,
    "garantiaBat": "8 años o 120.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 250,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
+    "f": "2026-12-21"
+   },
+   "dec": [
+    [
+     320,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "seagullgsi",
@@ -209,7 +451,29 @@ const AUTOS = {
    "seg": "Citycar",
    "cubierta": 75,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 230,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-byd-seagull-my2025.html",
+    "f": "2025-06-30"
+   },
+   "dec": [
+    [
+     380,
+     ""
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "surf",
@@ -223,7 +487,40 @@ const AUTOS = {
    "kwh": 43.2,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 308,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-byd-seagull-surf.html",
+    "f": "2025-09-25"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/byd-dolphin-surf---euro-ncap-2025-results---5-stars/s/a8b9bc0b-32e1-4c4e-8bf2-37ea5e70eb34",
+    "t": "Allá se llama Dolphin Surf."
+   },
+   "dec": [
+    [
+     380,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "nammi330",
@@ -237,7 +534,26 @@ const AUTOS = {
    "kwh": 31.4,
    "garantiaBat": "10 años sin límite de km",
    "aviso": "Consumo tomado de otra versión.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens"
+    ],
+    "p": 12.8,
+    "b": 309,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-dongfeng-nammi-330-314-kwh.html",
+    "f": "2026-05-18"
+   },
+   "dec": [
+    [
+     330,
+     "CLTC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "binguo",
@@ -251,7 +567,28 @@ const AUTOS = {
    "kwh": 37.9,
    "garantiaBat": "3 años o 100.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca. Es para cuatro pasajeros.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp"
+    ],
+    "p": 12.8,
+    "b": 395,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-binguo-ev.html",
+    "f": "2026-05-29"
+   },
+   "dec": [
+    [
+     410,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "ex2pro",
@@ -265,7 +602,41 @@ const AUTOS = {
    "kwh": 39.4,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 14.6,
+    "b": 375,
+    "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-geely-ex2.html",
+    "f": "2026-01-12"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/geely/e2/1246/",
+    "t": "Allá se llama E2."
+   },
+   "dec": [
+    [
+     395,
+     "NEDC"
+    ],
+    [
+     325,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "nammi330eu",
@@ -279,7 +650,29 @@ const AUTOS = {
    "kwh": 31.4,
    "garantiaBat": "",
    "aviso": "Consumo tomado de otra versión.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens"
+    ],
+    "p": 12.8,
+    "b": 309,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-dongfeng-nammi-my2026.html",
+    "f": "2026-02-05"
+   },
+   "dec": [
+    [
+     330,
+     "CLTC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "qq",
@@ -293,7 +686,31 @@ const AUTOS = {
    "kwh": 42.7,
    "garantiaBat": "8 años o 200.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 12.8,
+    "b": 375,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
+    "f": "2026-11-23"
+   },
+   "dec": [
+    [
+     400,
+     "NEDC"
+    ],
+    [
+     310,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "mg4urban",
@@ -307,7 +724,37 @@ const AUTOS = {
    "kwh": 42.8,
    "garantiaBat": "8 años o 160.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 382,
+    "u": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
+    "f": "2026-08-27"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/mg/mg4+ev+urban/1156/"
+   },
+   "dec": [
+    [
+     325,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "aionut44",
@@ -321,7 +768,38 @@ const AUTOS = {
    "kwh": 44.12,
    "garantiaBat": "",
    "aviso": "Consumo medido en otra versión.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 340,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-gac-aion-ut.html",
+    "f": "2025-12-08"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/aion/ut/1236/"
+   },
+   "dec": [
+    [
+     400,
+     "NEDC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "ytterby",
@@ -335,7 +813,34 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 41,
    "garantiaBat": "8 años o 150.000 km",
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 250,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-jac-ytterby-european.html",
+    "f": "2026-03-26"
+   },
+   "dec": [
+    [
+     320,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "ex2",
@@ -349,7 +854,45 @@ const AUTOS = {
    "seg": "Hatchback",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 375,
+    "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-geely-ex2.html",
+    "f": "2026-01-12"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/geely/e2/1246/",
+    "t": "Allá se llama E2."
+   },
+   "dec": [
+    [
+     395,
+     "NEDC"
+    ],
+    [
+     325,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "nammi",
@@ -363,7 +906,31 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 42.3,
    "garantiaBat": "10 años sin límite de km",
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 309,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-dongfeng-nammi-my2026.html",
+    "f": "2026-02-05"
+   },
+   "dec": [
+    [
+     430,
+     "CLTC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "binguos",
@@ -377,7 +944,14 @@ const AUTOS = {
    "kwh": 41.9,
    "garantiaBat": "3 años o 100.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "dec": [
+    [
+     430,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "qql",
@@ -391,7 +965,37 @@ const AUTOS = {
    "kwh": 42.7,
    "garantiaBat": "8 años o 200.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 375,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
+    "f": "2026-11-23"
+   },
+   "dec": [
+    [
+     400,
+     "NEDC"
+    ],
+    [
+     310,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "mg4urband",
@@ -405,7 +1009,38 @@ const AUTOS = {
    "kwh": 42.8,
    "garantiaBat": "8 años o 160.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 382,
+    "u": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
+    "f": "2026-08-27"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/mg/mg4+ev+urban/1156/"
+   },
+   "dec": [
+    [
+     325,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "arcfoxt1",
@@ -419,7 +1054,32 @@ const AUTOS = {
    "kwh": 42.3,
    "garantiaBat": "8 años o 200.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp"
+    ],
+    "p": 15.6,
+    "b": 459,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-arcfox-t1.html",
+    "f": "2026-05-26"
+   },
+   "dec": [
+    [
+     375,
+     "NEDC"
+    ],
+    [
+     315,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "mg4std",
@@ -433,7 +1093,40 @@ const AUTOS = {
    "kwh": 51.0,
    "garantiaBat": "8 años o 160.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 363,
+    "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-mg4-standard-2wd-51-kwh.html",
+    "f": "2024-10-31"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/"
+   },
+   "dec": [
+    [
+     350,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "aionut",
@@ -447,7 +1140,43 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 60,
    "garantiaBat": "8 años o 160.000 km",
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 340,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-gac-aion-ut.html",
+    "f": "2025-12-08"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/aion/ut/1236/"
+   },
+   "dec": [
+    [
+     512,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "e2",
@@ -461,7 +1190,33 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 45.12,
    "garantiaBat": "8 años o 150.000 km",
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": "250 a 345",
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-byd-new-e2-x-gs-facelift.html",
+    "f": "2026-05-19"
+   },
+   "dec": [
+    [
+     397,
+     "NEDC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "mg4",
@@ -475,7 +1230,36 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 64,
    "garantiaBat": "8 años o 160.000 km",
-   "aviso": "Es la versión de dos motores, que gasta más. Podría subir por el IMESI desde el 1/1/2027."
+   "aviso": "Es la versión de dos motores, que gasta más. Podría subir por el IMESI desde el 1/1/2027.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 363,
+    "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-mg4.html",
+    "f": "2023-10-31"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/"
+   },
+   "cm": "este"
   },
   {
    "id": "aiones",
@@ -489,7 +1273,27 @@ const AUTOS = {
    "kwh": 55.2,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "alea"
+    ],
+    "p": 8,
+    "b": 450,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-aion-es.html",
+    "f": "2024-11-13"
+   },
+   "dec": [
+    [
+     442,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "model3",
@@ -503,7 +1307,36 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 85,
    "garantiaBat": "8 años o 192.000 km",
-   "aviso": "Precio estimado por Tesla para entregas desde el 1/1/2027. Antes era USD 38.240."
+   "aviso": "Precio estimado por Tesla para entregas desde el 1/1/2027. Antes era USD 38.240.",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "acc",
+     "techo",
+     "alea"
+    ],
+    "p": 16,
+    "b": 594,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-tesla-model-3-my2027.html",
+    "f": "2026-10-19"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/tesla/model+3/1110/"
+   },
+   "dec": [
+    [
+     750,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "sparkeuv",
@@ -517,7 +1350,37 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 41.9,
    "garantiaBat": "8 años o 160.000 km",
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 355,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-chevrolet-spark-euv.html",
+    "f": "2025-05-17"
+   },
+   "dec": [
+    [
+     360,
+     "NEDC"
+    ],
+    [
+     298,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "nevoq05",
@@ -531,7 +1394,37 @@ const AUTOS = {
    "kwh": 40.3,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo medido en otra versión.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 540,
+    "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+    "f": "2026-09-18"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/changan+nevo/q05/1261/"
+   },
+   "dec": [
+    [
+     360,
+     "NEDC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "yuanpro",
@@ -545,7 +1438,29 @@ const AUTOS = {
    "seg": "SUV chico",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": "Hay fuentes que dan hasta USD 27.990."
+   "aviso": "Hay fuentes que dan hasta USD 27.990.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 265,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-byd-yuan-pro.html",
+    "f": "2024-08-07"
+   },
+   "dec": [
+    [
+     380,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "vigoe2",
@@ -559,7 +1474,29 @@ const AUTOS = {
    "kwh": 44.94,
    "garantiaBat": "8 años o 200.000 km",
    "aviso": "Consumo medido en otra versión.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-dongfeng-vigo-my2026.html",
+    "f": "2026-08-03"
+   },
+   "dec": [
+    [
+     401,
+     "CLTC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "omoda4",
@@ -573,7 +1510,32 @@ const AUTOS = {
    "kwh": 67.0,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 480,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-omoda-4-ev.html",
+    "f": "2026-12-02"
+   },
+   "dec": [
+    [
+     550,
+     "NEDC"
+    ],
+    [
+     465,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "nevoq05l",
@@ -587,7 +1549,41 @@ const AUTOS = {
    "kwh": 51.9,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 540,
+    "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+    "f": "2026-09-18"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/changan+nevo/q05/1261/"
+   },
+   "dec": [
+    [
+     460,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "yuanprox",
@@ -601,7 +1597,8 @@ const AUTOS = {
    "kwh": 64.87,
    "garantiaBat": "",
    "aviso": "Consumo tomado de otra versión.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "cm": "otra"
   },
   {
    "id": "vigo",
@@ -615,7 +1612,33 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 51.87,
    "garantiaBat": "10 años sin límite de km",
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-dongfeng-vigo-my2026.html",
+    "f": "2026-08-03"
+   },
+   "dec": [
+    [
+     471,
+     "CLTC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "yuanpromax",
@@ -629,7 +1652,8 @@ const AUTOS = {
    "kwh": 64.87,
    "garantiaBat": "",
    "aviso": "Consumo tomado de otra versión.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "cm": "otra"
   },
   {
    "id": "fiat600e",
@@ -643,7 +1667,36 @@ const AUTOS = {
    "kwh": 54.0,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 360,
+    "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-fiat-600e.html",
+    "f": "2026-01-26"
+   },
+   "dec": [
+    [
+     462,
+     "NEDC"
+    ],
+    [
+     420,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "avenger_ev",
@@ -657,7 +1710,42 @@ const AUTOS = {
    "kwh": 54.0,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 355,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-jeep-avenger.html",
+    "f": "2025-05-19"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/"
+   },
+   "dec": [
+    [
+     400,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "ora5m",
@@ -671,7 +1759,42 @@ const AUTOS = {
    "kwh": 58.3,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 362,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-gwm-ora-5.html",
+    "f": "2026-07-07"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/gwm/ora+5/1245/"
+   },
+   "dec": [
+    [
+     520,
+     "NEDC"
+    ],
+    [
+     435,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "joy03",
@@ -685,7 +1808,29 @@ const AUTOS = {
    "kwh": 48.35,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo medido en otra versión.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 415,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-bestune-joy-03.html",
+    "f": "2025-12-26"
+   },
+   "dec": [
+    [
+     445,
+     "CLTC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "omodae5",
@@ -699,7 +1844,42 @@ const AUTOS = {
    "kwh": 51.0,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 370,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+    "f": "2026-06-03"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+    "t": "Es el resultado del Omoda 5."
+   },
+   "dec": [
+    [
+     422,
+     "NEDC"
+    ],
+    [
+     350,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "nat",
@@ -713,7 +1893,29 @@ const AUTOS = {
    "kwh": 55.0,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "sens",
+     "alea"
+    ],
+    "p": 10.0,
+    "b": 336,
+    "u": "https://www.autoblog.com.uy/2022/11/lanzamiento-bestune-nat.html",
+    "f": "2022-11-30"
+   },
+   "dec": [
+    [
+     419,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "ora5",
@@ -727,7 +1929,47 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 58.3,
    "garantiaBat": "8 años o 150.000 km",
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 362,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-gwm-ora-5.html",
+    "f": "2026-07-07"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/gwm/ora+5/1245/"
+   },
+   "dec": [
+    [
+     520,
+     "NEDC"
+    ],
+    [
+     435,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "mgs5c",
@@ -741,7 +1983,38 @@ const AUTOS = {
    "kwh": 49.0,
    "garantiaBat": "7 años o 150.000 km",
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 453,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+    "f": "2026-05-25"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/the-safety-of-all-road-users-remains-euro-ncap-s-driving-force/s/d2d64aaf-282a-4a88-91e1-0c95ce6574c0"
+   },
+   "dec": [
+    [
+     340,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "joy03e",
@@ -755,7 +2028,33 @@ const AUTOS = {
    "kwh": 61.47,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 415,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-bestune-joy-03.html",
+    "f": "2025-12-26"
+   },
+   "dec": [
+    [
+     565,
+     "CLTC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "ewind",
@@ -769,7 +2068,36 @@ const AUTOS = {
    "kwh": 70.38,
    "garantiaBat": "",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 450,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind.html",
+    "f": "2026-11-23"
+   },
+   "dec": [
+    [
+     610,
+     "CLTC"
+    ],
+    [
+     520,
+     "NEDC"
+    ],
+    [
+     460,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "ex5urban",
@@ -783,7 +2111,43 @@ const AUTOS = {
    "kwh": 49.52,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo medido en otra versión.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.4,
+    "b": 461,
+    "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-geely-ex5-urban.html",
+    "f": "2026-09-14"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/geely-ex5---euro-ncap-2025-results---5-stars/s/ead1ab42-703a-4121-b161-540753eaee96"
+   },
+   "dec": [
+    [
+     410,
+     "NEDC"
+    ],
+    [
+     345,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "jolionev",
@@ -797,7 +2161,36 @@ const AUTOS = {
    "kwh": 58.3,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html",
+    "f": "2026-12-11"
+   },
+   "dec": [
+    [
+     485,
+     "NEDC"
+    ],
+    [
+     410,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "jaecoo5",
@@ -811,7 +2204,40 @@ const AUTOS = {
    "kwh": 58.9,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 480,
+    "u": "https://www.autoblog.com.uy/5027/07/lanzamiento-jaecoo-5-ev-comfort.html",
+    "f": "2026-08-05"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/jaecoo/5/1279/"
+   },
+   "dec": [
+    [
+     461,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "friday",
@@ -825,7 +2251,23 @@ const AUTOS = {
    "kwh": 65.8,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-t5-friday.html",
+    "f": "2025-06-26",
+    "v": "La nota es de la versión de 2025."
+   },
+   "cm": "est"
   },
   {
    "id": "aionvplus",
@@ -839,7 +2281,43 @@ const AUTOS = {
    "kwh": 64.5,
    "garantiaBat": "",
    "aviso": "Consumo medido en otra versión.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 427,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-gac-aion-v-plus.html",
+    "f": "2026-06-16"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/aion/v/1169/"
+   },
+   "dec": [
+    [
+     505,
+     "NEDC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "v23",
@@ -853,7 +2331,36 @@ const AUTOS = {
    "kwh": 59.93,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 15.4,
+    "b": 234,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-icaur-v23.html",
+    "f": "2026-11-25"
+   },
+   "dec": [
+    [
+     401,
+     "CLTC"
+    ],
+    [
+     360,
+     "NEDC"
+    ],
+    [
+     295,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "mgs5",
@@ -867,7 +2374,40 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 49,
    "garantiaBat": "7 años o 150.000 km",
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 453,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+    "f": "2026-05-25"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/the-safety-of-all-road-users-remains-euro-ncap-s-driving-force/s/d2d64aaf-282a-4a88-91e1-0c95ce6574c0"
+   },
+   "dec": [
+    [
+     340,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "jolionevh",
@@ -881,7 +2421,37 @@ const AUTOS = {
    "kwh": 58.3,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html",
+    "f": "2026-12-11"
+   },
+   "dec": [
+    [
+     485,
+     "NEDC"
+    ],
+    [
+     410,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "b10",
@@ -895,7 +2465,43 @@ const AUTOS = {
    "kwh": 56.2,
    "garantiaBat": "5 años o 100.000 km",
    "aviso": "Consumo medido en otra versión.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 430,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-leapmotor-b10-life-562-kwh.html",
+    "f": "2026-04-14"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/leapmotor/b10/1217/"
+   },
+   "dec": [
+    [
+     442,
+     "NEDC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "ewindl",
@@ -909,7 +2515,42 @@ const AUTOS = {
    "kwh": 70.38,
    "garantiaBat": "",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 450,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind.html",
+    "f": "2026-11-23"
+   },
+   "dec": [
+    [
+     610,
+     "CLTC"
+    ],
+    [
+     520,
+     "NEDC"
+    ],
+    [
+     460,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "omodae5l",
@@ -923,7 +2564,48 @@ const AUTOS = {
    "kwh": 59.0,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 370,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+    "f": "2026-06-03"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+    "t": "Es el resultado del Omoda 5."
+   },
+   "dec": [
+    [
+     505,
+     "NEDC"
+    ],
+    [
+     450,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "ex5",
@@ -937,7 +2619,42 @@ const AUTOS = {
    "seg": "SUV",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": "Podría subir entre USD 1.200 y 1.800 por el IMESI a eléctricos desde el 1/1/2027."
+   "aviso": "Podría subir entre USD 1.200 y 1.800 por el IMESI a eléctricos desde el 1/1/2027.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 15.4,
+    "b": 461,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-geely-ex5.html",
+    "f": "2025-06-02"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/geely-ex5---euro-ncap-2025-results---5-stars/s/ead1ab42-703a-4121-b161-540753eaee96"
+   },
+   "dec": [
+    [
+     495,
+     "NEDC"
+    ],
+    [
+     430,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "yuanplus",
@@ -951,7 +2668,43 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 60.48,
    "garantiaBat": "8 años o 150.000 km",
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 440,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-byd-yuan-plus-my2025.html",
+    "f": "2025-03-26"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/byd/atto+3/0992/",
+    "t": "Allá se llama Atto 3."
+   },
+   "dec": [
+    [
+     480,
+     "NEDC"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "aionvmax",
@@ -965,7 +2718,43 @@ const AUTOS = {
    "kwh": 76.23,
    "garantiaBat": "",
    "aviso": "Consumo medido en otra versión.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 427,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-gac-aion-v.html",
+    "f": "2025-08-13"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/aion/v/1169/"
+   },
+   "dec": [
+    [
+     602,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "captivaev",
@@ -979,7 +2768,34 @@ const AUTOS = {
    "kwh": 60.0,
    "garantiaBat": "8 años o 160.000 km",
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 532,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-chevrolet-captiva-ev.html",
+    "f": "2025-10-10"
+   },
+   "dec": [
+    [
+     415,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "mgs5lr",
@@ -993,7 +2809,40 @@ const AUTOS = {
    "kwh": 62.2,
    "garantiaBat": "7 años o 150.000 km",
    "aviso": "Consumo medido en otra versión.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 453,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+    "f": "2026-05-25"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/the-safety-of-all-road-users-remains-euro-ncap-s-driving-force/s/d2d64aaf-282a-4a88-91e1-0c95ce6574c0"
+   },
+   "dec": [
+    [
+     430,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "b10d",
@@ -1007,7 +2856,43 @@ const AUTOS = {
    "kwh": 67.1,
    "garantiaBat": "5 años o 100.000 km",
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 430,
+    "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-leapmotor-b10.html",
+    "f": "2026-01-02"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/leapmotor/b10/1217/"
+   },
+   "dec": [
+    [
+     516,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "lynk02",
@@ -1021,7 +2906,47 @@ const AUTOS = {
    "kwh": 66.0,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.4,
+    "b": 410,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-lynk-co-02-pro-ev-66-kwh.html",
+    "f": "2026-02-03"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/lynk-&-co/02/1166/"
+   },
+   "dec": [
+    [
+     515,
+     "NEDC"
+    ],
+    [
+     435,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "ex5max",
@@ -1035,7 +2960,47 @@ const AUTOS = {
    "kwh": 60.22,
    "garantiaBat": "8 años o 150.000 km",
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.4,
+    "b": 461,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-geely-ex5.html",
+    "f": "2025-06-02"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/geely-ex5---euro-ncap-2025-results---5-stars/s/ead1ab42-703a-4121-b161-540753eaee96"
+   },
+   "dec": [
+    [
+     490,
+     "NEDC"
+    ],
+    [
+     425,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "c10",
@@ -1049,7 +3014,42 @@ const AUTOS = {
    "kwh": 69.9,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 435,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-leapmotor-c10.html",
+    "f": "2025-04-15"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/en/results/leapmotor/c10/53757"
+   },
+   "dec": [
+    [
+     530,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "evitara",
@@ -1063,7 +3063,46 @@ const AUTOS = {
    "kwh": 61,
    "garantiaBat": "",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 310,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-e-vitara.html",
+    "f": "2026-12-03"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     4
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/suzuki/e+vitara/1160/"
+   },
+   "dec": [
+    [
+     475,
+     "NEDC"
+    ],
+    [
+     426,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "sealionblue",
@@ -1077,7 +3116,34 @@ const AUTOS = {
    "kwh": 71.8,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-byd-sealion-blue.html",
+    "f": "2026-09-22"
+   },
+   "dec": [
+    [
+     440,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "elexio",
@@ -1091,7 +3157,31 @@ const AUTOS = {
    "kwh": 62.0,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 27.0,
+    "b": 506,
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-elexio.html",
+    "f": "2026-10-16"
+   },
+   "dec": [
+    [
+     450,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "ev3light",
@@ -1105,7 +3195,41 @@ const AUTOS = {
    "kwh": 58.3,
    "garantiaBat": "",
    "aviso": "Consumo tomado de otra versión.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 460,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev3.html",
+    "f": "2025-10-13"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     4
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/kia-ev3---euro-ncap-2025-results---standard-equipment-4-stars-and-with-safety-pack-5-stars/s/92ae3909-87a5-4ca2-a394-0f4c90188f50",
+    "t": "Con un paquete opcional de seguridad saca 5."
+   },
+   "dec": [
+    [
+     436,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "songev",
@@ -1119,7 +3243,43 @@ const AUTOS = {
    "kwh": 71.8,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 552,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-byd-song-plus-ev.html",
+    "f": "2025-07-02"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2023,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/en/results/byd/seal-u/50187",
+    "t": "Allá se llama Seal U."
+   },
+   "dec": [
+    [
+     505,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "ev3",
@@ -1133,7 +3293,41 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 81.4,
    "garantiaBat": "8 años o 160.000 km",
-   "aviso": "Podría subir por el IMESI a eléctricos desde el 1/1/2027."
+   "aviso": "Podría subir por el IMESI a eléctricos desde el 1/1/2027.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 460,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev3.html",
+    "f": "2025-10-13"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     4
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/kia-ev3---euro-ncap-2025-results---standard-equipment-4-stars-and-with-safety-pack-5-stars/s/92ae3909-87a5-4ca2-a394-0f4c90188f50",
+    "t": "Con un paquete opcional de seguridad saca 5."
+   },
+   "dec": [
+    [
+     605,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
   },
   {
    "id": "sealion7",
@@ -1147,7 +3341,42 @@ const AUTOS = {
    "kwh": 82.5,
    "garantiaBat": "",
    "aviso": "Consumo estimado por el tamaño del auto.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-byd-sealion-7.html",
+    "f": "2025-02-24"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/byd/sealion+7/1117/"
+   },
+   "dec": [
+    [
+     456,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "bz4x",
@@ -1161,7 +3390,43 @@ const AUTOS = {
    "kwh": 73.1,
    "garantiaBat": "",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.0,
+    "b": 452,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-toyota-bz4x.html",
+    "f": "2026-04-24"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/find-a-car/toyota-bz4x---euro-ncap-2025-results---5-stars/s/20c03f60-1d43-4836-972d-62e1ceb2f187"
+   },
+   "dec": [
+    [
+     525,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "riddara55",
@@ -1175,7 +3440,28 @@ const AUTOS = {
    "kwh": 55.0,
    "garantiaBat": "",
    "aviso": "Consumo estimado con la autonomía que publica la marca.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-riddara-rd6-eco-55.html",
+    "f": "2026-12-02"
+   },
+   "dec": [
+    [
+     298,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
   }
  ],
  "na": [
@@ -1189,7 +3475,19 @@ const AUTOS = {
    "cubierta": 75,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp"
+    ],
+    "p": 7,
+    "b": 214,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-suzuki-alto-my2026.html",
+    "f": "2025-09-03"
+   }
   },
   {
    "id": "mobi",
@@ -1201,7 +3499,28 @@ const AUTOS = {
    "seg": "Citycar",
    "cubierta": 75,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil."
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 9,
+    "b": 247,
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-fiat-mobi-like-my2025.html",
+    "f": "2024-06-10"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2017,
+    "e": [
+     1,
+     2
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-mobi-2-airbags"
+   }
   },
   {
    "id": "kwid_evo",
@@ -1213,7 +3532,29 @@ const AUTOS = {
    "cubierta": 75,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en el Kwid Intense 1.0 de 2017.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "sens",
+     "cp"
+    ],
+    "p": 9,
+    "b": 290,
+    "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-renault-kwid-my2027.html",
+    "f": "2026-09-24"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2017,
+    "e": [
+     3,
+     3
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags"
+   }
   },
   {
    "id": "kwid_techno",
@@ -1225,7 +3566,30 @@ const AUTOS = {
    "cubierta": 75,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en el Kwid Intense 1.0 de 2017.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 8,
+    "b": 290,
+    "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-renault-kwid-my2027.html",
+    "f": "2026-09-24"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2017,
+    "e": [
+     3,
+     3
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags"
+   }
   },
   {
    "id": "kwid_bitono",
@@ -1237,7 +3601,17 @@ const AUTOS = {
    "cubierta": 75,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en el Kwid Intense 1.0 de 2017.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "nc": {
+    "o": "L",
+    "a": 2017,
+    "e": [
+     3,
+     3
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags"
+   }
   },
   {
    "id": "kwid",
@@ -1249,7 +3623,31 @@ const AUTOS = {
    "seg": "Citycar",
    "cubierta": 75,
    "hibrido": false,
-   "aviso": "Tiene caja manual y viene menos equipado que los eléctricos de su tamaño."
+   "aviso": "Tiene caja manual y viene menos equipado que los eléctricos de su tamaño.",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 290,
+    "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-renault-kwid-my2027.html",
+    "f": "2026-09-24"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2017,
+    "e": [
+     3,
+     3
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags"
+   }
   },
   {
    "id": "celerio",
@@ -1261,7 +3659,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 313,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-suzuki-celerio-my2026.html",
+    "f": "2025-08-18"
+   }
   },
   {
    "id": "mobitrek",
@@ -1273,7 +3685,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 247,
+    "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-fiat-mobi-trekking-my2023.html",
+    "f": "2023-02-28"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2017,
+    "e": [
+     1,
+     2
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-mobi-2-airbags"
+   }
   },
   {
    "id": "celerio_amt",
@@ -1285,7 +3719,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "",
-   "seg": "Citycar"
+   "seg": "Citycar",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 313,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-suzuki-celerio-my2026.html",
+    "f": "2025-08-18"
+   }
   },
   {
    "id": "c3live",
@@ -1297,7 +3745,26 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc"
+    ],
+    "p": null,
+    "b": 315,
+    "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-citroen-c3-10-mt.html",
+    "f": "2024-03-20"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023"
+   }
   },
   {
    "id": "swift",
@@ -1309,7 +3776,32 @@ const AUTOS = {
    "seg": "Hatchback",
    "cubierta": 75,
    "hibrido": true,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 7,
+    "b": 265,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-swift-hybrid-gl-india.html",
+    "f": "2026-12-04"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/suzuki/swift/1036/"
+   }
   },
   {
    "id": "hb20c",
@@ -1321,7 +3813,26 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc"
+    ],
+    "p": null,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+    "f": "2023-05-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+   }
   },
   {
    "id": "polotrack",
@@ -1333,7 +3844,27 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 10,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-volkswagen-polo-track-10-mpi.html",
+    "f": "2025-04-23"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     3
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags"
+   }
   },
   {
    "id": "sandero_life",
@@ -1345,7 +3876,24 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio sale de una sola lista, de noviembre de 2026. Confirmá que siga a la venta 0 km. Consumo medido por Autoblog en el Sandero Zen 1.0 (ciudad aproximado).",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [],
+    "p": null,
+    "b": 320,
+    "u": "https://www.autoblog.com.uy/2021/12/lanzamiento-renault-sandero-my2022.html",
+    "f": "2021-12-14"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+   }
   },
   {
    "id": "c3feel",
@@ -1357,7 +3905,28 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 315,
+    "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-citroen-c3-10-mt.html",
+    "f": "2024-03-20"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023"
+   }
   },
   {
    "id": "argoend",
@@ -1369,7 +3938,28 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "sens",
+     "cp"
+    ],
+    "p": 7,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-fiat-argo-endurance.html",
+    "f": "2025-06-16"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021"
+   }
   },
   {
    "id": "p208act",
@@ -1381,7 +3971,27 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 10.25,
+    "b": 311,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-peugeot-208-my2025-restyling.html",
+    "f": "2024-08-05"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     2
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
+   }
   },
   {
    "id": "sandero",
@@ -1393,7 +4003,27 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio sale de una sola lista, de noviembre de 2026. Confirmá que siga a la venta 0 km. Consumo medido por Autoblog en el Sandero Zen 1.0 (ciudad aproximado).",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [
+     "sens",
+     "cp"
+    ],
+    "p": null,
+    "b": 320,
+    "u": "https://www.autoblog.com.uy/2021/12/lanzamiento-renault-sandero-my2022.html",
+    "f": "2021-12-14"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+   }
   },
   {
    "id": "onixlt",
@@ -1405,7 +4035,28 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 8,
+    "b": 303,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+    "f": "2025-09-29"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     5,
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags"
+   }
   },
   {
    "id": "stepway",
@@ -1417,7 +4068,27 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio sale de una sola lista, de noviembre de 2026. Confirmá que siga a la venta 0 km. Consumo estimado a partir de un auto parecido.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [
+     "sens",
+     "cp"
+    ],
+    "p": null,
+    "b": 320,
+    "u": "https://www.autoblog.com.uy/2023/06/lanzamiento-renault-stepway-zen-10.html",
+    "f": "2023-06-22"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+   }
   },
   {
    "id": "swift_cvt",
@@ -1429,7 +4100,32 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 7,
+    "b": 265,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-swift-hybrid-gl-india.html",
+    "f": "2026-12-04"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/suzuki/swift/1036/"
+   }
   },
   {
    "id": "hb20p",
@@ -1441,7 +4137,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+    "f": "2023-05-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+   }
   },
   {
    "id": "p208sty",
@@ -1453,7 +4172,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 311,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-peugeot-208-my2025-restyling.html",
+    "f": "2024-08-05"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     2
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
+   }
   },
   {
    "id": "c3",
@@ -1465,7 +4208,16 @@ const AUTOS = {
    "seg": "Hatchback",
    "cubierta": 75,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023"
+   }
   },
   {
    "id": "argotrekmt",
@@ -1477,7 +4229,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-fiat-argo-my2023-facelift.html",
+    "f": "2023-02-27"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021"
+   }
   },
   {
    "id": "swift_glx",
@@ -1489,7 +4264,34 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo medido por Autoblog en el GLX M/T 2025.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 265,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-suzuki-swift-hybrid-my2027.html",
+    "f": "2026-11-18"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/suzuki/swift/1036/"
+   }
   },
   {
    "id": "stepway16",
@@ -1501,7 +4303,16 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio sale de una sola lista, de noviembre de 2026. Confirmá que siga a la venta 0 km. Consumo estimado a partir de un auto parecido.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+   }
   },
   {
    "id": "argo",
@@ -1513,7 +4324,30 @@ const AUTOS = {
    "seg": "Hatchback",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil."
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-fiat-argo-trekking-13-cvt.html",
+    "f": "2024-08-22"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021"
+   }
   },
   {
    "id": "onixltz",
@@ -1525,7 +4359,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 303,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+    "f": "2025-09-29"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     5,
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags"
+   }
   },
   {
    "id": "hb20",
@@ -1537,7 +4395,30 @@ const AUTOS = {
    "seg": "Hatchback",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+    "f": "2023-05-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+   }
   },
   {
    "id": "c3you",
@@ -1549,7 +4430,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 315,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-citroen-c3-you-10-turbo-200.html",
+    "f": "2025-02-03"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023"
+   }
   },
   {
    "id": "swift_glx_cvt",
@@ -1561,7 +4465,34 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 265,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-suzuki-swift-hybrid-my2027.html",
+    "f": "2026-11-18"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/suzuki/swift/1036/"
+   }
   },
   {
    "id": "p208",
@@ -1573,7 +4504,31 @@ const AUTOS = {
    "seg": "Hatchback",
    "cubierta": 100,
    "hibrido": true,
-   "aviso": "Consumo estimado a partir de la medición de Brasil."
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 311,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-208-t200-mhev.html",
+    "f": "2026-11-05"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     2
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
+   }
   },
   {
    "id": "mg3",
@@ -1585,7 +4540,34 @@ const AUTOS = {
    "seg": "Hatchback",
    "cubierta": 100,
    "hibrido": true,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 293,
+    "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-mg3-hybrid.html",
+    "f": "2026-02-02"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     4
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/mg-3-receives-four-stars-but-suffers-rare-and-serious-seat-failure-in-euro-ncap-crash-test/",
+    "t": "En la prueba falló la traba del asiento del conductor. MG se comprometió a rediseñarla."
+   }
   },
   {
    "id": "clio_zen",
@@ -1597,7 +4579,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio sale de una sola lista, de noviembre de 2026. Confirmá que siga a la venta 0 km. Consumo medido por Autoblog en el Intens; son los mejores registros de la prueba, no promedios.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 391,
+    "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-renault-clio-v.html",
+    "f": "2023-02-03"
+   }
   },
   {
    "id": "polo",
@@ -1609,7 +4605,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 6.5,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-polo-restyling.html",
+    "f": "2023-08-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     3
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags"
+   }
   },
   {
    "id": "onix",
@@ -1621,7 +4639,32 @@ const AUTOS = {
    "seg": "Hatchback",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Su consumo en ciudad va de 6,4 a 10,6 L/100 km según quién lo midió. Usamos el más bajo."
+   "aviso": "Su consumo en ciudad va de 6,4 a 10,6 L/100 km según quién lo midió. Usamos el más bajo.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 303,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+    "f": "2025-09-29"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     5,
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags"
+   }
   },
   {
    "id": "onixrs",
@@ -1633,7 +4676,32 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 303,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+    "f": "2025-09-29"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     5,
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags"
+   }
   },
   {
    "id": "hb20at",
@@ -1645,7 +4713,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+    "f": "2023-05-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+   }
   },
   {
    "id": "k3cross",
@@ -1657,7 +4748,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la GT-Line automática.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 14,
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-kia-k3-sedan-y-cross-lx-14.html",
+    "f": "2025-11-12"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross"
+   }
   },
   {
    "id": "stepway16cvt",
@@ -1669,7 +4784,16 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio sale de una sola lista, de noviembre de 2026. Confirmá que siga a la venta 0 km. Consumo estimado a partir de un auto parecido.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+   }
   },
   {
    "id": "p208gt",
@@ -1681,7 +4805,33 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 311,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-208-t200-mhev.html",
+    "f": "2026-11-05"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     2
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
+   }
   },
   {
    "id": "yaris",
@@ -1693,7 +4843,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio es de febrero de 2026. Confirmalo. Consumo estimado a partir de un auto parecido.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 6.8,
+    "b": 310,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-toyota-yaris-hatch-my2026.html",
+    "f": "2026-02-04"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     2
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/toyota-yaris-sedan-hatchback-6-airbags"
+   }
   },
   {
    "id": "clio",
@@ -1705,7 +4877,21 @@ const AUTOS = {
    "cubierta": 135,
    "hibrido": false,
    "aviso": "El precio sale de una sola lista, de noviembre de 2026. Confirmá que siga a la venta 0 km. Consumo medido por Autoblog en el Intens; son los mejores registros de la prueba, no promedios.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 391,
+    "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-renault-clio-v.html",
+    "f": "2023-02-03"
+   }
   },
   {
    "id": "polo_high",
@@ -1717,7 +4903,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-polo-restyling.html",
+    "f": "2023-08-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     3
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags"
+   }
   },
   {
    "id": "k3crossat",
@@ -1729,7 +4938,33 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la GT-Line automática.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 14,
+    "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-kia-k3-sedan-y-k3-cross.html",
+    "f": "2024-03-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross"
+   }
   },
   {
    "id": "yaris_s",
@@ -1741,7 +4976,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio es de febrero de 2026. Confirmalo. Consumo estimado a partir de un auto parecido.",
-   "seg": "Hatchback"
+   "seg": "Hatchback",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 6.8,
+    "b": 310,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-toyota-yaris-hatch-my2026.html",
+    "f": "2026-02-04"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     2
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/toyota-yaris-sedan-hatchback-6-airbags"
+   }
   },
   {
    "id": "soluto",
@@ -1753,7 +5012,19 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la versión manual de 2019.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 2,
+    "s": [
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 7,
+    "b": 475,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-kia-soluto-my2026.html",
+    "f": "2026-06-10"
+   }
   },
   {
    "id": "hb20s",
@@ -1765,7 +5036,26 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc"
+    ],
+    "p": null,
+    "b": 475,
+    "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+    "f": "2023-05-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+   }
   },
   {
    "id": "dzire",
@@ -1777,7 +5067,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 378,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-suzuki-dzire-hybrid.html",
+    "f": "2025-05-07"
+   }
   },
   {
    "id": "logan",
@@ -1789,7 +5093,16 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio sale de una sola lista, de noviembre de 2026. Confirmá que siga a la venta 0 km. Consumo estimado a partir de un auto parecido.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+   }
   },
   {
    "id": "onixplt",
@@ -1801,7 +5114,28 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 8,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+    "f": "2025-09-29"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     5,
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-plus-6-airbags"
+   }
   },
   {
    "id": "solutoat",
@@ -1813,7 +5147,19 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la versión manual de 2019.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 2,
+    "s": [
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 7,
+    "b": 475,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-kia-soluto-my2026.html",
+    "f": "2026-06-10"
+   }
   },
   {
    "id": "hb20sp",
@@ -1825,7 +5171,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 475,
+    "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+    "f": "2023-05-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+   }
   },
   {
    "id": "dzire_cvt",
@@ -1837,7 +5206,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 378,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-suzuki-dzire-hybrid.html",
+    "f": "2025-05-07"
+   }
   },
   {
    "id": "onixpltz",
@@ -1849,7 +5232,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+    "f": "2025-09-29"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     5,
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-plus-6-airbags"
+   }
   },
   {
    "id": "hb20s16",
@@ -1861,7 +5268,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 475,
+    "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+    "f": "2023-05-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+   }
   },
   {
    "id": "k3",
@@ -1873,7 +5303,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la GT-Line automática.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 544,
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-kia-k3-sedan-y-cross-lx-14.html",
+    "f": "2025-11-12"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross"
+   }
   },
   {
    "id": "versadrive",
@@ -1885,7 +5339,20 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "sens",
+     "cp"
+    ],
+    "p": 7,
+    "b": 424,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-drive.html",
+    "f": "2026-07-27"
+   }
   },
   {
    "id": "virtus",
@@ -1897,7 +5364,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 6.5,
+    "b": 521,
+    "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-virtus-restyling.html",
+    "f": "2023-08-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags"
+   }
   },
   {
    "id": "onixpp",
@@ -1909,7 +5398,32 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+    "f": "2025-09-29"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     5,
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-plus-6-airbags"
+   }
   },
   {
    "id": "versasense",
@@ -1921,7 +5435,19 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cp"
+    ],
+    "p": 9,
+    "b": 466,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+    "f": "2026-07-27"
+   }
   },
   {
    "id": "versa",
@@ -1933,7 +5459,19 @@ const AUTOS = {
    "seg": "Sedán",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil."
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cp"
+    ],
+    "p": 9,
+    "b": 466,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+    "f": "2026-07-27"
+   }
   },
   {
    "id": "k3at",
@@ -1945,7 +5483,33 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la GT-Line automática.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 544,
+    "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-kia-k3-sedan-y-k3-cross.html",
+    "f": "2024-03-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross"
+   }
   },
   {
    "id": "virtus_comf",
@@ -1957,7 +5521,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 6.5,
+    "b": 521,
+    "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-virtus-restyling.html",
+    "f": "2023-08-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags"
+   }
   },
   {
    "id": "versaadv",
@@ -1969,7 +5557,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 482,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+    "f": "2026-07-27"
+   }
   },
   {
    "id": "virtus_high",
@@ -1981,7 +5583,32 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 521,
+    "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-virtus-restyling.html",
+    "f": "2023-08-17"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags"
+   }
   },
   {
    "id": "corolla",
@@ -1993,7 +5620,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo medido por Autoblog en el SE-G 2019, unidad con solo 36 km.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 471,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-toyota-corolla-my2025.html",
+    "f": "2025-06-10"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     4
+    ],
+    "n": 7,
+    "u": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024"
+   }
   },
   {
    "id": "corolla_seg",
@@ -2005,7 +5654,34 @@ const AUTOS = {
    "cubierta": 135,
    "hibrido": true,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo medido por Autoblog en el SE-G 2019, unidad con solo 36 km.",
-   "seg": "Sedán"
+   "seg": "Sedán",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 471,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-toyota-corolla-my2025.html",
+    "f": "2025-06-10"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     4
+    ],
+    "n": 7,
+    "u": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024"
+   }
   },
   {
    "id": "basaltlive",
@@ -2017,7 +5693,27 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 10,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+    "f": "2025-05-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags"
+   }
   },
   {
    "id": "basaltfeel",
@@ -2029,7 +5725,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+    "f": "2025-05-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags"
+   }
   },
   {
    "id": "gx3gb",
@@ -2041,7 +5759,19 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en el GX3 manual de 2019, con motor 1.5.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 2,
+    "s": [
+     "cam",
+     "sens",
+     "alea"
+    ],
+    "p": 8,
+    "b": 260,
+    "u": "https://www.autoblog.com.uy/2023/09/lanzamiento-geely-gx3-pro-gb-y-gc-15-mt.html",
+    "f": "2023-09-26"
+   }
   },
   {
    "id": "tiggo2",
@@ -2053,7 +5783,16 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "nc": {
+    "o": "L",
+    "a": 2026,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags"
+   }
   },
   {
    "id": "gx3gc",
@@ -2065,7 +5804,20 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en el GX3 manual de 2019, con motor 1.5.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 2,
+    "s": [
+     "cam",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 8,
+    "b": 260,
+    "u": "https://www.autoblog.com.uy/2023/09/lanzamiento-geely-gx3-pro-gb-y-gc-15-mt.html",
+    "f": "2023-09-26"
+   }
   },
   {
    "id": "basalt",
@@ -2077,7 +5829,30 @@ const AUTOS = {
    "seg": "SUV chico",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil."
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+    "f": "2025-05-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags"
+   }
   },
   {
    "id": "gx3gf",
@@ -2089,7 +5864,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en el GX3 manual de 2019, con motor 1.5.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 8,
+    "b": 260,
+    "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-geely-gx3-pro.html",
+    "f": "2023-02-01"
+   }
   },
   {
    "id": "tiggo2cvt",
@@ -2101,7 +5890,16 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "nc": {
+    "o": "L",
+    "a": 2026,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags"
+   }
   },
   {
    "id": "tera_trend",
@@ -2113,7 +5911,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "sens",
+     "cp"
+    ],
+    "p": 10.1,
+    "b": 350,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+    "f": "2025-07-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+   }
   },
   {
    "id": "fronx",
@@ -2125,7 +5945,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo homologado en Chile (16,7 y 20,4 km por litro). En la calle suele gastar más.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 304,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-suzuki-fronx-hybrid-gl.html",
+    "f": "2024-11-26"
+   }
   },
   {
    "id": "pulsemt",
@@ -2137,7 +5971,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 370,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-fiat-pulse-my2026-facelift.html",
+    "f": "2026-03-03"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     2
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags"
+   }
   },
   {
    "id": "avenger",
@@ -2149,7 +6006,33 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 321,
+    "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-jeep-avenger-hybrid-mhev.html",
+    "f": "2026-08-25"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/",
+    "t": "Probaron el Avenger eléctrico."
+   }
   },
   {
    "id": "magnite",
@@ -2161,7 +6044,22 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la Exclusive CVT.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 336,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
+    "f": "2025-07-16"
+   }
   },
   {
    "id": "fronx_at",
@@ -2173,7 +6071,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo homologado en Chile (16,7 y 20,4 km por litro). En la calle suele gastar más.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 304,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-suzuki-fronx-hybrid-gl.html",
+    "f": "2024-11-26"
+   }
   },
   {
    "id": "nivus_mt",
@@ -2185,7 +6097,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 415,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+    "f": "2025-03-13"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags"
+   }
   },
   {
    "id": "kardian_evo",
@@ -2197,7 +6132,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "El precio es de setiembre de 2025. Confirmalo. Consumo medido por Autoblog en la Première Edition (mismo motor y caja).",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 10.1,
+    "b": 358,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+    "f": "2025-09-01"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025"
+   }
   },
   {
    "id": "pulsecvt",
@@ -2209,7 +6166,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 370,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-fiat-pulse-my2026-facelift.html",
+    "f": "2026-03-03"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     2
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags"
+   }
   },
   {
    "id": "fronx_glx",
@@ -2221,7 +6201,22 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo homologado en Chile (16,7 y 20,4 km por litro). En la calle suele gastar más.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 304,
+    "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-suzuki-fronx-hybrid.html",
+    "f": "2023-10-13"
+   }
   },
   {
    "id": "magnitecvt",
@@ -2233,7 +6228,22 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la Exclusive CVT.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 336,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
+    "f": "2025-07-16"
+   }
   },
   {
    "id": "tera_comf",
@@ -2245,7 +6255,32 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en la High.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 350,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+    "f": "2025-07-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+   }
   },
   {
    "id": "sonic",
@@ -2257,7 +6292,23 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "bsm",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 392,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-chevrolet-sonic.html",
+    "f": "2026-05-08"
+   }
   },
   {
    "id": "kardian",
@@ -2269,7 +6320,31 @@ const AUTOS = {
    "cubierta": 135,
    "hibrido": false,
    "aviso": "El precio es de setiembre de 2025. Confirmalo. Consumo medido por Autoblog en la Première Edition (mismo motor y caja).",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 358,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+    "f": "2025-09-01"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025"
+   }
   },
   {
    "id": "tracker",
@@ -2281,7 +6356,19 @@ const AUTOS = {
    "seg": "SUV chico",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp"
+    ],
+    "p": 8,
+    "b": 393,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-tracker-my2026.html",
+    "f": "2025-09-08"
+   }
   },
   {
    "id": "avengerl",
@@ -2293,7 +6380,34 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 321,
+    "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-jeep-avenger-hybrid-mhev.html",
+    "f": "2026-08-25"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/",
+    "t": "Probaron el Avenger eléctrico."
+   }
   },
   {
    "id": "fronx_glx_at",
@@ -2305,7 +6419,22 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo homologado en Chile (16,7 y 20,4 km por litro). En la calle suele gastar más.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 304,
+    "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-suzuki-fronx-hybrid.html",
+    "f": "2023-10-13"
+   }
   },
   {
    "id": "tcross_mt",
@@ -2317,7 +6446,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 373,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+    "f": "2024-08-15"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
+   }
   },
   {
    "id": "tera",
@@ -2329,7 +6481,33 @@ const AUTOS = {
    "seg": "SUV chico",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": "El precio es de setiembre de 2025. Confirmalo."
+   "aviso": "El precio es de setiembre de 2025. Confirmalo.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 350,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+    "f": "2025-07-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+   }
   },
   {
    "id": "pulse",
@@ -2341,7 +6519,31 @@ const AUTOS = {
    "seg": "SUV chico",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 370,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-fiat-pulse-my2026-facelift.html",
+    "f": "2026-03-03"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     2
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags"
+   }
   },
   {
    "id": "nivus",
@@ -2353,7 +6555,32 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en el Nivus Highline 200 TSI 2021 (mismo motor).",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 415,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+    "f": "2025-03-13"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags"
+   }
   },
   {
    "id": "tera_outfit",
@@ -2365,7 +6592,33 @@ const AUTOS = {
    "cubierta": 135,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en la High.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 350,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+    "f": "2025-07-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+   }
   },
   {
    "id": "kardian_iconic",
@@ -2377,7 +6630,34 @@ const AUTOS = {
    "cubierta": 135,
    "hibrido": false,
    "aviso": "El precio es de setiembre de 2025. Confirmalo. Consumo medido por Autoblog en la Première Edition (mismo motor y caja).",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 358,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+    "f": "2025-09-01"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025"
+   }
   },
   {
    "id": "tcross",
@@ -2389,7 +6669,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo medido por Autoblog en el T-Cross Highline 200 TSI 2021 (mismo motor).",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 373,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+    "f": "2024-08-15"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
+   }
   },
   {
    "id": "trackerltz",
@@ -2401,7 +6704,23 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 393,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-tracker-my2026.html",
+    "f": "2025-09-08"
+   }
   },
   {
    "id": "nivus_high",
@@ -2413,7 +6732,33 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en el Nivus Highline 200 TSI 2021 (mismo motor).",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 415,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+    "f": "2025-03-13"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags"
+   }
   },
   {
    "id": "yariscross_xei",
@@ -2425,7 +6770,34 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo medido por Autoblog en la SEG.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 391,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-toyota-yaris-cross-hybrid.html",
+    "f": "2025-12-05"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     2
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/toyota-yaris-cross-6-airbags"
+   }
   },
   {
    "id": "tcross_comf",
@@ -2437,7 +6809,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en el T-Cross Highline 200 TSI 2021 (mismo motor).",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 373,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+    "f": "2024-08-15"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
+   }
   },
   {
    "id": "trackerpre",
@@ -2449,7 +6845,24 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 393,
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-chevrolet-tracker-premier.html",
+    "f": "2025-11-04"
+   }
   },
   {
    "id": "yariscross",
@@ -2461,7 +6874,36 @@ const AUTOS = {
    "seg": "SUV chico",
    "cubierta": 135,
    "hibrido": true,
-   "aviso": "El precio es de marzo de 2026. Confirmalo."
+   "aviso": "El precio es de marzo de 2026. Confirmalo.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10,
+    "b": 391,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-toyota-yaris-cross-hybrid.html",
+    "f": "2025-12-05"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     2
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/toyota-yaris-cross-6-airbags"
+   }
   },
   {
    "id": "tcross_high",
@@ -2473,7 +6915,33 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en el T-Cross Highline 200 TSI 2021 (mismo motor).",
-   "seg": "SUV chico"
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 373,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+    "f": "2024-08-15"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
+   }
   },
   {
    "id": "jolionmt",
@@ -2485,7 +6953,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la versión 2022.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 430,
+    "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-haval-jolion-facelift.html",
+    "f": "2024-10-21"
+   }
   },
   {
    "id": "jolion",
@@ -2497,7 +6979,23 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido en la versión 2022.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 430,
+    "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-haval-jolion-facelift.html",
+    "f": "2024-10-21"
+   }
   },
   {
    "id": "duster",
@@ -2509,7 +7007,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo medido por Autoblog en el Duster 2020 1.6 M/T.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 8,
+    "b": 475,
+    "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+    "f": "2024-03-20"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+   }
   },
   {
    "id": "duster_cvt",
@@ -2521,7 +7041,29 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo medido por Autoblog en el Duster 2020 1.6 CVT.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 8,
+    "b": 475,
+    "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+    "f": "2024-03-20"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+   }
   },
   {
    "id": "fastback",
@@ -2533,7 +7075,31 @@ const AUTOS = {
    "seg": "SUV",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 600,
+    "u": "https://www.autoblog.com.uy/2024/02/lanzamiento-fiat-fastback-my2024.html",
+    "f": "2024-02-02"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2026,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags"
+   }
   },
   {
    "id": "wrvsport",
@@ -2545,7 +7111,24 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 458,
+    "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-honda-wr-v-sport-15-cvt.html",
+    "f": "2026-09-21"
+   }
   },
   {
    "id": "p2008",
@@ -2557,7 +7140,34 @@ const AUTOS = {
    "seg": "SUV",
    "cubierta": 135,
    "hibrido": true,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.3,
+    "b": 403,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-2008-t200-mhev.html",
+    "f": "2026-11-05"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     1
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/peugeot-2008-4-airbags"
+   }
   },
   {
    "id": "tiggo4",
@@ -2569,7 +7179,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo medido por Autotest, de Argentina. En ruta, a 100 km/h.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 342,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-chery-tiggo-4-hybrid.html",
+    "f": "2025-06-17"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     4
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/mercedes-star-shines-bright-as-euro-ncap-s-final-results-deliver-safer-options-for-every-buyer/s/145a210d-bb9e-4ade-bf34-e205256b285b"
+   }
   },
   {
    "id": "fastbackimp",
@@ -2581,7 +7214,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 600,
+    "u": "https://www.autoblog.com.uy/2024/02/lanzamiento-fiat-fastback-my2024.html",
+    "f": "2024-02-02"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2026,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags"
+   }
   },
   {
    "id": "creta",
@@ -2593,7 +7250,21 @@ const AUTOS = {
    "seg": "SUV",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 422,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-hyundai-creta-my2025.html",
+    "f": "2025-04-02"
+   }
   },
   {
    "id": "wrv",
@@ -2605,7 +7276,24 @@ const AUTOS = {
    "seg": "SUV",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil."
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 458,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-honda-wr-v-ex-15-cvt.html",
+    "f": "2026-05-11"
+   }
   },
   {
    "id": "cityraygc",
@@ -2617,7 +7305,20 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": 571,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-geely-cityray.html",
+    "f": "2025-03-28"
+   }
   },
   {
    "id": "renegade",
@@ -2629,7 +7330,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8.4,
+    "b": 385,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-jeep-renegade-altitude-13.html",
+    "f": "2025-08-14"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     1
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/jeep-renegade-2-airbags-2023"
+   }
   },
   {
    "id": "p2008gt",
@@ -2641,7 +7366,35 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.3,
+    "b": 403,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-2008-t200-mhev.html",
+    "f": "2026-11-05"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     1
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/peugeot-2008-4-airbags"
+   }
   },
   {
    "id": "duster_iconic",
@@ -2653,7 +7406,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo medido por Autoblog en el Duster 2020 1.6 CVT.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp"
+    ],
+    "p": 8,
+    "b": 475,
+    "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+    "f": "2024-03-20"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+   }
   },
   {
    "id": "tiggo4p",
@@ -2665,7 +7442,35 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Consumo medido por Autotest, de Argentina. En ruta, a 100 km/h.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 342,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-chery-tiggo-4-hybrid.html",
+    "f": "2025-06-17"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     4
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/safercars/mercedes-star-shines-bright-as-euro-ncap-s-final-results-deliver-safer-options-for-every-buyer/s/145a210d-bb9e-4ade-bf34-e205256b285b"
+   }
   },
   {
    "id": "duster_t",
@@ -2677,7 +7482,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp"
+    ],
+    "p": 8,
+    "b": 475,
+    "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+    "f": "2024-03-20"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2021,
+    "e": [
+     0
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+   }
   },
   {
    "id": "wrvexl",
@@ -2689,7 +7518,24 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 458,
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-honda-wr-v_01134291704.html",
+    "f": "2025-11-27"
+   }
   },
   {
    "id": "cityray",
@@ -2701,7 +7547,27 @@ const AUTOS = {
    "seg": "SUV",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": 571,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-geely-cityray.html",
+    "f": "2025-03-28"
+   }
   },
   {
    "id": "kickssense",
@@ -2713,7 +7579,34 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": "454 a 479",
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-nissan-kicks.html",
+    "f": "2025-11-13"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/nissan-nuevo-kicks-6-airbags-2025"
+   }
   },
   {
    "id": "cretalim",
@@ -2725,7 +7618,26 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 422,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-hyundai-creta-my2025.html",
+    "f": "2025-04-02"
+   }
   },
   {
    "id": "kicks",
@@ -2737,7 +7649,34 @@ const AUTOS = {
    "seg": "SUV",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": ""
+   "aviso": "",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": "454 a 479",
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-nissan-kicks.html",
+    "f": "2025-11-13"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/nissan-nuevo-kicks-6-airbags-2025"
+   }
   },
   {
    "id": "cityraygf",
@@ -2749,7 +7688,27 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": 571,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-geely-cityray.html",
+    "f": "2025-03-28"
+   }
   },
   {
    "id": "hrv",
@@ -2761,7 +7720,25 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 354,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-honda-hr-v-my2026-facelift.html",
+    "f": "2025-10-08"
+   }
   },
   {
    "id": "compass",
@@ -2773,7 +7750,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8.4,
+    "b": 390,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-jeep-compass-my2025.html",
+    "f": "2025-02-26"
+   }
   },
   {
    "id": "boreal_evo",
@@ -2785,7 +7776,33 @@ const AUTOS = {
    "cubierta": 135,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en la Iconic.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 586,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-renault-boreal.html",
+    "f": "2026-04-23"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/renault-boreal-6-airbags"
+   }
   },
   {
    "id": "kicksexc",
@@ -2797,7 +7814,35 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": "454 a 479",
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-nissan-kicks.html",
+    "f": "2025-11-13"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/nissan-nuevo-kicks-6-airbags-2025"
+   }
   },
   {
    "id": "corollacross",
@@ -2809,7 +7854,24 @@ const AUTOS = {
    "cubierta": 135,
    "hibrido": true,
    "aviso": "Consumo medido por Autoblog en el SE-G 2021.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 440,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
+    "f": "2025-08-19"
+   }
   },
   {
    "id": "kona",
@@ -2821,7 +7883,32 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 466,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-hyundai-kona-hybrid-my2027.html",
+    "f": "2026-11-30"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2023,
+    "e": [
+     4
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/images-and-videos/all/hyundai-kona---euro-ncap-2023-results---4-stars/s/8f489793-0cc1-4801-a788-d97aa89a5c1c"
+   }
   },
   {
    "id": "boreal",
@@ -2833,7 +7920,36 @@ const AUTOS = {
    "cubierta": 135,
    "hibrido": false,
    "aviso": "El precio es de mayo de 2026. Confirmalo. Consumo medido por Autoblog en la Iconic.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10,
+    "b": 586,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-renault-boreal.html",
+    "f": "2026-04-23"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/renault-boreal-6-airbags"
+   }
   },
   {
    "id": "taos",
@@ -2845,7 +7961,32 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en la Highline.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 498,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-volkswagen-taos-my2026.html",
+    "f": "2026-05-01"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-taos-6-airbags-2025"
+   }
   },
   {
    "id": "corollacross_seg",
@@ -2857,7 +7998,27 @@ const AUTOS = {
    "cubierta": 135,
    "hibrido": true,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo medido por Autoblog en el SE-G 2021.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9,
+    "b": 440,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
+    "f": "2025-08-19"
+   }
   },
   {
    "id": "taos_high",
@@ -2869,7 +8030,35 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo medido por Autoblog en la Highline.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10,
+    "b": 498,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-volkswagen-taos-my2026.html",
+    "f": "2026-05-01"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-taos-6-airbags-2025"
+   }
   },
   {
    "id": "rav4",
@@ -2881,7 +8070,34 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": true,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo medido en la generación anterior.",
-   "seg": "SUV"
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 514,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-toyota-rav4-hybrid.html",
+    "f": "2026-05-20"
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/toyota/rav4/1260/"
+   }
   },
   {
    "id": "stradaend",
@@ -2893,7 +8109,26 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc"
+    ],
+    "p": null,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-fiat-strada-my2024.html",
+    "f": "2023-10-20"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     1
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-simple-2-airbags"
+   }
   },
   {
    "id": "saveiro",
@@ -2905,7 +8140,18 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 9,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/09/lanzamiento-volkswagen-saveiro-my2025.html",
+    "f": "2024-09-09"
+   }
   },
   {
    "id": "strada",
@@ -2917,7 +8163,30 @@ const AUTOS = {
    "seg": "Pickup",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil."
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-fiat-strada-my2024.html",
+    "f": "2023-10-20"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     1
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-doble-4-airbags"
+   }
   },
   {
    "id": "saveiro_cd",
@@ -2929,7 +8198,18 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 9,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/09/lanzamiento-volkswagen-saveiro-my2025.html",
+    "f": "2024-09-09"
+   }
   },
   {
    "id": "oroch_cargo",
@@ -2941,7 +8221,17 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc"
+    ],
+    "p": null,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+    "f": "2022-06-06"
+   }
   },
   {
    "id": "montanalt",
@@ -2953,7 +8243,28 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "cp"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+    "f": "2026-11-10"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags"
+   }
   },
   {
    "id": "stradavol",
@@ -2965,7 +8276,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-fiat-strada-my2024.html",
+    "f": "2023-10-20"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     1
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-doble-4-airbags"
+   }
   },
   {
    "id": "oroch_zen",
@@ -2977,7 +8311,18 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "sens"
+    ],
+    "p": null,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+    "f": "2022-06-06"
+   }
   },
   {
    "id": "oroch_outsider",
@@ -2989,7 +8334,21 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2023/09/lanzamiento-renault-oroch-intens.html",
+    "f": "2023-09-13"
+   }
   },
   {
    "id": "montana",
@@ -3001,7 +8360,29 @@ const AUTOS = {
    "seg": "Pickup",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil."
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+    "f": "2026-11-10"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags"
+   }
   },
   {
    "id": "oroch",
@@ -3013,7 +8394,19 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "sens",
+     "cp"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+    "f": "2022-06-06"
+   }
   },
   {
    "id": "montanapre",
@@ -3025,7 +8418,30 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+    "f": "2026-11-10"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags"
+   }
   },
   {
    "id": "toro",
@@ -3037,7 +8453,31 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8.4,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/04/lanzamiento-fiat-toro-freedom-13-t270.html",
+    "f": "2024-04-08"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2018,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags"
+   }
   },
   {
    "id": "torovol",
@@ -3049,7 +8489,33 @@ const AUTOS = {
    "cubierta": 100,
    "hibrido": false,
    "aviso": "Consumo estimado a partir de la medición de Brasil.",
-   "seg": "Pickup"
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-fiat-toro-my2026-restyling.html",
+    "f": "2026-05-18"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2018,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags"
+   }
   }
  ]
 };
@@ -9210,5 +14676,4505 @@ const FUENTES = [
   "t": "estimado",
   "d": true,
   "o": "Supuesto nuestro. Varios bancos financian hasta el 100%."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Changan Lumin: equipamiento y baúl",
+  "v": "2 airbags, baúl de 104 litros",
+  "f": "2026-04-08",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-changan-lumin.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Changan Lumin: autonomía que declara la marca",
+  "v": "205 km CLTC, 190 km NEDC",
+  "f": "2026-04-08",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-changan-lumin.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Wuling Macaron Youth: equipamiento y baúl",
+  "v": "2 airbags, baúl de 123 litros",
+  "f": "2026-04-07",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-wuling-macaron.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Wuling Macaron Youth: autonomía que declara la marca",
+  "v": "215 km CLTC",
+  "f": "2026-04-07",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-wuling-macaron.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "JMC JMEV 2: equipamiento y baúl",
+  "v": "2 airbags, baúl de 105 litros",
+  "f": "2026-06-09",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-jmc-jmev-2.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "JMC JMEV 2: autonomía que declara la marca",
+  "v": "200 km CLTC, 177 km NEDC",
+  "f": "2026-06-09",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-jmc-jmev-2.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MCrown Mini EV4: equipamiento y baúl",
+  "v": "2 airbags, baúl de 123 litros",
+  "f": "2026-11-04",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-mcrown-mini-ev4.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MCrown Mini EV4: autonomía que declara la marca",
+  "v": "205 km CLTC",
+  "f": "2026-11-04",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-mcrown-mini-ev4.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Wuling Mini EV: equipamiento y baúl",
+  "v": "2 airbags, baúl de 123 litros",
+  "f": "2026-05-14",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-mini-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Wuling Mini EV: autonomía que declara la marca",
+  "v": "301 km CLTC",
+  "f": "2026-05-14",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-mini-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BAW E7 Pro: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2026-07-06",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-baw-e7-pro.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BAW E7 Pro: autonomía que declara la marca",
+  "v": "260 km CLTC",
+  "f": "2026-07-06",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-baw-e7-pro.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kaiyi e-Qute 04 28 kWh: equipamiento y baúl",
+  "v": "2 airbags, baúl de 237 litros",
+  "f": "2026-06-12",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Kaiyi e-Qute 04 28 kWh: autonomía que declara la marca",
+  "v": "301 km CLTC",
+  "f": "2026-06-12",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kaiyi e-Qute 04 40 kWh: equipamiento y baúl",
+  "v": "2 airbags, baúl de 237 litros",
+  "f": "2026-06-12",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Kaiyi e-Qute 04 40 kWh: autonomía que declara la marca",
+  "v": "401 km CLTC",
+  "f": "2026-06-12",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "JMC JMEV 3 Easy: equipamiento y baúl",
+  "v": "2 airbags, baúl de 250 litros",
+  "f": "2026-12-21",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "JMC JMEV 3 Easy: autonomía que declara la marca",
+  "v": "320 km CLTC",
+  "f": "2026-12-21",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Seagull GLi: equipamiento y baúl",
+  "v": "4 airbags, baúl de 230 litros",
+  "f": "2025-06-30",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-byd-seagull-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD Seagull GLi: autonomía que declara la marca",
+  "v": "300 km",
+  "f": "2025-06-30",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-byd-seagull-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Una fuente dice ciclo CLTC y otra NEDC."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "JMC JMEV 3 Easy Plus: equipamiento y baúl",
+  "v": "6 airbags, baúl de 250 litros",
+  "f": "2026-12-21",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "JMC JMEV 3 Easy Plus: autonomía que declara la marca",
+  "v": "320 km CLTC",
+  "f": "2026-12-21",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Seagull GSi: equipamiento y baúl",
+  "v": "6 airbags, baúl de 230 litros",
+  "f": "2025-06-30",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-byd-seagull-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD Seagull GSi: autonomía que declara la marca",
+  "v": "380 km",
+  "f": "2025-06-30",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-byd-seagull-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Una fuente dice ciclo CLTC y otra NEDC."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Seagull Surf: equipamiento y baúl",
+  "v": "6 airbags, baúl de 308 litros",
+  "f": "2025-09-25",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-byd-seagull-surf.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "BYD Seagull Surf: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/byd-dolphin-surf---euro-ncap-2025-results---5-stars/s/a8b9bc0b-32e1-4c4e-8bf2-37ea5e70eb34",
+  "t": "mercado",
+  "d": false,
+  "o": "Allá se llama Dolphin Surf."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD Seagull Surf: autonomía que declara la marca",
+  "v": "380 km NEDC",
+  "f": "2025-09-25",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-byd-seagull-surf.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Dongfeng Nammi 330: equipamiento y baúl",
+  "v": "2 airbags, baúl de 309 litros",
+  "f": "2026-05-18",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-dongfeng-nammi-330-314-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Dongfeng Nammi 330: autonomía que declara la marca",
+  "v": "330 km CLTC",
+  "f": "2026-05-18",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-dongfeng-nammi-330-314-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Wuling Binguo: equipamiento y baúl",
+  "v": "4 airbags, baúl de 395 litros",
+  "f": "2026-05-29",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-binguo-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Wuling Binguo: autonomía que declara la marca",
+  "v": "410 km CLTC",
+  "f": "2026-05-29",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-binguo-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely EX2 Pro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 375 litros",
+  "f": "2026-01-12",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-geely-ex2.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Geely EX2 Pro: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/geely/e2/1246/",
+  "t": "mercado",
+  "d": false,
+  "o": "Allá se llama E2."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Geely EX2 Pro: autonomía que declara la marca",
+  "v": "395 km NEDC, 325 km WLTP",
+  "f": "2026-01-12",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-geely-ex2.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Dongfeng Nammi 330 EU: equipamiento y baúl",
+  "v": "6 airbags, baúl de 309 litros",
+  "f": "2026-02-05",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-dongfeng-nammi-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Dongfeng Nammi 330 EU: autonomía que declara la marca",
+  "v": "330 km CLTC",
+  "f": "2026-02-05",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-dongfeng-nammi-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chery QQ EV Comfort: equipamiento y baúl",
+  "v": "6 airbags, baúl de 375 litros",
+  "f": "2026-11-23",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Chery QQ EV Comfort: autonomía que declara la marca",
+  "v": "400 km NEDC, 310 km WLTP",
+  "f": "2026-11-23",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MG4 EV Urban Comfort: equipamiento y baúl",
+  "v": "7 airbags, baúl de 382 litros",
+  "f": "2026-08-27",
+  "l": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "MG4 EV Urban Comfort: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/mg/mg4+ev+urban/1156/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MG4 EV Urban Comfort: autonomía que declara la marca",
+  "v": "325 km WLTP",
+  "f": "2026-08-27",
+  "l": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GAC Aion UT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 340 litros",
+  "f": "2025-12-08",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-gac-aion-ut.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "GAC Aion UT: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/aion/ut/1236/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "GAC Aion UT: autonomía que declara la marca",
+  "v": "400 km NEDC",
+  "f": "2025-12-08",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-gac-aion-ut.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "JAC Ytterby: equipamiento y baúl",
+  "v": "6 airbags, baúl de 250 litros",
+  "f": "2026-03-26",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-jac-ytterby-european.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "JAC Ytterby: autonomía que declara la marca",
+  "v": "320 km NEDC",
+  "f": "2026-03-26",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-jac-ytterby-european.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely EX2 Max: equipamiento y baúl",
+  "v": "6 airbags, baúl de 375 litros",
+  "f": "2026-01-12",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-geely-ex2.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Geely EX2 Max: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/geely/e2/1246/",
+  "t": "mercado",
+  "d": false,
+  "o": "Allá se llama E2."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Geely EX2 Max: autonomía que declara la marca",
+  "v": "395 km NEDC, 325 km WLTP",
+  "f": "2026-01-12",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-geely-ex2.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Dongfeng Nammi 430 EU: equipamiento y baúl",
+  "v": "6 airbags, baúl de 309 litros",
+  "f": "2026-02-05",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-dongfeng-nammi-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Dongfeng Nammi 430 EU: autonomía que declara la marca",
+  "v": "430 km CLTC",
+  "f": "2026-02-05",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-dongfeng-nammi-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chery QQ EV Luxury: equipamiento y baúl",
+  "v": "6 airbags, baúl de 375 litros",
+  "f": "2026-11-23",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Chery QQ EV Luxury: autonomía que declara la marca",
+  "v": "400 km NEDC, 310 km WLTP",
+  "f": "2026-11-23",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MG4 EV Urban Deluxe: equipamiento y baúl",
+  "v": "7 airbags, baúl de 382 litros",
+  "f": "2026-08-27",
+  "l": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "MG4 EV Urban Deluxe: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/mg/mg4+ev+urban/1156/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MG4 EV Urban Deluxe: autonomía que declara la marca",
+  "v": "325 km WLTP",
+  "f": "2026-08-27",
+  "l": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Arcfox T1 Full: equipamiento y baúl",
+  "v": "4 airbags, baúl de 459 litros",
+  "f": "2026-05-26",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-arcfox-t1.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Arcfox T1 Full: autonomía que declara la marca",
+  "v": "375 km NEDC, 315 km WLTP",
+  "f": "2026-05-26",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-arcfox-t1.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MG4 Standard: equipamiento y baúl",
+  "v": "6 airbags, baúl de 363 litros",
+  "f": "2024-10-31",
+  "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-mg4-standard-2wd-51-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "MG4 Standard: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MG4 Standard: autonomía que declara la marca",
+  "v": "350 km WLTP",
+  "f": "2024-10-31",
+  "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-mg4-standard-2wd-51-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GAC Aion UT Max: equipamiento y baúl",
+  "v": "6 airbags, baúl de 340 litros",
+  "f": "2025-12-08",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-gac-aion-ut.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "GAC Aion UT Max: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/aion/ut/1236/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "GAC Aion UT Max: autonomía que declara la marca",
+  "v": "512 km NEDC",
+  "f": "2025-12-08",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-gac-aion-ut.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD New E2 X GS: equipamiento y baúl",
+  "v": "6 airbags, baúl de 250 a 345 litros",
+  "f": "2026-05-19",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-byd-new-e2-x-gs-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD New E2 X GS: autonomía que declara la marca",
+  "v": "397 km NEDC",
+  "f": "2026-05-19",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-byd-new-e2-x-gs-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MG4 Deluxe AWD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 363 litros",
+  "f": "2023-10-31",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-mg4.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "MG4 Deluxe AWD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GAC Aion ES: equipamiento y baúl",
+  "v": "2 airbags, baúl de 450 litros",
+  "f": "2024-11-13",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-aion-es.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "GAC Aion ES: autonomía que declara la marca",
+  "v": "442 km NEDC",
+  "f": "2024-11-13",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-aion-es.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Tesla Model 3 Premium Long Range RWD: equipamiento y baúl",
+  "v": "9 airbags, baúl de 594 litros",
+  "f": "2026-10-19",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-tesla-model-3-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Tesla Model 3 Premium Long Range RWD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/tesla/model+3/1110/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Tesla Model 3 Premium Long Range RWD: autonomía que declara la marca",
+  "v": "750 km WLTP",
+  "f": "2026-10-19",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-tesla-model-3-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Spark EUV Activ: equipamiento y baúl",
+  "v": "6 airbags, baúl de 355 litros",
+  "f": "2025-05-17",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-chevrolet-spark-euv.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Chevrolet Spark EUV Activ: autonomía que declara la marca",
+  "v": "360 km NEDC, 298 km WLTP",
+  "f": "2025-05-17",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-chevrolet-spark-euv.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nevo Q05 Comfort: equipamiento y baúl",
+  "v": "6 airbags, baúl de 540 litros",
+  "f": "2026-09-18",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nevo Q05 Comfort: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/changan+nevo/q05/1261/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Nevo Q05 Comfort: autonomía que declara la marca",
+  "v": "360 km NEDC",
+  "f": "2026-09-18",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Yuan Pro GS: equipamiento y baúl",
+  "v": "6 airbags, baúl de 265 litros",
+  "f": "2024-08-07",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-byd-yuan-pro.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD Yuan Pro GS: autonomía que declara la marca",
+  "v": "380 km NEDC",
+  "f": "2024-08-07",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-byd-yuan-pro.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Dongfeng Vigo E2: equipamiento y baúl",
+  "v": "6 airbags, baúl de 500 litros",
+  "f": "2026-08-03",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-dongfeng-vigo-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Dongfeng Vigo E2: autonomía que declara la marca",
+  "v": "401 km CLTC",
+  "f": "2026-08-03",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-dongfeng-vigo-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Omoda 4 EV Comfort: equipamiento y baúl",
+  "v": "6 airbags, baúl de 480 litros",
+  "f": "2026-12-02",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-omoda-4-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Omoda 4 EV Comfort: autonomía que declara la marca",
+  "v": "550 km NEDC, 465 km WLTP",
+  "f": "2026-12-02",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-omoda-4-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nevo Q05 Luxury: equipamiento y baúl",
+  "v": "6 airbags, baúl de 540 litros",
+  "f": "2026-09-18",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nevo Q05 Luxury: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/changan+nevo/q05/1261/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Nevo Q05 Luxury: autonomía que declara la marca",
+  "v": "460 km NEDC",
+  "f": "2026-09-18",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Dongfeng Vigo E2+: equipamiento y baúl",
+  "v": "6 airbags, baúl de 500 litros",
+  "f": "2026-08-03",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-dongfeng-vigo-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Dongfeng Vigo E2+: autonomía que declara la marca",
+  "v": "471 km CLTC",
+  "f": "2026-08-03",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-dongfeng-vigo-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat 600e: equipamiento y baúl",
+  "v": "6 airbags, baúl de 360 litros",
+  "f": "2026-01-26",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-fiat-600e.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Fiat 600e: autonomía que declara la marca",
+  "v": "462 km NEDC, 420 km WLTP",
+  "f": "2026-01-26",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-fiat-600e.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Avenger Summit eléctrico: equipamiento y baúl",
+  "v": "6 airbags, baúl de 355 litros",
+  "f": "2025-05-19",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-jeep-avenger.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Jeep Avenger Summit eléctrico: Euro NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Jeep Avenger Summit eléctrico: autonomía que declara la marca",
+  "v": "400 km WLTP",
+  "f": "2025-05-19",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-jeep-avenger.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GWM ORA 5 Middle: equipamiento y baúl",
+  "v": "6 airbags, baúl de 362 litros",
+  "f": "2026-07-07",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-gwm-ora-5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "GWM ORA 5 Middle: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/gwm/ora+5/1245/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "GWM ORA 5 Middle: autonomía que declara la marca",
+  "v": "520 km NEDC, 435 km WLTP",
+  "f": "2026-07-07",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-gwm-ora-5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Bestune Joy 03 Premium: equipamiento y baúl",
+  "v": "6 airbags, baúl de 415 litros",
+  "f": "2025-12-26",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-bestune-joy-03.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Bestune Joy 03 Premium: autonomía que declara la marca",
+  "v": "445 km CLTC",
+  "f": "2025-12-26",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-bestune-joy-03.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Omoda E5 Comfort: equipamiento y baúl",
+  "v": "7 airbags, baúl de 370 litros",
+  "f": "2026-06-03",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Omoda E5 Comfort: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+  "t": "mercado",
+  "d": false,
+  "o": "Es el resultado del Omoda 5."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Omoda E5 Comfort: autonomía que declara la marca",
+  "v": "422 km NEDC, 350 km WLTP",
+  "f": "2026-06-03",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Bestune NAT Luxury: equipamiento y baúl",
+  "v": "2 airbags, baúl de 336 litros",
+  "f": "2022-11-30",
+  "l": "https://www.autoblog.com.uy/2022/11/lanzamiento-bestune-nat.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Bestune NAT Luxury: autonomía que declara la marca",
+  "v": "419 km NEDC",
+  "f": "2022-11-30",
+  "l": "https://www.autoblog.com.uy/2022/11/lanzamiento-bestune-nat.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GWM ORA 5 High: equipamiento y baúl",
+  "v": "6 airbags, baúl de 362 litros",
+  "f": "2026-07-07",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-gwm-ora-5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "GWM ORA 5 High: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/gwm/ora+5/1245/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "GWM ORA 5 High: autonomía que declara la marca",
+  "v": "520 km NEDC, 435 km WLTP",
+  "f": "2026-07-07",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-gwm-ora-5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MG S5 EV Comfort: equipamiento y baúl",
+  "v": "6 airbags, baúl de 453 litros",
+  "f": "2026-05-25",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "MG S5 EV Comfort: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/the-safety-of-all-road-users-remains-euro-ncap-s-driving-force/s/d2d64aaf-282a-4a88-91e1-0c95ce6574c0",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MG S5 EV Comfort: autonomía que declara la marca",
+  "v": "340 km WLTP",
+  "f": "2026-05-25",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Bestune Joy 03 Exclusive: equipamiento y baúl",
+  "v": "6 airbags, baúl de 415 litros",
+  "f": "2025-12-26",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-bestune-joy-03.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Bestune Joy 03 Exclusive: autonomía que declara la marca",
+  "v": "565 km CLTC",
+  "f": "2025-12-26",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-bestune-joy-03.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "JMC JMEV Ewind Comfort: equipamiento y baúl",
+  "v": "4 airbags, baúl de 450 litros",
+  "f": "2026-11-23",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "JMC JMEV Ewind Comfort: autonomía que declara la marca",
+  "v": "610 km CLTC, 520 km NEDC, 460 km WLTP",
+  "f": "2026-11-23",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely EX5 Urban: equipamiento y baúl",
+  "v": "6 airbags, baúl de 461 litros",
+  "f": "2026-09-14",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-geely-ex5-urban.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Geely EX5 Urban: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/geely-ex5---euro-ncap-2025-results---5-stars/s/ead1ab42-703a-4121-b161-540753eaee96",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Geely EX5 Urban: autonomía que declara la marca",
+  "v": "410 km NEDC, 345 km WLTP",
+  "f": "2026-09-14",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-geely-ex5-urban.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GWM Haval Jolion Max EV Middle: equipamiento y baúl",
+  "v": "6 airbags, baúl de 490 litros",
+  "f": "2026-12-11",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "GWM Haval Jolion Max EV Middle: autonomía que declara la marca",
+  "v": "485 km NEDC, 410 km WLTP",
+  "f": "2026-12-11",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jaecoo 5 EV Comfort: equipamiento y baúl",
+  "v": "7 airbags, baúl de 480 litros",
+  "f": "2026-08-05",
+  "l": "https://www.autoblog.com.uy/5027/07/lanzamiento-jaecoo-5-ev-comfort.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Jaecoo 5 EV Comfort: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/jaecoo/5/1279/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Jaecoo 5 EV Comfort: autonomía que declara la marca",
+  "v": "461 km NEDC",
+  "f": "2026-08-05",
+  "l": "https://www.autoblog.com.uy/5027/07/lanzamiento-jaecoo-5-ev-comfort.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Forthing Friday EV: equipamiento y baúl",
+  "v": "2 airbags, baúl de 300 litros",
+  "f": "2025-06-26",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-t5-friday.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de la versión de 2025."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GAC Aion V Plus: equipamiento y baúl",
+  "v": "7 airbags, baúl de 427 litros",
+  "f": "2026-06-16",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-gac-aion-v-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "GAC Aion V Plus: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/aion/v/1169/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "GAC Aion V Plus: autonomía que declara la marca",
+  "v": "505 km NEDC",
+  "f": "2026-06-16",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-gac-aion-v-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "iCAUR V23 2WD: equipamiento y baúl",
+  "v": "4 airbags, baúl de 234 litros",
+  "f": "2026-11-25",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-icaur-v23.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "iCAUR V23 2WD: autonomía que declara la marca",
+  "v": "401 km CLTC, 360 km NEDC, 295 km WLTP",
+  "f": "2026-11-25",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-icaur-v23.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MG S5 EV Luxury Standard Range: equipamiento y baúl",
+  "v": "7 airbags, baúl de 453 litros",
+  "f": "2026-05-25",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "MG S5 EV Luxury Standard Range: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/the-safety-of-all-road-users-remains-euro-ncap-s-driving-force/s/d2d64aaf-282a-4a88-91e1-0c95ce6574c0",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MG S5 EV Luxury Standard Range: autonomía que declara la marca",
+  "v": "340 km WLTP",
+  "f": "2026-05-25",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GWM Haval Jolion Max EV High: equipamiento y baúl",
+  "v": "6 airbags, baúl de 490 litros",
+  "f": "2026-12-11",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "GWM Haval Jolion Max EV High: autonomía que declara la marca",
+  "v": "485 km NEDC, 410 km WLTP",
+  "f": "2026-12-11",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Leapmotor B10 Life: equipamiento y baúl",
+  "v": "7 airbags, baúl de 430 litros",
+  "f": "2026-04-14",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-leapmotor-b10-life-562-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Leapmotor B10 Life: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/leapmotor/b10/1217/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Leapmotor B10 Life: autonomía que declara la marca",
+  "v": "442 km NEDC",
+  "f": "2026-04-14",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-leapmotor-b10-life-562-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "JMC JMEV Ewind Luxury: equipamiento y baúl",
+  "v": "6 airbags, baúl de 450 litros",
+  "f": "2026-11-23",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "JMC JMEV Ewind Luxury: autonomía que declara la marca",
+  "v": "610 km CLTC, 520 km NEDC, 460 km WLTP",
+  "f": "2026-11-23",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Omoda E5 Luxury: equipamiento y baúl",
+  "v": "7 airbags, baúl de 370 litros",
+  "f": "2026-06-03",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Omoda E5 Luxury: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+  "t": "mercado",
+  "d": false,
+  "o": "Es el resultado del Omoda 5."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Omoda E5 Luxury: autonomía que declara la marca",
+  "v": "505 km NEDC, 450 km WLTP",
+  "f": "2026-06-03",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely EX5 Pro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 461 litros",
+  "f": "2025-06-02",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-geely-ex5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Geely EX5 Pro: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/geely-ex5---euro-ncap-2025-results---5-stars/s/ead1ab42-703a-4121-b161-540753eaee96",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Geely EX5 Pro: autonomía que declara la marca",
+  "v": "495 km NEDC, 430 km WLTP",
+  "f": "2025-06-02",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-geely-ex5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Yuan Plus EV480 Luxury: equipamiento y baúl",
+  "v": "6 airbags, baúl de 440 litros",
+  "f": "2025-03-26",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-byd-yuan-plus-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "BYD Yuan Plus EV480 Luxury: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.euroncap.com/assessments/byd/atto+3/0992/",
+  "t": "mercado",
+  "d": false,
+  "o": "Allá se llama Atto 3."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD Yuan Plus EV480 Luxury: autonomía que declara la marca",
+  "v": "480 km NEDC",
+  "f": "2025-03-26",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-byd-yuan-plus-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GAC Aion V Max: equipamiento y baúl",
+  "v": "7 airbags, baúl de 427 litros",
+  "f": "2025-08-13",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-gac-aion-v.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "GAC Aion V Max: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/aion/v/1169/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "GAC Aion V Max: autonomía que declara la marca",
+  "v": "602 km NEDC",
+  "f": "2025-08-13",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-gac-aion-v.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Captiva EV Premier: equipamiento y baúl",
+  "v": "6 airbags, baúl de 532 litros",
+  "f": "2025-10-10",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-chevrolet-captiva-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Chevrolet Captiva EV Premier: autonomía que declara la marca",
+  "v": "415 km NEDC",
+  "f": "2025-10-10",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-chevrolet-captiva-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MG S5 EV Luxury Long Range: equipamiento y baúl",
+  "v": "7 airbags, baúl de 453 litros",
+  "f": "2026-05-25",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "MG S5 EV Luxury Long Range: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/the-safety-of-all-road-users-remains-euro-ncap-s-driving-force/s/d2d64aaf-282a-4a88-91e1-0c95ce6574c0",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MG S5 EV Luxury Long Range: autonomía que declara la marca",
+  "v": "430 km WLTP",
+  "f": "2026-05-25",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Leapmotor B10 Design: equipamiento y baúl",
+  "v": "7 airbags, baúl de 430 litros",
+  "f": "2026-01-02",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-leapmotor-b10.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Leapmotor B10 Design: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/leapmotor/b10/1217/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Leapmotor B10 Design: autonomía que declara la marca",
+  "v": "516 km NEDC",
+  "f": "2026-01-02",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-leapmotor-b10.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Lynk & Co 02 Pro: equipamiento y baúl",
+  "v": "7 airbags, baúl de 410 litros",
+  "f": "2026-02-03",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-lynk-co-02-pro-ev-66-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Lynk & Co 02 Pro: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/lynk-&-co/02/1166/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Lynk & Co 02 Pro: autonomía que declara la marca",
+  "v": "515 km NEDC, 435 km WLTP",
+  "f": "2026-02-03",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-lynk-co-02-pro-ev-66-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely EX5 Max: equipamiento y baúl",
+  "v": "6 airbags, baúl de 461 litros",
+  "f": "2025-06-02",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-geely-ex5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Geely EX5 Max: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/geely-ex5---euro-ncap-2025-results---5-stars/s/ead1ab42-703a-4121-b161-540753eaee96",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Geely EX5 Max: autonomía que declara la marca",
+  "v": "490 km NEDC, 425 km WLTP",
+  "f": "2025-06-02",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-geely-ex5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Leapmotor C10: equipamiento y baúl",
+  "v": "7 airbags, baúl de 435 litros",
+  "f": "2025-04-15",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-leapmotor-c10.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Leapmotor C10: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.euroncap.com/en/results/leapmotor/c10/53757",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Leapmotor C10: autonomía que declara la marca",
+  "v": "530 km CLTC",
+  "f": "2025-04-15",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-leapmotor-c10.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki e Vitara: equipamiento y baúl",
+  "v": "7 airbags, baúl de 310 litros",
+  "f": "2026-12-03",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-e-vitara.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Suzuki e Vitara: Euro NCAP",
+  "v": "4 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/suzuki/e+vitara/1160/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Suzuki e Vitara: autonomía que declara la marca",
+  "v": "475 km NEDC, 426 km WLTP",
+  "f": "2026-12-03",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-e-vitara.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Sealion Blue EV: equipamiento y baúl",
+  "v": "9 airbags, baúl de 520 litros",
+  "f": "2026-09-22",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-byd-sealion-blue.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD Sealion Blue EV: autonomía que declara la marca",
+  "v": "440 km WLTP",
+  "f": "2026-09-22",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-byd-sealion-blue.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Elexio Limited: equipamiento y baúl",
+  "v": "9 airbags, baúl de 506 litros",
+  "f": "2026-10-16",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-elexio.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Hyundai Elexio Limited: autonomía que declara la marca",
+  "v": "450 km WLTP",
+  "f": "2026-10-16",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-elexio.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia EV3 Light: equipamiento y baúl",
+  "v": "6 airbags, baúl de 460 litros",
+  "f": "2025-10-13",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev3.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia EV3 Light: Euro NCAP",
+  "v": "4 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/kia-ev3---euro-ncap-2025-results---standard-equipment-4-stars-and-with-safety-pack-5-stars/s/92ae3909-87a5-4ca2-a394-0f4c90188f50",
+  "t": "mercado",
+  "d": false,
+  "o": "Con un paquete opcional de seguridad saca 5."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Kia EV3 Light: autonomía que declara la marca",
+  "v": "436 km WLTP",
+  "f": "2025-10-13",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev3.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Song Plus EV GS: equipamiento y baúl",
+  "v": "7 airbags, baúl de 552 litros",
+  "f": "2025-07-02",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-byd-song-plus-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "BYD Song Plus EV GS: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2023",
+  "l": "https://www.euroncap.com/en/results/byd/seal-u/50187",
+  "t": "mercado",
+  "d": false,
+  "o": "Allá se llama Seal U."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD Song Plus EV GS: autonomía que declara la marca",
+  "v": "505 km NEDC",
+  "f": "2025-07-02",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-byd-song-plus-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia EV3 Light+ Long Range: equipamiento y baúl",
+  "v": "6 airbags, baúl de 460 litros",
+  "f": "2025-10-13",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev3.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia EV3 Light+ Long Range: Euro NCAP",
+  "v": "4 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/kia-ev3---euro-ncap-2025-results---standard-equipment-4-stars-and-with-safety-pack-5-stars/s/92ae3909-87a5-4ca2-a394-0f4c90188f50",
+  "t": "mercado",
+  "d": false,
+  "o": "Con un paquete opcional de seguridad saca 5."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Kia EV3 Light+ Long Range: autonomía que declara la marca",
+  "v": "605 km WLTP",
+  "f": "2025-10-13",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev3.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Sealion 7 AWD: equipamiento y baúl",
+  "v": "9 airbags, baúl de 500 litros",
+  "f": "2025-02-24",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-byd-sealion-7.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "BYD Sealion 7 AWD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/byd/sealion+7/1117/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD Sealion 7 AWD: autonomía que declara la marca",
+  "v": "456 km WLTP",
+  "f": "2025-02-24",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-byd-sealion-7.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota bZ4X: equipamiento y baúl",
+  "v": "8 airbags, baúl de 452 litros",
+  "f": "2026-04-24",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-toyota-bz4x.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota bZ4X: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/find-a-car/toyota-bz4x---euro-ncap-2025-results---5-stars/s/20c03f60-1d43-4836-972d-62e1ceb2f187",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Toyota bZ4X: autonomía que declara la marca",
+  "v": "525 km WLTP",
+  "f": "2026-04-24",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-toyota-bz4x.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Riddara RD6 Eco 55 (pickup): equipamiento y baúl",
+  "v": "4 airbags",
+  "f": "2026-12-02",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-riddara-rd6-eco-55.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Riddara RD6 Eco 55 (pickup): autonomía que declara la marca",
+  "v": "298 km NEDC",
+  "f": "2026-12-02",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-riddara-rd6-eco-55.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Alto 1.0 GL M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 214 litros",
+  "f": "2025-09-03",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-suzuki-alto-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Mobi Like 1.0 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 247 litros",
+  "f": "2024-06-10",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-fiat-mobi-like-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Mobi Like 1.0 M/T: Latin NCAP",
+  "v": "1 de 5 adultos y 2 de 5 niños",
+  "f": "2017",
+  "l": "https://www.latinncap.com/es/resultado/fiat-mobi-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Kwid Evolution 1.0 SCe M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 290 litros",
+  "f": "2026-09-24",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-renault-kwid-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Kwid Evolution 1.0 SCe M/T: Latin NCAP",
+  "v": "3 de 5 adultos y 3 de 5 niños",
+  "f": "2017",
+  "l": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Kwid Techno 1.0 SCe M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 290 litros",
+  "f": "2026-09-24",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-renault-kwid-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Kwid Techno 1.0 SCe M/T: Latin NCAP",
+  "v": "3 de 5 adultos y 3 de 5 niños",
+  "f": "2017",
+  "l": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Kwid Bitono 1.0 SCe M/T: Latin NCAP",
+  "v": "3 de 5 adultos y 3 de 5 niños",
+  "f": "2017",
+  "l": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Kwid Outsider: equipamiento y baúl",
+  "v": "4 airbags, baúl de 290 litros",
+  "f": "2026-09-24",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-renault-kwid-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Kwid Outsider: Latin NCAP",
+  "v": "3 de 5 adultos y 3 de 5 niños",
+  "f": "2017",
+  "l": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Celerio 1.0 GL M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 313 litros",
+  "f": "2025-08-18",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-suzuki-celerio-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Mobi Trekking 1.0 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 247 litros",
+  "f": "2023-02-28",
+  "l": "https://www.autoblog.com.uy/2023/02/lanzamiento-fiat-mobi-trekking-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Mobi Trekking 1.0 M/T: Latin NCAP",
+  "v": "1 de 5 adultos y 2 de 5 niños",
+  "f": "2017",
+  "l": "https://www.latinncap.com/es/resultado/fiat-mobi-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Celerio 1.0 GL AMT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 313 litros",
+  "f": "2025-08-18",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-suzuki-celerio-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Citroën C3 Live 1.0 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 315 litros",
+  "f": "2024-03-20",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-citroen-c3-10-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Citroën C3 Live 1.0 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Swift Hybrid 1.2 GL M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 265 litros",
+  "f": "2026-12-04",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-swift-hybrid-gl-india.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Suzuki Swift Hybrid 1.2 GL M/T: Euro NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.euroncap.com/assessments/suzuki/swift/1036/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai HB20 1.0 Comfort M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2023-05-17",
+  "l": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20 1.0 Comfort M/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Polo Track 1.0 MPI M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 300 litros",
+  "f": "2025-04-23",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-volkswagen-polo-track-10-mpi.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Polo Track 1.0 MPI M/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Sandero Life 1.0 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 320 litros",
+  "f": "2021-12-14",
+  "l": "https://www.autoblog.com.uy/2021/12/lanzamiento-renault-sandero-my2022.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Sandero Life 1.0 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Citroën C3 Feel 1.0 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 315 litros",
+  "f": "2024-03-20",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-citroen-c3-10-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Citroën C3 Feel 1.0 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Argo Endurance 1.3 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 300 litros",
+  "f": "2025-06-16",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-fiat-argo-endurance.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Argo Endurance 1.3 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 208 Active 1.0 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 311 litros",
+  "f": "2024-08-05",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-peugeot-208-my2025-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Peugeot 208 Active 1.0 M/T: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Sandero Zen 1.0 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 320 litros",
+  "f": "2021-12-14",
+  "l": "https://www.autoblog.com.uy/2021/12/lanzamiento-renault-sandero-my2022.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Sandero Zen 1.0 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Onix LT 1.0 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 303 litros",
+  "f": "2025-09-29",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Onix LT 1.0 M/T: Latin NCAP",
+  "v": "5 de 5 adultos y 5 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Stepway Zen 1.0 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 320 litros",
+  "f": "2023-06-22",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-renault-stepway-zen-10.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Stepway Zen 1.0 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Swift Hybrid 1.2 GL CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 265 litros",
+  "f": "2026-12-04",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-swift-hybrid-gl-india.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Suzuki Swift Hybrid 1.2 GL CVT: Euro NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.euroncap.com/assessments/suzuki/swift/1036/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai HB20 1.0 Premium M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2023-05-17",
+  "l": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20 1.0 Premium M/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 208 Style 1.0 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 311 litros",
+  "f": "2024-08-05",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-peugeot-208-my2025-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Peugeot 208 Style 1.0 M/T: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Citroën C3 1.6 automático: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Argo Trekking 1.3 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 300 litros",
+  "f": "2023-02-27",
+  "l": "https://www.autoblog.com.uy/2023/02/lanzamiento-fiat-argo-my2023-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Argo Trekking 1.3 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Swift Hybrid 1.2 GLX M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 265 litros",
+  "f": "2026-11-18",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-suzuki-swift-hybrid-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Suzuki Swift Hybrid 1.2 GLX M/T: Euro NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.euroncap.com/assessments/suzuki/swift/1036/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Stepway Zen 1.6 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Argo Trekking 1.3 CVT: equipamiento y baúl",
+  "v": "4 airbags, baúl de 300 litros",
+  "f": "2024-08-22",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-fiat-argo-trekking-13-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Argo Trekking 1.3 CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Onix LTZ 1.0 Turbo M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 303 litros",
+  "f": "2025-09-29",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Onix LTZ 1.0 Turbo M/T: Latin NCAP",
+  "v": "5 de 5 adultos y 5 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai HB20 1.6 Premium M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2023-05-17",
+  "l": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20 1.6 Premium M/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Citroën C3 You! 1.0 Turbo CVT: equipamiento y baúl",
+  "v": "2 airbags, baúl de 315 litros",
+  "f": "2025-02-03",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-citroen-c3-you-10-turbo-200.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Citroën C3 You! 1.0 Turbo CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Swift Hybrid 1.2 GLX CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 265 litros",
+  "f": "2026-11-18",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-suzuki-swift-hybrid-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Suzuki Swift Hybrid 1.2 GLX CVT: Euro NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.euroncap.com/assessments/suzuki/swift/1036/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 208 T200 MHEV Allure 1.0 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 311 litros",
+  "f": "2026-11-05",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-208-t200-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Peugeot 208 T200 MHEV Allure 1.0 CVT: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MG3 Hybrid+ 1.5 E-AT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 293 litros",
+  "f": "2026-02-02",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-mg3-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "MG3 Hybrid+ 1.5 E-AT: Euro NCAP",
+  "v": "4 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/press-media/mg-3-receives-four-stars-but-suffers-rare-and-serious-seat-failure-in-euro-ncap-crash-test/",
+  "t": "mercado",
+  "d": false,
+  "o": "En la prueba falló la traba del asiento del conductor. MG se comprometió a rediseñarla."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Clio V Zen 1.0 TCe M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 391 litros",
+  "f": "2023-02-03",
+  "l": "https://www.autoblog.com.uy/2023/02/lanzamiento-renault-clio-v.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Polo Comfortline: equipamiento y baúl",
+  "v": "4 airbags, baúl de 300 litros",
+  "f": "2023-08-17",
+  "l": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-polo-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Polo Comfortline: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Onix Premier AT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 303 litros",
+  "f": "2025-09-29",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Onix Premier AT: Latin NCAP",
+  "v": "5 de 5 adultos y 5 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Onix RS 1.0 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 303 litros",
+  "f": "2025-09-29",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Onix RS 1.0 Turbo A/T: Latin NCAP",
+  "v": "5 de 5 adultos y 5 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai HB20 1.6 Premium A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2023-05-17",
+  "l": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20 1.6 Premium A/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia K3 Cross LX 1.4 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 14 litros",
+  "f": "2025-11-12",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-kia-k3-sedan-y-cross-lx-14.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia K3 Cross LX 1.4 M/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Stepway Intens 1.6 CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 208 GT T200 MHEV 1.0 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 311 litros",
+  "f": "2026-11-05",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-208-t200-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Peugeot 208 GT T200 MHEV 1.0 CVT: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota Yaris Hatch 1.5 XLS CVT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 310 litros",
+  "f": "2026-02-04",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-toyota-yaris-hatch-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Yaris Hatch 1.5 XLS CVT: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/toyota-yaris-sedan-hatchback-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Clio V Intens 1.0 TCe M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 391 litros",
+  "f": "2023-02-03",
+  "l": "https://www.autoblog.com.uy/2023/02/lanzamiento-renault-clio-v.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Polo Highline A/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 300 litros",
+  "f": "2023-08-17",
+  "l": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-polo-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Polo Highline A/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia K3 Cross EX 1.4 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 14 litros",
+  "f": "2024-03-21",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-kia-k3-sedan-y-k3-cross.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia K3 Cross EX 1.4 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota Yaris Hatch 1.5 S CVT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 310 litros",
+  "f": "2026-02-04",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-toyota-yaris-hatch-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Yaris Hatch 1.5 S CVT: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/toyota-yaris-sedan-hatchback-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia Soluto LX Plus 1.4 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 475 litros",
+  "f": "2026-06-10",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-kia-soluto-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai HB20S 1.0 Comfort M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 475 litros",
+  "f": "2023-05-17",
+  "l": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20S 1.0 Comfort M/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Dzire Hybrid 1.2 GLX M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 378 litros",
+  "f": "2025-05-07",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-suzuki-dzire-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Logan Zen 1.0 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Onix Plus LT 1.0 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 500 litros",
+  "f": "2025-09-29",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Onix Plus LT 1.0 M/T: Latin NCAP",
+  "v": "5 de 5 adultos y 5 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-plus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia Soluto LX Plus 1.4 A/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 475 litros",
+  "f": "2026-06-10",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-kia-soluto-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai HB20S 1.0 Premium M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 475 litros",
+  "f": "2023-05-17",
+  "l": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20S 1.0 Premium M/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Dzire Hybrid 1.2 GLX CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 378 litros",
+  "f": "2025-05-07",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-suzuki-dzire-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Onix Plus LTZ 1.0 Turbo M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 500 litros",
+  "f": "2025-09-29",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Onix Plus LTZ 1.0 Turbo M/T: Latin NCAP",
+  "v": "5 de 5 adultos y 5 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-plus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai HB20S 1.6 Premium M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 475 litros",
+  "f": "2023-05-17",
+  "l": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20S 1.6 Premium M/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia K3 Sedán LX 1.4 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 544 litros",
+  "f": "2025-11-12",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-kia-k3-sedan-y-cross-lx-14.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia K3 Sedán LX 1.4 M/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Versa Drive Sense 1.6 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 424 litros",
+  "f": "2026-07-27",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-drive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Virtus Trendline 170 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 521 litros",
+  "f": "2023-08-17",
+  "l": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-virtus-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Virtus Trendline 170 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Onix Plus Premier 1.0 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 500 litros",
+  "f": "2025-09-29",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Onix Plus Premier 1.0 Turbo A/T: Latin NCAP",
+  "v": "5 de 5 adultos y 5 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-plus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Versa Sense 1.6 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 466 litros",
+  "f": "2026-07-27",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Versa 1.6 Sense CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 466 litros",
+  "f": "2026-07-27",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia K3 Sedán EX 1.4 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 544 litros",
+  "f": "2024-03-21",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-kia-k3-sedan-y-k3-cross.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia K3 Sedán EX 1.4 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Virtus Comfortline 170 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 521 litros",
+  "f": "2023-08-17",
+  "l": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-virtus-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Virtus Comfortline 170 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Versa Advance 1.6 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 482 litros",
+  "f": "2026-07-27",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Virtus Highline 170 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 521 litros",
+  "f": "2023-08-17",
+  "l": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-virtus-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Virtus Highline 170 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota Corolla Hybrid XEI 1.8 e-CVT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 471 litros",
+  "f": "2025-06-10",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-toyota-corolla-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Corolla Hybrid XEI 1.8 e-CVT: Latin NCAP",
+  "v": "4 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota Corolla Hybrid SEG 1.8 e-CVT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 471 litros",
+  "f": "2025-06-10",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-toyota-corolla-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Corolla Hybrid SEG 1.8 e-CVT: Latin NCAP",
+  "v": "4 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Citroën Basalt Live Pack 1.0 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 490 litros",
+  "f": "2025-05-21",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Citroën Basalt Live Pack 1.0 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Citroën Basalt Feel 1.0 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 490 litros",
+  "f": "2025-05-21",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Citroën Basalt Feel 1.0 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely GX3 Pro GB 1.5 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 260 litros",
+  "f": "2023-09-26",
+  "l": "https://www.autoblog.com.uy/2023/09/lanzamiento-geely-gx3-pro-gb-y-gc-15-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chery Tiggo 2 Pro 1.5 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2026",
+  "l": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely GX3 Pro GC 1.5 M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 260 litros",
+  "f": "2023-09-26",
+  "l": "https://www.autoblog.com.uy/2023/09/lanzamiento-geely-gx3-pro-gb-y-gc-15-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Citroën Basalt 1.0 Turbo 200 CVT Shine: equipamiento y baúl",
+  "v": "4 airbags, baúl de 490 litros",
+  "f": "2025-05-21",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Citroën Basalt 1.0 Turbo 200 CVT Shine: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely GX3 Pro GF 1.5 CVT: equipamiento y baúl",
+  "v": "2 airbags, baúl de 260 litros",
+  "f": "2023-02-01",
+  "l": "https://www.autoblog.com.uy/2023/02/lanzamiento-geely-gx3-pro.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chery Tiggo 2 Pro 1.5 CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2026",
+  "l": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Tera Trend 1.0 MPI M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 350 litros",
+  "f": "2025-07-21",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Tera Trend 1.0 MPI M/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Fronx Hybrid 1.5 GL M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 304 litros",
+  "f": "2024-11-26",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-suzuki-fronx-hybrid-gl.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Pulse Drive 1.3 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 370 litros",
+  "f": "2026-03-03",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-fiat-pulse-my2026-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Pulse Drive 1.3 M/T: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Avenger Altitude T200 MHEV 1.0 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 321 litros",
+  "f": "2026-08-25",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-jeep-avenger-hybrid-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Jeep Avenger Altitude T200 MHEV 1.0 CVT: Euro NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/",
+  "t": "mercado",
+  "d": false,
+  "o": "Probaron el Avenger eléctrico."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Magnite Advance 1.0 Turbo M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 336 litros",
+  "f": "2025-07-16",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Fronx Hybrid 1.5 GL A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 304 litros",
+  "f": "2024-11-26",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-suzuki-fronx-hybrid-gl.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Nivus Comfortline 170 TSI 1.0 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 415 litros",
+  "f": "2025-03-13",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Nivus Comfortline 170 TSI 1.0 M/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Kardian Evolution 1.0 TCe 120 EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 358 litros",
+  "f": "2025-09-01",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Kardian Evolution 1.0 TCe 120 EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Pulse Drive 1.3 CVT: equipamiento y baúl",
+  "v": "4 airbags, baúl de 370 litros",
+  "f": "2026-03-03",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-fiat-pulse-my2026-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Pulse Drive 1.3 CVT: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Fronx Hybrid 1.5 GLX M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 304 litros",
+  "f": "2023-10-13",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-suzuki-fronx-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Magnite Advance 1.0 Turbo CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 336 litros",
+  "f": "2025-07-16",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Tera Comfort 170 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 350 litros",
+  "f": "2025-07-21",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Tera Comfort 170 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Sonic Premier 1.0 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 392 litros",
+  "f": "2026-05-08",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-chevrolet-sonic.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Kardian Techno 1.0 TCe 120 EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 358 litros",
+  "f": "2025-09-01",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Kardian Techno 1.0 TCe 120 EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Tracker LT AT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 393 litros",
+  "f": "2025-09-08",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-tracker-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Avenger Longitude T200 MHEV 1.0 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 321 litros",
+  "f": "2026-08-25",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-jeep-avenger-hybrid-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Jeep Avenger Longitude T200 MHEV 1.0 CVT: Euro NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/",
+  "t": "mercado",
+  "d": false,
+  "o": "Probaron el Avenger eléctrico."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Fronx Hybrid 1.5 GLX A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 304 litros",
+  "f": "2023-10-13",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-suzuki-fronx-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen T-Cross Trendline 170 TSI 1.0 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 373 litros",
+  "f": "2024-08-15",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen T-Cross Trendline 170 TSI 1.0 M/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Tera High 170 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 350 litros",
+  "f": "2025-07-21",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Tera High 170 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Pulse Impetus T200 1.0 CVT: equipamiento y baúl",
+  "v": "4 airbags, baúl de 370 litros",
+  "f": "2026-03-03",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-fiat-pulse-my2026-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Pulse Impetus T200 1.0 CVT: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Nivus Comfortline 200 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 415 litros",
+  "f": "2025-03-13",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Nivus Comfortline 200 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Tera Outfit 170 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 350 litros",
+  "f": "2025-07-21",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Tera Outfit 170 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Kardian Iconic 1.0 TCe 120 EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 358 litros",
+  "f": "2025-09-01",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Kardian Iconic 1.0 TCe 120 EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen T-Cross Trendline 200 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 373 litros",
+  "f": "2024-08-15",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen T-Cross Trendline 200 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Tracker LTZ 1.2 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 393 litros",
+  "f": "2025-09-08",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-tracker-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Nivus Highline 200 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 415 litros",
+  "f": "2025-03-13",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Nivus Highline 200 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota Yaris Cross Hybrid XEI 1.5 e-CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 391 litros",
+  "f": "2025-12-05",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-toyota-yaris-cross-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Yaris Cross Hybrid XEI 1.5 e-CVT: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/toyota-yaris-cross-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen T-Cross Comfortline 200 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 373 litros",
+  "f": "2024-08-15",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen T-Cross Comfortline 200 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Tracker Premier 1.2 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 393 litros",
+  "f": "2025-11-04",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-chevrolet-tracker-premier.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota Yaris Cross Hybrid SEG 1.5 e-CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 391 litros",
+  "f": "2025-12-05",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-toyota-yaris-cross-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Yaris Cross Hybrid SEG 1.5 e-CVT: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/toyota-yaris-cross-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen T-Cross Highline 200 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 373 litros",
+  "f": "2024-08-15",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen T-Cross Highline 200 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GWM Haval Jolion Elite 1.5T M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 430 litros",
+  "f": "2024-10-21",
+  "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-haval-jolion-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GWM Haval Jolion Deluxe 1.5T DCT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 430 litros",
+  "f": "2024-10-21",
+  "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-haval-jolion-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Duster Intens Plus 1.6 SCe M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 475 litros",
+  "f": "2024-03-20",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Duster Intens Plus 1.6 SCe M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Duster Intens Plus 1.6 SCe CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 475 litros",
+  "f": "2024-03-20",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Duster Intens Plus 1.6 SCe CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Fastback Audace T200 1.0 CVT: equipamiento y baúl",
+  "v": "4 airbags, baúl de 600 litros",
+  "f": "2024-02-02",
+  "l": "https://www.autoblog.com.uy/2024/02/lanzamiento-fiat-fastback-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Fastback Audace T200 1.0 CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2026",
+  "l": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda WR-V Sport 1.5 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 458 litros",
+  "f": "2026-09-21",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-honda-wr-v-sport-15-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 2008 T200 MHEV Allure 1.0 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 403 litros",
+  "f": "2026-11-05",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-2008-t200-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Peugeot 2008 T200 MHEV Allure 1.0 CVT: Latin NCAP",
+  "v": "1 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/peugeot-2008-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chery Tiggo 4 CSH Luxury 1.5 híbrido: equipamiento y baúl",
+  "v": "6 airbags, baúl de 342 litros",
+  "f": "2025-06-17",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-chery-tiggo-4-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chery Tiggo 4 CSH Luxury 1.5 híbrido: Euro NCAP",
+  "v": "4 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/mercedes-star-shines-bright-as-euro-ncap-s-final-results-deliver-safer-options-for-every-buyer/s/145a210d-bb9e-4ade-bf34-e205256b285b",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Fastback Impetus T200 1.0 CVT: equipamiento y baúl",
+  "v": "4 airbags, baúl de 600 litros",
+  "f": "2024-02-02",
+  "l": "https://www.autoblog.com.uy/2024/02/lanzamiento-fiat-fastback-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Fastback Impetus T200 1.0 CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2026",
+  "l": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Creta Safe 1.0 T-GDi A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 422 litros",
+  "f": "2025-04-02",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-hyundai-creta-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda WR-V EX 1.5 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 458 litros",
+  "f": "2026-05-11",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-honda-wr-v-ex-15-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely Cityray GC 1.5T DCT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 571 litros",
+  "f": "2025-03-28",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-geely-cityray.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Renegade Altitude 1.3 T270 A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 385 litros",
+  "f": "2025-08-14",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-jeep-renegade-altitude-13.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Jeep Renegade Altitude 1.3 T270 A/T: Latin NCAP",
+  "v": "1 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/jeep-renegade-2-airbags-2023",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 2008 GT T200 MHEV 1.0 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 403 litros",
+  "f": "2026-11-05",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-2008-t200-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Peugeot 2008 GT T200 MHEV 1.0 CVT: Latin NCAP",
+  "v": "1 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/peugeot-2008-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Duster Iconic Plus 1.6 SCe CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 475 litros",
+  "f": "2024-03-20",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Duster Iconic Plus 1.6 SCe CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chery Tiggo 4 CSH Premium 1.5 híbrido: equipamiento y baúl",
+  "v": "7 airbags, baúl de 342 litros",
+  "f": "2025-06-17",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-chery-tiggo-4-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chery Tiggo 4 CSH Premium 1.5 híbrido: Euro NCAP",
+  "v": "4 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/safercars/mercedes-star-shines-bright-as-euro-ncap-s-final-results-deliver-safer-options-for-every-buyer/s/145a210d-bb9e-4ade-bf34-e205256b285b",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Duster Iconic Plus 1.3 TCe CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 475 litros",
+  "f": "2024-03-20",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Duster Iconic Plus 1.3 TCe CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2021",
+  "l": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda WR-V EX-L 1.5 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 458 litros",
+  "f": "2025-11-27",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-honda-wr-v_01134291704.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely Cityray GK: equipamiento y baúl",
+  "v": "6 airbags, baúl de 571 litros",
+  "f": "2025-03-28",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-geely-cityray.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Kicks Sense 1.0T EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 454 a 479 litros",
+  "f": "2025-11-13",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-nissan-kicks.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nissan Kicks Sense 1.0T EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/nissan-nuevo-kicks-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Creta Limited 1.0 T-GDi A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 422 litros",
+  "f": "2025-04-02",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-hyundai-creta-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Kicks 1.0T Advance EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 454 a 479 litros",
+  "f": "2025-11-13",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-nissan-kicks.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nissan Kicks 1.0T Advance EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/nissan-nuevo-kicks-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Geely Cityray GF 1.5T DCT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 571 litros",
+  "f": "2025-03-28",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-geely-cityray.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda HR-V EX-L 1.5 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 354 litros",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-honda-hr-v-my2026-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Compass Sport 1.3 T270 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 390 litros",
+  "f": "2025-02-26",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-jeep-compass-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Boreal Evolution 1.3 TCe EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 586 litros",
+  "f": "2026-04-23",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-renault-boreal.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Boreal Evolution 1.3 TCe EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.latinncap.com/es/resultado/renault-boreal-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Kicks Exclusive 1.0T EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 454 a 479 litros",
+  "f": "2025-11-13",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-nissan-kicks.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nissan Kicks Exclusive 1.0T EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/nissan-nuevo-kicks-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota Corolla Cross Hybrid XEI 1.8 e-CVT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 440 litros",
+  "f": "2025-08-19",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Kona Hybrid Safe 1.6 DCT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 466 litros",
+  "f": "2026-11-30",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-hyundai-kona-hybrid-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai Kona Hybrid Safe 1.6 DCT: Euro NCAP",
+  "v": "4 de 5",
+  "f": "2023",
+  "l": "https://news.euroncap.com/images-and-videos/all/hyundai-kona---euro-ncap-2023-results---4-stars/s/8f489793-0cc1-4801-a788-d97aa89a5c1c",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Boreal Iconic 1.3 TCe EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 586 litros",
+  "f": "2026-04-23",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-renault-boreal.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Boreal Iconic 1.3 TCe EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.latinncap.com/es/resultado/renault-boreal-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Taos Comfortline 250 TSI 1.4 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 498 litros",
+  "f": "2026-05-01",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-volkswagen-taos-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Taos Comfortline 250 TSI 1.4 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-taos-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota Corolla Cross Hybrid SEG 1.8 e-CVT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 440 litros",
+  "f": "2025-08-19",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Taos Highline 250 TSI 1.4 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 498 litros",
+  "f": "2026-05-01",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-volkswagen-taos-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Taos Highline 250 TSI 1.4 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-taos-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota RAV4 Hybrid S Plus 2.5 e-CVT 2WD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 514 litros",
+  "f": "2026-05-20",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-toyota-rav4-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota RAV4 Hybrid S Plus 2.5 e-CVT 2WD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/toyota/rav4/1260/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Strada Endurance Cabina Plus 1.3 M/T: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2023-10-20",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-fiat-strada-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Strada Endurance Cabina Plus 1.3 M/T: Latin NCAP",
+  "v": "1 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-simple-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Saveiro Cabina Simple 1.6 M/T: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2024-09-09",
+  "l": "https://www.autoblog.com.uy/2024/09/lanzamiento-volkswagen-saveiro-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Strada Freedom Cabina Doble 1.3 M/T: equipamiento y baúl",
+  "v": "4 airbags",
+  "f": "2023-10-20",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-fiat-strada-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Strada Freedom Cabina Doble 1.3 M/T: Latin NCAP",
+  "v": "1 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-doble-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Saveiro Cabina Doble 1.6 M/T: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2024-09-09",
+  "l": "https://www.autoblog.com.uy/2024/09/lanzamiento-volkswagen-saveiro-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Oroch Cargo 1.6 SCe M/T: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2022-06-06",
+  "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Montana LT 1.2 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-11-10",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Montana LT 1.2 Turbo A/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Strada Volcano Cabina Doble 1.3 CVT: equipamiento y baúl",
+  "v": "4 airbags",
+  "f": "2023-10-20",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-fiat-strada-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Strada Volcano Cabina Doble 1.3 CVT: Latin NCAP",
+  "v": "1 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-doble-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Oroch Zen 1.6 SCe M/T: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2022-06-06",
+  "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Oroch Intens Outsider 1.6 SCe M/T: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2023-09-13",
+  "l": "https://www.autoblog.com.uy/2023/09/lanzamiento-renault-oroch-intens.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Montana LTZ 1.2 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-11-10",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Montana LTZ 1.2 Turbo A/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Oroch Intens 1.3 TCe CVT: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2022-06-06",
+  "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Montana Premier 1.2 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-11-10",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Montana Premier 1.2 Turbo A/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Toro Freedom 1.3 T270 A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2024-04-08",
+  "l": "https://www.autoblog.com.uy/2024/04/lanzamiento-fiat-toro-freedom-13-t270.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Toro Freedom 1.3 T270 A/T: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2018",
+  "l": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Toro Volcano 1.3 T270 A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-05-18",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-fiat-toro-my2026-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Toro Volcano 1.3 T270 A/T: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2018",
+  "l": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
  }
 ];

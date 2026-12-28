@@ -286,6 +286,75 @@ function porMes() {
     <p class="nota">Aparte, una sola vez: ${x.fin ? `${plata(x.fin.entrega)} de entrega` : `${plata(x.precio)} del auto`} y ${plata(una)} de ${x.cargador ? 'cargador y ' : ''}gastos de compra${x.fin ? ' y del préstamo' : ''}.</p></div>`; }).join('');
   $('mesNota').textContent = `Es el promedio de ${tiempo(R.N)} haciendo ${num(S.km)} km por mes. La patente y el seguro se pagan por año o en cuotas, acá van repartidos por mes.${hayCuota ? ' La cuota es la primera.' : ''}${S.cambiaBateria ? ' El cambio de batería no está incluido.' : ''}`;
 }
+/* ---------- qué trae, autonomía y batería ---------- */
+const SEGURIDAD = [['esc', 'Control de estabilidad'], ['aeb', 'Frenado automático de emergencia'], ['lka', 'Ayuda para mantener el carril'], ['acc', 'Crucero adaptativo'], ['bsm', 'Aviso de punto ciego']];
+const COMODIDAD = [['cp', 'Apple CarPlay'], ['techo', 'Techo panorámico o solar'], ['alea', 'Llantas de aleación'], ['sens', 'Sensores de estacionamiento']];
+const minus = t => /^Apple/.test(t) ? t : t[0].toLowerCase() + t.slice(1);
+const ficha = k => buscar(k, S[k].id) || {};
+const ORG = { L: 'Latin NCAP', E: 'Euro NCAP' };
+const estrellas = n => `<span class="estr" role="img" aria-label="${n} de 5 estrellas">${'★'.repeat(n)}<i>${'★'.repeat(5 - n)}</i></span>`;
+function fuertes(k) {
+  const o = k === 'ev' ? 'na' : 'ev', A = ficha(k), B = ficha(o), a = A.eq, b = B.eq, L = [];
+  const dp = R[o].precio - R[k].precio, dm = gastoMes(o) - gastoMes(k);
+  if (dp > R[o].precio * .03) L.push(`Sale ${plata(dp)} menos al comprarlo.`);
+  if (dm >= 10) L.push(`Gastás ${plata(dm)} menos por mes.`);
+  if (A.nc && B.nc && A.nc.o === B.nc.o && A.nc.a >= 2020 && B.nc.a >= 2020 && A.nc.e[0] > B.nc.e[0]) L.push(`Sacó más estrellas en ${ORG[A.nc.o]}: ${A.nc.e[0]} contra ${B.nc.e[0]}.`);
+  if (a && b) {
+    if (a.a > b.a) L.push(`Trae ${a.a} airbags. El otro, ${b.a}.`);
+    const mas = X => X.filter(([c]) => a.s.includes(c) && !b.s.includes(c)).map(x => minus(x[1])), s = mas(SEGURIDAD), c = mas(COMODIDAD);
+    if (a.s.includes('c360') && !b.s.includes('c360')) c.unshift('cámara 360°'); else if (a.s.includes('cam') && !b.s.includes('cam')) c.unshift('cámara de retroceso');
+    if (s.length) L.push(`En seguridad suma ${enLista(s)}.`);
+    if (c.length) L.push(`En comodidad suma ${enLista(c)}.`);
+    if (typeof a.b === 'number' && typeof b.b === 'number' && a.b - b.b >= 20) L.push(`Tiene ${num(a.b - b.b)} litros más de baúl.`);
+    if (a.p && b.p && a.p - b.p >= 1) L.push(`Pantalla más grande: ${num(a.p, 1)} pulgadas contra ${num(b.p, 1)}.`);
+  }
+  return L;
+}
+const enLista = l => l.length < 2 ? l[0] : l.slice(0, -1).join(', ') + ' y ' + l[l.length - 1];
+function trae() {
+  const E = { ev: ficha('ev'), na: ficha('na') };
+  $('fuertes').innerHTML = ['ev', 'na'].map(k => { const l = fuertes(k);
+    return `<div style="--c:${COL[k]}"><p class="cual">${esc(nombreDe(k))}</p>${l.length ? `<ul>${l.map(t => `<li>${t}</li>`).join('')}</ul>` : '<p class="nota">Con estos datos no encontramos algo en lo que le gane al otro.</p>'}</div>`; }).join('');
+  const fila = (t, f) => `<tr><th scope="row">${t}</th>${['ev', 'na'].map(k => `<td>${f(E[k], k)}</td>`).join('')}</tr>`;
+  const sd = '<span class="sd">Sin dato</span>', si = c => x => !x.eq ? sd : x.eq.s.includes(c) ? 'Sí' : '<span class="sd">No figura</span>';
+  const nc = x => { const n = x.nc; if (!n) return '<span class="sd">Sin prueba</span>';
+    const dif = n.n != null && x.eq && n.n !== x.eq.a ? ` Probaron uno con ${n.n} airbags y este trae ${x.eq.a}.` : '', viejo = n.o === 'L' && n.a < 2020 ? ' Prueba vieja, menos exigente.' : '', eu = n.o === 'E' ? ' El de acá puede venir distinto.' : '';
+    return `${estrellas(n.e[0])}${n.e.length > 1 ? `<small>Adultos ${n.e[0]}, niños ${n.e[1]}</small>` : ''}<small><a href="${esc(n.u)}" target="_blank" rel="noopener">${ORG[n.o]}, ${n.a}</a>.${eu}${n.t ? ' ' + esc(n.t) : ''}${dif}${viejo}</small>`; };
+  const g = t => `<tr class="gr"><th colspan="3" scope="colgroup">${t}</th></tr>`;
+  $('equipo').innerHTML = `<table class="equi"><colgroup><col><col><col></colgroup><thead><tr><td></td>${['ev', 'na'].map(k => `<th scope="col"><span class="ley" style="--c:${COL[k]}">${esc(nombreDe(k))}</span></th>`).join('')}</tr></thead><tbody>`
+    + g('Seguridad') + fila('Estrellas en choques', nc) + fila('Airbags', x => x.eq ? x.eq.a : sd) + SEGURIDAD.map(([c, t]) => fila(t, si(c))).join('')
+    + g('Espacio y comodidad') + fila('Baúl', x => x.eq?.b ? `${typeof x.eq.b === 'number' ? num(x.eq.b) : x.eq.b} litros` : sd) + fila('Pantalla', x => x.eq?.p ? `${num(x.eq.p, 2)} pulgadas` : !x.eq ? sd : '<span class="sd">No figura</span>')
+    + fila('Cámara', x => !x.eq ? sd : x.eq.s.includes('c360') ? '360°' : x.eq.s.includes('cam') ? 'De retroceso' : '<span class="sd">No figura</span>') + COMODIDAD.map(([c, t]) => fila(t, si(c))).join('')
+    + fila('De dónde sale', x => x.eq ? `<a href="${esc(x.eq.u)}" target="_blank" rel="noopener">Autoblog, ${esc(fecha(x.eq.f))}</a>${x.eq.v ? `<small>${esc(x.eq.v)}</small>` : ''}` : sd) + '</tbody></table>';
+  const us = ['ev', 'na'].some(k => S[k].usado);
+  $('equipoNota').textContent = `«No figura» quiere decir que la nota de lanzamiento no lo nombra. Puede traerlo igual: confirmalo con el vendedor. Latin NCAP y Euro NCAP prueban distinto, así que sus estrellas no se comparan entre sí.${us ? ' Es el equipamiento del 0 km. Un usado puede traer otra cosa.' : ''}`;
+}
+// Porcentaje de batería que quedaría. Los ritmos son los que midió Geotab
+function salud() {
+  const a = S.ev, N = S.anios, edad = a.usado ? a.edad : 0;
+  const mezcla = (a.ciudad * S.ciudad + a.ruta * (100 - S.ciudad)) / 100 * (1 + S.ajusteConsumo / 100), dia = S.km / 30.4 * mezcla / a.kwh;
+  const caso = S.rapida > 12 ? 'rapida' : dia < 15 ? 'poco' : 'medio', ritmo = G.usado.degradacion;
+  const hoy = Math.max(0, 100 - G.usado.degradacion * edad), cambio = S.cambiaBateria && S.bateriaAnio <= N ? S.bateriaAnio : null;
+  const en = (y, r = ritmo) => Math.max(0, cambio && y >= cambio ? 100 - r * (y - cambio) : hoy - r * y);
+  return { caso, ritmo, hoy, edad, cambio, en, N, mezcla };
+}
+function bateria() {
+  const a = S.ev, A = ficha('ev'), h = salud(), aj = 1 + S.ajusteConsumo / 100, km = (c, p = h.hoy) => a.kwh * p / 100 / c * 100, r10 = x => num(Math.round(x / 5) * 5);
+  const ci = km(a.ciudad * aj), ru = km(a.ruta * aj), mi = km(h.mezcla), dec = A.dec && a.kwh === A.kwh ? A.dec : [];
+  const mx = Math.max(ci, ru, mi, ...dec.map(d => d[0])), bar = (t, s, v, c) => `<div><p>${t}<small>${s}</small></p><div class="bar" style="--c:${c}"><i style="width:${(v / mx * (innerWidth < 760 ? 58 : 72)).toFixed(1)}%"></i>${r10(v)} km</div></div>`;
+  $('autTxt').innerHTML = `${esc(nombreDe('ev'))}: con tu mezcla de ciudad y ruta haría unos <strong>${r10(mi)} km</strong> con la batería llena${dec.length ? `. La marca declara ${enLista(dec.map(d => `${num(d[0])} km${d[1] ? ' en ciclo ' + d[1] : ''}`))}` : ''}.`;
+  const prop = a.ciudad !== A.ciudad || a.ruta !== A.ruta, base = a.id === 'otro' || prop ? 'Con el consumo que pusiste vos' : { este: 'Medido en una prueba de prensa', otra: 'Medido en otra versión de este auto', est: 'Estimado, no hay medición de este auto' }[A.cm];
+  $('autonomia').innerHTML = (dec.length ? dec.map(([v, c]) => bar('Lo que declara la marca', c ? 'Ciclo ' + c : 'Ciclo no confirmado', v, '#8d8d99')).join('') : `<div><p>Lo que declara la marca</p><p class="nota">Sin dato para esta batería</p></div>`)
+    + bar('En ciudad', `Gastando ${num(a.ciudad * aj, 1)} kWh cada 100 km`, ci, COL.ev) + bar('En ruta', `Gastando ${num(a.ruta * aj, 1)} kWh cada 100 km`, ru, COL.ev) + bar('Con tu mezcla', `${num(S.ciudad)}% ciudad y ${num(100 - S.ciudad)}% ruta`, mi, COL.ev);
+  $('autNota').textContent = `${base}. Es de llena a vacía: en la práctica se usa menos, porque casi nadie la vacía. Con frío, aire acondicionado o a más de 110 km/h baja. ${dec.some(d => d[1]) ? 'La marca mide en laboratorio: CLTC es el ciclo chino y NEDC uno viejo, los dos dan de más. WLTP es el que más se acerca.' : ''}${h.edad ? ` Ya descuenta los ${h.edad} año${h.edad > 1 ? 's' : ''} que tiene la batería.` : ''}`;
+  const fin = h.en(h.N), lo = h.en(h.N, 3), hi = h.en(h.N, 1.5), tot = h.edad + h.N, T = tiempo(h.N * 12);
+  $('batTxt').innerHTML = `En ${T} le quedaría cerca del <strong>${num(fin)}%</strong>, entre ${num(lo)}% y ${num(hi)}%. Con eso haría unos ${r10(km(h.mezcla, fin))} km con tu mezcla.`;
+  $('batAnios').innerHTML = `<div class="cols una" style="--n:${h.N + 1}" role="img" aria-label="Batería que quedaría por año. Al final, ${num(fin)}%.">${Array.from({ length: h.N + 1 }, (_, y) => `<div><div class="par"><span style="--c:${COL.ev};--h:${h.en(y).toFixed(1)}%"><em>${num(h.en(y))}%</em><i></i></span></div><small>${y ? 'Año ' + y : 'Hoy'}</small></div>`).join('')}</div>`;
+  const q = garantiaBat();
+  $('batNota').innerHTML = `Es una estimación, no un dato de este auto. Sale de <a href="https://www.geotab.com/blog/ev-battery-health/" target="_blank" rel="noopener">lo que midió Geotab</a> en 22.700 eléctricos, con pocas marcas chinas. `
+    + `Usamos el promedio, ${num(h.ritmo, 1)}% menos por año. ${{ rapida: `Con ${num(S.rapida)}% de carga rápida tirarías a la parte baja: a los que la usan seguido les midieron hasta 3% por año.`, poco: 'Con tus km y poca carga rápida tirarías a la parte alta: a los que la usan poco les midieron 1,5% por año.', medio: 'Lo que más la gasta es la carga rápida: a los que la usan seguido les midieron hasta 3% por año. Hacer más km también suma, pero menos.' }[h.caso]}`
+    + `${tot > 8 ? ' Pasados los 8 años hay pocos datos.' : ''}${h.cambio ? ` Cuenta el cambio de batería en el año ${h.cambio}.` : ''} La garantía de la batería ${a.id === 'otro' ? 'suele ser' : 'es'} de ${esc(q.texto)}.`;
+}
 function desglose() {
   const a = R.ev, b = R.na, hay = k => Math.abs(a.partes[k]) + Math.abs(b.partes[k]) > .5;
   const F = [['compra', 'El auto', 'Lo que pagás por cada uno'], ['financ', 'Costo del préstamo', 'Intereses con IVA, gastos y seguro de vida'], ['energia', 'Energía', 'Luz o nafta'], ['seguro', 'Seguro', 'Total, o contra terceros en los más viejos'], ['patente', 'Patente', 'Con 20% de descuento por contado'], ['mantenimiento', 'Mantenimiento', 'Service, cubiertas, frenos y batería de 12\u00a0V'], ['cargador', 'Cargador', 'Equipo e instalación en casa'], ['gastosCompra', 'Gastos de compra', 'Matrícula, o transferencia si es usado'], ['bateria', 'Cambio de batería', 'La batería principal']].filter(f => hay(f[0]));
@@ -327,7 +396,7 @@ function sensibilidad() {
 }
 function todo(grande) {
   cuidarOtro('ev'); cuidarOtro('na'); R = calcular(S, G);
-  pintarControles(); titular(); vidrio?.actualizar(paraVidrio()); resumen(); porMes(); queda(); desglose(); sensibilidad();
+  pintarControles(); titular(); vidrio?.actualizar(paraVidrio()); resumen(); porMes(); queda(); trae(); bateria(); desglose(); sensibilidad();
   if (grande) animar(); else { cancelAnimationFrame(idAnim); anim = 1; grafico(); }
   try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch {}
 }

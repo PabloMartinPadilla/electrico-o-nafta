@@ -1,0 +1,5858 @@
+{
+ "lumin": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cp"
+   ],
+   "p": 8.5,
+   "b": 104,
+   "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-changan-lumin.html",
+   "f": "2026-04-08"
+  },
+  "dec": [
+   [
+    205,
+    "CLTC"
+   ],
+   [
+    190,
+    "NEDC"
+   ]
+  ]
+ },
+ "macaron": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "cam",
+    "sens"
+   ],
+   "p": 8,
+   "b": 123,
+   "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-wuling-macaron.html",
+   "f": "2026-04-07"
+  },
+  "dec": [
+   [
+    215,
+    "CLTC"
+   ]
+  ]
+ },
+ "jmev2": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "cam",
+    "sens",
+    "alea"
+   ],
+   "p": 9,
+   "b": 105,
+   "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-jmc-jmev-2.html",
+   "f": "2026-06-09"
+  },
+  "dec": [
+   [
+    200,
+    "CLTC"
+   ],
+   [
+    177,
+    "NEDC"
+   ]
+  ]
+ },
+ "mcrown": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam"
+   ],
+   "p": 8,
+   "b": 123,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-mcrown-mini-ev4.html",
+   "f": "2026-11-04"
+  },
+  "dec": [
+   [
+    205,
+    "CLTC"
+   ]
+  ]
+ },
+ "wulingmini": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam"
+   ],
+   "p": 8,
+   "b": 123,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-mini-ev.html",
+   "f": "2026-05-14"
+  },
+  "dec": [
+   [
+    301,
+    "CLTC"
+   ]
+  ]
+ },
+ "bawe7pro": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "cam",
+    "sens",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-baw-e7-pro.html",
+   "f": "2026-07-06"
+  },
+  "dec": [
+   [
+    260,
+    "CLTC"
+   ]
+  ]
+ },
+ "kaiyi28": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp"
+   ],
+   "p": 10.25,
+   "b": 237,
+   "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
+   "f": "2026-06-12"
+  },
+  "dec": [
+   [
+    301,
+    "CLTC"
+   ]
+  ]
+ },
+ "kaiyi39": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp"
+   ],
+   "p": 10.25,
+   "b": 237,
+   "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
+   "f": "2026-06-12"
+  },
+  "dec": [
+   [
+    401,
+    "CLTC"
+   ]
+  ]
+ },
+ "jmev3": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 250,
+   "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
+   "f": "2026-12-21"
+  },
+  "dec": [
+   [
+    320,
+    "CLTC"
+   ]
+  ]
+ },
+ "jmev3p": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 250,
+   "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
+   "f": "2026-12-21"
+  },
+  "dec": [
+   [
+    320,
+    "CLTC"
+   ]
+  ]
+ },
+ "seagull": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 230,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-byd-seagull-my2025.html",
+   "f": "2025-06-30"
+  },
+  "dec": [
+   [
+    300,
+    ""
+   ]
+  ]
+ },
+ "seagullgsi": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 230,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-byd-seagull-my2025.html",
+   "f": "2025-06-30"
+  },
+  "dec": [
+   [
+    380,
+    ""
+   ]
+  ]
+ },
+ "surf": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 308,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-byd-seagull-surf.html",
+   "f": "2025-09-25"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/byd-dolphin-surf---euro-ncap-2025-results---5-stars/s/a8b9bc0b-32e1-4c4e-8bf2-37ea5e70eb34",
+   "t": "Allá se llama Dolphin Surf."
+  },
+  "dec": [
+   [
+    380,
+    "NEDC"
+   ]
+  ]
+ },
+ "nammi330": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam",
+    "sens"
+   ],
+   "p": 12.8,
+   "b": 309,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-dongfeng-nammi-330-314-kwh.html",
+   "f": "2026-05-18"
+  },
+  "dec": [
+   [
+    330,
+    "CLTC"
+   ]
+  ]
+ },
+ "nammi330eu": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens"
+   ],
+   "p": 12.8,
+   "b": 309,
+   "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-dongfeng-nammi-my2026.html",
+   "f": "2026-02-05"
+  },
+  "dec": [
+   [
+    330,
+    "CLTC"
+   ]
+  ]
+ },
+ "nammi": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "c360",
+    "sens",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 309,
+   "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-dongfeng-nammi-my2026.html",
+   "f": "2026-02-05"
+  },
+  "dec": [
+   [
+    430,
+    "CLTC"
+   ]
+  ]
+ },
+ "binguo": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp"
+   ],
+   "p": 12.8,
+   "b": 395,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-binguo-ev.html",
+   "f": "2026-05-29"
+  },
+  "dec": [
+   [
+    410,
+    "CLTC"
+   ]
+  ]
+ },
+ "ex2pro": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 14.6,
+   "b": 375,
+   "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-geely-ex2.html",
+   "f": "2026-01-12"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/geely/e2/1246/",
+   "t": "Allá se llama E2."
+  },
+  "dec": [
+   [
+    395,
+    "NEDC"
+   ],
+   [
+    325,
+    "WLTP"
+   ]
+  ]
+ },
+ "ex2": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 375,
+   "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-geely-ex2.html",
+   "f": "2026-01-12"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/geely/e2/1246/",
+   "t": "Allá se llama E2."
+  },
+  "dec": [
+   [
+    395,
+    "NEDC"
+   ],
+   [
+    325,
+    "WLTP"
+   ]
+  ]
+ },
+ "qq": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 12.8,
+   "b": 375,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
+   "f": "2026-11-23"
+  },
+  "dec": [
+   [
+    400,
+    "NEDC"
+   ],
+   [
+    310,
+    "WLTP"
+   ]
+  ]
+ },
+ "qql": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 15.6,
+   "b": 375,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
+   "f": "2026-11-23"
+  },
+  "dec": [
+   [
+    400,
+    "NEDC"
+   ],
+   [
+    310,
+    "WLTP"
+   ]
+  ]
+ },
+ "mg4urban": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 382,
+   "u": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
+   "f": "2026-08-27"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/mg/mg4+ev+urban/1156/"
+  },
+  "dec": [
+   [
+    325,
+    "WLTP"
+   ]
+  ]
+ },
+ "mg4urband": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 382,
+   "u": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
+   "f": "2026-08-27"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/mg/mg4+ev+urban/1156/"
+  },
+  "dec": [
+   [
+    325,
+    "WLTP"
+   ]
+  ]
+ },
+ "mg4std": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 363,
+   "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-mg4-standard-2wd-51-kwh.html",
+   "f": "2024-10-31"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/"
+  },
+  "dec": [
+   [
+    350,
+    "WLTP"
+   ]
+  ]
+ },
+ "aionut44": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 340,
+   "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-gac-aion-ut.html",
+   "f": "2025-12-08"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/aion/ut/1236/"
+  },
+  "dec": [
+   [
+    400,
+    "NEDC"
+   ]
+  ]
+ },
+ "aionut": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 340,
+   "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-gac-aion-ut.html",
+   "f": "2025-12-08"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/aion/ut/1236/"
+  },
+  "dec": [
+   [
+    512,
+    "NEDC"
+   ]
+  ]
+ },
+ "ytterby": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 15.6,
+   "b": 250,
+   "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-jac-ytterby-european.html",
+   "f": "2026-03-26"
+  },
+  "dec": [
+   [
+    320,
+    "NEDC"
+   ]
+  ]
+ },
+ "arcfoxt1": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp"
+   ],
+   "p": 15.6,
+   "b": 459,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-arcfox-t1.html",
+   "f": "2026-05-26"
+  },
+  "dec": [
+   [
+    375,
+    "NEDC"
+   ],
+   [
+    315,
+    "WLTP"
+   ]
+  ]
+ },
+ "e2": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": "250 a 345",
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-byd-new-e2-x-gs-facelift.html",
+   "f": "2026-05-19"
+  },
+  "dec": [
+   [
+    397,
+    "NEDC"
+   ]
+  ]
+ },
+ "aiones": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "alea"
+   ],
+   "p": 8,
+   "b": 450,
+   "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-aion-es.html",
+   "f": "2024-11-13"
+  },
+  "dec": [
+   [
+    442,
+    "NEDC"
+   ]
+  ]
+ },
+ "model3": {
+  "eq": {
+   "a": 9,
+   "s": [
+    "esc",
+    "acc",
+    "techo",
+    "alea"
+   ],
+   "p": 16,
+   "b": 594,
+   "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-tesla-model-3-my2027.html",
+   "f": "2026-10-19"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/tesla/model+3/1110/"
+  },
+  "dec": [
+   [
+    750,
+    "WLTP"
+   ]
+  ]
+ },
+ "sparkeuv": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 355,
+   "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-chevrolet-spark-euv.html",
+   "f": "2025-05-17"
+  },
+  "dec": [
+   [
+    360,
+    "NEDC"
+   ],
+   [
+    298,
+    "WLTP"
+   ]
+  ]
+ },
+ "nevoq05": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 540,
+   "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+   "f": "2026-09-18"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/changan+nevo/q05/1261/"
+  },
+  "dec": [
+   [
+    360,
+    "NEDC"
+   ]
+  ]
+ },
+ "nevoq05l": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 540,
+   "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+   "f": "2026-09-18"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/changan+nevo/q05/1261/"
+  },
+  "dec": [
+   [
+    460,
+    "NEDC"
+   ]
+  ]
+ },
+ "yuanpro": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 265,
+   "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-byd-yuan-pro.html",
+   "f": "2024-08-07"
+  },
+  "dec": [
+   [
+    380,
+    "NEDC"
+   ]
+  ]
+ },
+ "vigoe2": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 500,
+   "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-dongfeng-vigo-my2026.html",
+   "f": "2026-08-03"
+  },
+  "dec": [
+   [
+    401,
+    "CLTC"
+   ]
+  ]
+ },
+ "vigo": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 500,
+   "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-dongfeng-vigo-my2026.html",
+   "f": "2026-08-03"
+  },
+  "dec": [
+   [
+    471,
+    "CLTC"
+   ]
+  ]
+ },
+ "omoda4": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 9,
+   "b": 480,
+   "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-omoda-4-ev.html",
+   "f": "2026-12-02"
+  },
+  "dec": [
+   [
+    550,
+    "NEDC"
+   ],
+   [
+    465,
+    "WLTP"
+   ]
+  ]
+ },
+ "fiat600e": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 360,
+   "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-fiat-600e.html",
+   "f": "2026-01-26"
+  },
+  "dec": [
+   [
+    462,
+    "NEDC"
+   ],
+   [
+    420,
+    "WLTP"
+   ]
+  ]
+ },
+ "avenger_ev": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 355,
+   "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-jeep-avenger.html",
+   "f": "2025-05-19"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/"
+  },
+  "dec": [
+   [
+    400,
+    "WLTP"
+   ]
+  ]
+ },
+ "avenger": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 321,
+   "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-jeep-avenger-hybrid-mhev.html",
+   "f": "2026-08-25"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/",
+   "t": "Probaron el Avenger eléctrico."
+  }
+ },
+ "avengerl": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 321,
+   "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-jeep-avenger-hybrid-mhev.html",
+   "f": "2026-08-25"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/",
+   "t": "Probaron el Avenger eléctrico."
+  }
+ },
+ "ora5m": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 362,
+   "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-gwm-ora-5.html",
+   "f": "2026-07-07"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/gwm/ora+5/1245/"
+  },
+  "dec": [
+   [
+    520,
+    "NEDC"
+   ],
+   [
+    435,
+    "WLTP"
+   ]
+  ]
+ },
+ "ora5": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 362,
+   "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-gwm-ora-5.html",
+   "f": "2026-07-07"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/gwm/ora+5/1245/"
+  },
+  "dec": [
+   [
+    520,
+    "NEDC"
+   ],
+   [
+    435,
+    "WLTP"
+   ]
+  ]
+ },
+ "joy03": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 415,
+   "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-bestune-joy-03.html",
+   "f": "2025-12-26"
+  },
+  "dec": [
+   [
+    445,
+    "CLTC"
+   ]
+  ]
+ },
+ "joy03e": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 415,
+   "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-bestune-joy-03.html",
+   "f": "2025-12-26"
+  },
+  "dec": [
+   [
+    565,
+    "CLTC"
+   ]
+  ]
+ },
+ "omodae5": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.3,
+   "b": 370,
+   "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+   "f": "2026-06-03"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+   "t": "Es el resultado del Omoda 5."
+  },
+  "dec": [
+   [
+    422,
+    "NEDC"
+   ],
+   [
+    350,
+    "WLTP"
+   ]
+  ]
+ },
+ "omodae5l": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 15.6,
+   "b": 370,
+   "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+   "f": "2026-06-03"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+   "t": "Es el resultado del Omoda 5."
+  },
+  "dec": [
+   [
+    505,
+    "NEDC"
+   ],
+   [
+    450,
+    "WLTP"
+   ]
+  ]
+ },
+ "nat": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "cam",
+    "sens",
+    "alea"
+   ],
+   "p": 10.0,
+   "b": 336,
+   "u": "https://www.autoblog.com.uy/2022/11/lanzamiento-bestune-nat.html",
+   "f": "2022-11-30"
+  },
+  "dec": [
+   [
+    419,
+    "NEDC"
+   ]
+  ]
+ },
+ "mgs5c": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 453,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+   "f": "2026-05-25"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/the-safety-of-all-road-users-remains-euro-ncap-s-driving-force/s/d2d64aaf-282a-4a88-91e1-0c95ce6574c0"
+  },
+  "dec": [
+   [
+    340,
+    "WLTP"
+   ]
+  ]
+ },
+ "mgs5": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 453,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+   "f": "2026-05-25"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/the-safety-of-all-road-users-remains-euro-ncap-s-driving-force/s/d2d64aaf-282a-4a88-91e1-0c95ce6574c0"
+  },
+  "dec": [
+   [
+    340,
+    "WLTP"
+   ]
+  ]
+ },
+ "mgs5lr": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 453,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-mgs5-ev_02089717727.html",
+   "f": "2026-05-25"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/the-safety-of-all-road-users-remains-euro-ncap-s-driving-force/s/d2d64aaf-282a-4a88-91e1-0c95ce6574c0"
+  },
+  "dec": [
+   [
+    430,
+    "WLTP"
+   ]
+  ]
+ },
+ "ewind": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 450,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind.html",
+   "f": "2026-11-23"
+  },
+  "dec": [
+   [
+    610,
+    "CLTC"
+   ],
+   [
+    520,
+    "NEDC"
+   ],
+   [
+    460,
+    "WLTP"
+   ]
+  ]
+ },
+ "ewindl": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 450,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind.html",
+   "f": "2026-11-23"
+  },
+  "dec": [
+   [
+    610,
+    "CLTC"
+   ],
+   [
+    520,
+    "NEDC"
+   ],
+   [
+    460,
+    "WLTP"
+   ]
+  ]
+ },
+ "ex5urban": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 15.4,
+   "b": 461,
+   "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-geely-ex5-urban.html",
+   "f": "2026-09-14"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/geely-ex5---euro-ncap-2025-results---5-stars/s/ead1ab42-703a-4121-b161-540753eaee96"
+  },
+  "dec": [
+   [
+    410,
+    "NEDC"
+   ],
+   [
+    345,
+    "WLTP"
+   ]
+  ]
+ },
+ "jolionev": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 490,
+   "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html",
+   "f": "2026-12-11"
+  },
+  "dec": [
+   [
+    485,
+    "NEDC"
+   ],
+   [
+    410,
+    "WLTP"
+   ]
+  ]
+ },
+ "jolionevh": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 490,
+   "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html",
+   "f": "2026-12-11"
+  },
+  "dec": [
+   [
+    485,
+    "NEDC"
+   ],
+   [
+    410,
+    "WLTP"
+   ]
+  ]
+ },
+ "jaecoo5": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.3,
+   "b": 480,
+   "u": "https://www.autoblog.com.uy/5027/07/lanzamiento-jaecoo-5-ev-comfort.html",
+   "f": "2026-08-05"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/jaecoo/5/1279/"
+  },
+  "dec": [
+   [
+    461,
+    "NEDC"
+   ]
+  ]
+ },
+ "friday": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "techo",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-t5-friday.html",
+   "f": "2025-06-26",
+   "v": "La nota es de la versión de 2025."
+  }
+ },
+ "aionvplus": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 427,
+   "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-gac-aion-v-plus.html",
+   "f": "2026-06-16"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/aion/v/1169/"
+  },
+  "dec": [
+   [
+    505,
+    "NEDC"
+   ]
+  ]
+ },
+ "aionvmax": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 427,
+   "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-gac-aion-v.html",
+   "f": "2025-08-13"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/aion/v/1169/"
+  },
+  "dec": [
+   [
+    602,
+    "NEDC"
+   ]
+  ]
+ },
+ "v23": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 15.4,
+   "b": 234,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-icaur-v23.html",
+   "f": "2026-11-25"
+  },
+  "dec": [
+   [
+    401,
+    "CLTC"
+   ],
+   [
+    360,
+    "NEDC"
+   ],
+   [
+    295,
+    "WLTP"
+   ]
+  ]
+ },
+ "b10": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 430,
+   "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-leapmotor-b10-life-562-kwh.html",
+   "f": "2026-04-14"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/leapmotor/b10/1217/"
+  },
+  "dec": [
+   [
+    442,
+    "NEDC"
+   ]
+  ]
+ },
+ "b10d": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 430,
+   "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-leapmotor-b10.html",
+   "f": "2026-01-02"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/leapmotor/b10/1217/"
+  },
+  "dec": [
+   [
+    516,
+    "NEDC"
+   ]
+  ]
+ },
+ "ex5": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 15.4,
+   "b": 461,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-geely-ex5.html",
+   "f": "2025-06-02"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/geely-ex5---euro-ncap-2025-results---5-stars/s/ead1ab42-703a-4121-b161-540753eaee96"
+  },
+  "dec": [
+   [
+    495,
+    "NEDC"
+   ],
+   [
+    430,
+    "WLTP"
+   ]
+  ]
+ },
+ "ex5max": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 15.4,
+   "b": 461,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-geely-ex5.html",
+   "f": "2025-06-02"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/geely-ex5---euro-ncap-2025-results---5-stars/s/ead1ab42-703a-4121-b161-540753eaee96"
+  },
+  "dec": [
+   [
+    490,
+    "NEDC"
+   ],
+   [
+    425,
+    "WLTP"
+   ]
+  ]
+ },
+ "yuanplus": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 440,
+   "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-byd-yuan-plus-my2025.html",
+   "f": "2025-03-26"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/byd/atto+3/0992/",
+   "t": "Allá se llama Atto 3."
+  },
+  "dec": [
+   [
+    480,
+    "NEDC"
+   ]
+  ]
+ },
+ "captivaev": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 15.6,
+   "b": 532,
+   "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-chevrolet-captiva-ev.html",
+   "f": "2025-10-10"
+  },
+  "dec": [
+   [
+    415,
+    "NEDC"
+   ]
+  ]
+ },
+ "lynk02": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 15.4,
+   "b": 410,
+   "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-lynk-co-02-pro-ev-66-kwh.html",
+   "f": "2026-02-03"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/lynk-&-co/02/1166/"
+  },
+  "dec": [
+   [
+    515,
+    "NEDC"
+   ],
+   [
+    435,
+    "WLTP"
+   ]
+  ]
+ },
+ "c10": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "techo",
+    "alea"
+   ],
+   "p": 14.6,
+   "b": 435,
+   "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-leapmotor-c10.html",
+   "f": "2025-04-15"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2024,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/en/results/leapmotor/c10/53757"
+  },
+  "dec": [
+   [
+    530,
+    "CLTC"
+   ]
+  ]
+ },
+ "evitara": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 310,
+   "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-e-vitara.html",
+   "f": "2026-12-03"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    4
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/suzuki/e+vitara/1160/"
+  },
+  "dec": [
+   [
+    475,
+    "NEDC"
+   ],
+   [
+    426,
+    "WLTP"
+   ]
+  ]
+ },
+ "sealionblue": {
+  "eq": {
+   "a": 9,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 15.6,
+   "b": 520,
+   "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-byd-sealion-blue.html",
+   "f": "2026-09-22"
+  },
+  "dec": [
+   [
+    440,
+    "WLTP"
+   ]
+  ]
+ },
+ "elexio": {
+  "eq": {
+   "a": 9,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 27.0,
+   "b": 506,
+   "u": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-elexio.html",
+   "f": "2026-10-16"
+  },
+  "dec": [
+   [
+    450,
+    "WLTP"
+   ]
+  ]
+ },
+ "ev3light": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.3,
+   "b": 460,
+   "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev3.html",
+   "f": "2025-10-13"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    4
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/kia-ev3---euro-ncap-2025-results---standard-equipment-4-stars-and-with-safety-pack-5-stars/s/92ae3909-87a5-4ca2-a394-0f4c90188f50",
+   "t": "Con un paquete opcional de seguridad saca 5."
+  },
+  "dec": [
+   [
+    436,
+    "WLTP"
+   ]
+  ]
+ },
+ "ev3": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.3,
+   "b": 460,
+   "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev3.html",
+   "f": "2025-10-13"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    4
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/kia-ev3---euro-ncap-2025-results---standard-equipment-4-stars-and-with-safety-pack-5-stars/s/92ae3909-87a5-4ca2-a394-0f4c90188f50",
+   "t": "Con un paquete opcional de seguridad saca 5."
+  },
+  "dec": [
+   [
+    605,
+    "WLTP"
+   ]
+  ]
+ },
+ "songev": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 12.8,
+   "b": 552,
+   "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-byd-song-plus-ev.html",
+   "f": "2025-07-02"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2023,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/en/results/byd/seal-u/50187",
+   "t": "Allá se llama Seal U."
+  },
+  "dec": [
+   [
+    505,
+    "NEDC"
+   ]
+  ]
+ },
+ "sealion7": {
+  "eq": {
+   "a": 9,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 15.6,
+   "b": 500,
+   "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-byd-sealion-7.html",
+   "f": "2025-02-24"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/byd/sealion+7/1117/"
+  },
+  "dec": [
+   [
+    456,
+    "WLTP"
+   ]
+  ]
+ },
+ "bz4x": {
+  "eq": {
+   "a": 8,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 14.0,
+   "b": 452,
+   "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-toyota-bz4x.html",
+   "f": "2026-04-24"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/find-a-car/toyota-bz4x---euro-ncap-2025-results---5-stars/s/20c03f60-1d43-4836-972d-62e1ceb2f187"
+  },
+  "dec": [
+   [
+    525,
+    "WLTP"
+   ]
+  ]
+ },
+ "riddara55": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-riddara-rd6-eco-55.html",
+   "f": "2026-12-02"
+  },
+  "dec": [
+   [
+    298,
+    "NEDC"
+   ]
+  ]
+ },
+ "alto": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "sens",
+    "cp"
+   ],
+   "p": 7,
+   "b": 214,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-suzuki-alto-my2026.html",
+   "f": "2025-09-03"
+  }
+ },
+ "mobi": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cp"
+   ],
+   "p": 9,
+   "b": 247,
+   "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-fiat-mobi-like-my2025.html",
+   "f": "2024-06-10"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2017,
+   "e": [
+    1,
+    2
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/fiat-mobi-2-airbags"
+  }
+ },
+ "mobitrek": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": 247,
+   "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-fiat-mobi-trekking-my2023.html",
+   "f": "2023-02-28"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2017,
+   "e": [
+    1,
+    2
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/fiat-mobi-2-airbags"
+  }
+ },
+ "kwid_evo": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "sens",
+    "cp"
+   ],
+   "p": 9,
+   "b": 290,
+   "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-renault-kwid-my2027.html",
+   "f": "2026-09-24"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2017,
+   "e": [
+    3,
+    3
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags"
+  }
+ },
+ "kwid_techno": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 8,
+   "b": 290,
+   "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-renault-kwid-my2027.html",
+   "f": "2026-09-24"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2017,
+   "e": [
+    3,
+    3
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags"
+  }
+ },
+ "kwid": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 290,
+   "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-renault-kwid-my2027.html",
+   "f": "2026-09-24"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2017,
+   "e": [
+    3,
+    3
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags"
+  }
+ },
+ "celerio": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": 313,
+   "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-suzuki-celerio-my2026.html",
+   "f": "2025-08-18"
+  }
+ },
+ "celerio_amt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": 313,
+   "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-suzuki-celerio-my2026.html",
+   "f": "2025-08-18"
+  }
+ },
+ "c3live": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc"
+   ],
+   "p": null,
+   "b": 315,
+   "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-citroen-c3-10-mt.html",
+   "f": "2024-03-20"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023"
+  }
+ },
+ "c3feel": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 315,
+   "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-citroen-c3-10-mt.html",
+   "f": "2024-03-20"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023"
+  }
+ },
+ "c3you": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 315,
+   "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-citroen-c3-you-10-turbo-200.html",
+   "f": "2025-02-03"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023"
+  }
+ },
+ "swift": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 7,
+   "b": 265,
+   "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-swift-hybrid-gl-india.html",
+   "f": "2026-12-04"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/suzuki/swift/1036/"
+  }
+ },
+ "swift_cvt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 7,
+   "b": 265,
+   "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-swift-hybrid-gl-india.html",
+   "f": "2026-12-04"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/suzuki/swift/1036/"
+  }
+ },
+ "swift_glx": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 9,
+   "b": 265,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-suzuki-swift-hybrid-my2027.html",
+   "f": "2026-11-18"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/suzuki/swift/1036/"
+  }
+ },
+ "swift_glx_cvt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 9,
+   "b": 265,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-suzuki-swift-hybrid-my2027.html",
+   "f": "2026-11-18"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/suzuki/swift/1036/"
+  }
+ },
+ "hb20c": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc"
+   ],
+   "p": null,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+   "f": "2023-05-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+  }
+ },
+ "hb20s": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc"
+   ],
+   "p": null,
+   "b": 475,
+   "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+   "f": "2023-05-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+  }
+ },
+ "hb20p": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+   "f": "2023-05-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+  }
+ },
+ "hb20sp": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 475,
+   "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+   "f": "2023-05-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+  }
+ },
+ "hb20": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+   "f": "2023-05-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+  }
+ },
+ "hb20at": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+   "f": "2023-05-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+  }
+ },
+ "hb20s16": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 475,
+   "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-hyundai-hb20-y-hb20s-my2023.html",
+   "f": "2023-05-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags"
+  }
+ },
+ "polotrack": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cp"
+   ],
+   "p": 10,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-volkswagen-polo-track-10-mpi.html",
+   "f": "2025-04-23"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    3
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags"
+  }
+ },
+ "sandero_life": {
+  "eq": {
+   "a": 4,
+   "s": [],
+   "p": null,
+   "b": 320,
+   "u": "https://www.autoblog.com.uy/2021/12/lanzamiento-renault-sandero-my2022.html",
+   "f": "2021-12-14"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+  }
+ },
+ "sandero": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "sens",
+    "cp"
+   ],
+   "p": null,
+   "b": 320,
+   "u": "https://www.autoblog.com.uy/2021/12/lanzamiento-renault-sandero-my2022.html",
+   "f": "2021-12-14"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+  }
+ },
+ "stepway": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "sens",
+    "cp"
+   ],
+   "p": null,
+   "b": 320,
+   "u": "https://www.autoblog.com.uy/2023/06/lanzamiento-renault-stepway-zen-10.html",
+   "f": "2023-06-22"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+  }
+ },
+ "argoend": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "sens",
+    "cp"
+   ],
+   "p": 7,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-fiat-argo-endurance.html",
+   "f": "2025-06-16"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021"
+  }
+ },
+ "argotrekmt": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-fiat-argo-my2023-facelift.html",
+   "f": "2023-02-27"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021"
+  }
+ },
+ "argo": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-fiat-argo-trekking-13-cvt.html",
+   "f": "2024-08-22"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021"
+  }
+ },
+ "p208act": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cp"
+   ],
+   "p": 10.25,
+   "b": 311,
+   "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-peugeot-208-my2025-restyling.html",
+   "f": "2024-08-05"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    2
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
+  }
+ },
+ "p208sty": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 311,
+   "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-peugeot-208-my2025-restyling.html",
+   "f": "2024-08-05"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    2
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
+  }
+ },
+ "p208": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 311,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-208-t200-mhev.html",
+   "f": "2026-11-05"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    2
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
+  }
+ },
+ "p208gt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 311,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-208-t200-mhev.html",
+   "f": "2026-11-05"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    2
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
+  }
+ },
+ "onixlt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cp"
+   ],
+   "p": 8,
+   "b": 303,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+   "f": "2025-09-29"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2019,
+   "e": [
+    5,
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags"
+  }
+ },
+ "onixplt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cp"
+   ],
+   "p": 8,
+   "b": 500,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+   "f": "2025-09-29"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2019,
+   "e": [
+    5,
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-plus-6-airbags"
+  }
+ },
+ "onixltz": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 11.0,
+   "b": 303,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+   "f": "2025-09-29"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2019,
+   "e": [
+    5,
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags"
+  }
+ },
+ "onixpltz": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 11.0,
+   "b": 500,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+   "f": "2025-09-29"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2019,
+   "e": [
+    5,
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-plus-6-airbags"
+  }
+ },
+ "onix": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 11.0,
+   "b": 303,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+   "f": "2025-09-29"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2019,
+   "e": [
+    5,
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags"
+  }
+ },
+ "onixpp": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 11.0,
+   "b": 500,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+   "f": "2025-09-29"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2019,
+   "e": [
+    5,
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-plus-6-airbags"
+  }
+ },
+ "onixrs": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 11.0,
+   "b": 303,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-onix-y-onix-plus.html",
+   "f": "2025-09-29"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2019,
+   "e": [
+    5,
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags"
+  }
+ },
+ "mg3": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 293,
+   "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-mg3-hybrid.html",
+   "f": "2026-02-02"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    4
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/press-media/mg-3-receives-four-stars-but-suffers-rare-and-serious-seat-failure-in-euro-ncap-crash-test/",
+   "t": "En la prueba falló la traba del asiento del conductor. MG se comprometió a rediseñarla."
+  }
+ },
+ "clio_zen": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": 391,
+   "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-renault-clio-v.html",
+   "f": "2023-02-03"
+  }
+ },
+ "clio": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": 391,
+   "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-renault-clio-v.html",
+   "f": "2023-02-03"
+  }
+ },
+ "polo": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 6.5,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-polo-restyling.html",
+   "f": "2023-08-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    3
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags"
+  }
+ },
+ "polo_high": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 300,
+   "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-polo-restyling.html",
+   "f": "2023-08-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    3
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags"
+  }
+ },
+ "k3cross": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "cam",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 14,
+   "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-kia-k3-sedan-y-cross-lx-14.html",
+   "f": "2025-11-12"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross"
+  }
+ },
+ "k3": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "cam",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 544,
+   "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-kia-k3-sedan-y-cross-lx-14.html",
+   "f": "2025-11-12"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross"
+  }
+ },
+ "k3crossat": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 14,
+   "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-kia-k3-sedan-y-k3-cross.html",
+   "f": "2024-03-21"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross"
+  }
+ },
+ "k3at": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 544,
+   "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-kia-k3-sedan-y-k3-cross.html",
+   "f": "2024-03-21"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross"
+  }
+ },
+ "yaris": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "cam",
+    "cp",
+    "alea"
+   ],
+   "p": 6.8,
+   "b": 310,
+   "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-toyota-yaris-hatch-my2026.html",
+   "f": "2026-02-04"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    2
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/toyota-yaris-sedan-hatchback-6-airbags"
+  }
+ },
+ "yaris_s": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "cam",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 6.8,
+   "b": 310,
+   "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-toyota-yaris-hatch-my2026.html",
+   "f": "2026-02-04"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    2
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/toyota-yaris-sedan-hatchback-6-airbags"
+  }
+ },
+ "soluto": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 7,
+   "b": 475,
+   "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-kia-soluto-my2026.html",
+   "f": "2026-06-10"
+  }
+ },
+ "solutoat": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 7,
+   "b": 475,
+   "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-kia-soluto-my2026.html",
+   "f": "2026-06-10"
+  }
+ },
+ "dzire": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 9,
+   "b": 378,
+   "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-suzuki-dzire-hybrid.html",
+   "f": "2025-05-07"
+  }
+ },
+ "dzire_cvt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 9,
+   "b": 378,
+   "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-suzuki-dzire-hybrid.html",
+   "f": "2025-05-07"
+  }
+ },
+ "versadrive": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "sens",
+    "cp"
+   ],
+   "p": 7,
+   "b": 424,
+   "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-drive.html",
+   "f": "2026-07-27"
+  }
+ },
+ "versasense": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "cp"
+   ],
+   "p": 9,
+   "b": 466,
+   "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+   "f": "2026-07-27"
+  }
+ },
+ "versa": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "cp"
+   ],
+   "p": 9,
+   "b": 466,
+   "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+   "f": "2026-07-27"
+  }
+ },
+ "versaadv": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 9,
+   "b": 482,
+   "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+   "f": "2026-07-27"
+  }
+ },
+ "virtus": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 6.5,
+   "b": 521,
+   "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-virtus-restyling.html",
+   "f": "2023-08-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags"
+  }
+ },
+ "virtus_comf": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 6.5,
+   "b": 521,
+   "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-virtus-restyling.html",
+   "f": "2023-08-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags"
+  }
+ },
+ "virtus_high": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 521,
+   "u": "https://www.autoblog.com.uy/2023/08/lanzamiento-volkswagen-virtus-restyling.html",
+   "f": "2023-08-17"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags"
+  }
+ },
+ "corolla": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "cam",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 471,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-toyota-corolla-my2025.html",
+   "f": "2025-06-10"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    4
+   ],
+   "n": 7,
+   "u": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024"
+  }
+ },
+ "corolla_seg": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 471,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-toyota-corolla-my2025.html",
+   "f": "2025-06-10"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    4
+   ],
+   "n": 7,
+   "u": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024"
+  }
+ },
+ "basaltlive": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cp"
+   ],
+   "p": 10,
+   "b": 490,
+   "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+   "f": "2025-05-21"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags"
+  }
+ },
+ "basaltfeel": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 490,
+   "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+   "f": "2025-05-21"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags"
+  }
+ },
+ "basalt": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 490,
+   "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+   "f": "2025-05-21"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags"
+  }
+ },
+ "gx3gb": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "cam",
+    "sens",
+    "alea"
+   ],
+   "p": 8,
+   "b": 260,
+   "u": "https://www.autoblog.com.uy/2023/09/lanzamiento-geely-gx3-pro-gb-y-gc-15-mt.html",
+   "f": "2023-09-26"
+  }
+ },
+ "gx3gc": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "cam",
+    "sens",
+    "techo",
+    "alea"
+   ],
+   "p": 8,
+   "b": 260,
+   "u": "https://www.autoblog.com.uy/2023/09/lanzamiento-geely-gx3-pro-gb-y-gc-15-mt.html",
+   "f": "2023-09-26"
+  }
+ },
+ "gx3gf": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "techo",
+    "alea"
+   ],
+   "p": 8,
+   "b": 260,
+   "u": "https://www.autoblog.com.uy/2023/02/lanzamiento-geely-gx3-pro.html",
+   "f": "2023-02-01"
+  }
+ },
+ "tiggo4": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 342,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-chery-tiggo-4-hybrid.html",
+   "f": "2025-06-17"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    4
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/mercedes-star-shines-bright-as-euro-ncap-s-final-results-deliver-safer-options-for-every-buyer/s/145a210d-bb9e-4ade-bf34-e205256b285b"
+  }
+ },
+ "tiggo4p": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 342,
+   "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-chery-tiggo-4-hybrid.html",
+   "f": "2025-06-17"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2025,
+   "e": [
+    4
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/safercars/mercedes-star-shines-bright-as-euro-ncap-s-final-results-deliver-safer-options-for-every-buyer/s/145a210d-bb9e-4ade-bf34-e205256b285b"
+  }
+ },
+ "tera_trend": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "sens",
+    "cp"
+   ],
+   "p": 10.1,
+   "b": 350,
+   "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+   "f": "2025-07-21"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+  }
+ },
+ "tera_comf": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 350,
+   "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+   "f": "2025-07-21"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+  }
+ },
+ "tera": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 350,
+   "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+   "f": "2025-07-21"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+  }
+ },
+ "tera_outfit": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 350,
+   "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+   "f": "2025-07-21"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+  }
+ },
+ "fronx": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": 304,
+   "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-suzuki-fronx-hybrid-gl.html",
+   "f": "2024-11-26"
+  }
+ },
+ "fronx_at": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": 304,
+   "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-suzuki-fronx-hybrid-gl.html",
+   "f": "2024-11-26"
+  }
+ },
+ "fronx_glx": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 9,
+   "b": 304,
+   "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-suzuki-fronx-hybrid.html",
+   "f": "2023-10-13"
+  }
+ },
+ "fronx_glx_at": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 9,
+   "b": 304,
+   "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-suzuki-fronx-hybrid.html",
+   "f": "2023-10-13"
+  }
+ },
+ "pulsemt": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 370,
+   "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-fiat-pulse-my2026-facelift.html",
+   "f": "2026-03-03"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    2
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags"
+  }
+ },
+ "pulsecvt": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 370,
+   "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-fiat-pulse-my2026-facelift.html",
+   "f": "2026-03-03"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    2
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags"
+  }
+ },
+ "pulse": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "aeb",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 370,
+   "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-fiat-pulse-my2026-facelift.html",
+   "f": "2026-03-03"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    2
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags"
+  }
+ },
+ "magnite": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 336,
+   "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
+   "f": "2025-07-16"
+  }
+ },
+ "magnitecvt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 336,
+   "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
+   "f": "2025-07-16"
+  }
+ },
+ "nivus_mt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 415,
+   "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+   "f": "2025-03-13"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags"
+  }
+ },
+ "nivus": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 415,
+   "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+   "f": "2025-03-13"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags"
+  }
+ },
+ "nivus_high": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 415,
+   "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+   "f": "2025-03-13"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags"
+  }
+ },
+ "kardian_evo": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 10.1,
+   "b": 358,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+   "f": "2025-09-01"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025"
+  }
+ },
+ "kardian": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 358,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+   "f": "2025-09-01"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025"
+  }
+ },
+ "kardian_iconic": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 358,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+   "f": "2025-09-01"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025"
+  }
+ },
+ "sonic": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "bsm",
+    "cam",
+    "cp",
+    "alea"
+   ],
+   "p": 11.0,
+   "b": 392,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-chevrolet-sonic.html",
+   "f": "2026-05-08"
+  }
+ },
+ "tracker": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "sens",
+    "cp"
+   ],
+   "p": 8,
+   "b": 393,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-tracker-my2026.html",
+   "f": "2025-09-08"
+  }
+ },
+ "trackerltz": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 11.0,
+   "b": 393,
+   "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-tracker-my2026.html",
+   "f": "2025-09-08"
+  }
+ },
+ "trackerpre": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 11.0,
+   "b": 393,
+   "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-chevrolet-tracker-premier.html",
+   "f": "2025-11-04"
+  }
+ },
+ "tcross_mt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 373,
+   "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+   "f": "2024-08-15"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
+  }
+ },
+ "tcross": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 373,
+   "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+   "f": "2024-08-15"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
+  }
+ },
+ "tcross_comf": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 373,
+   "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+   "f": "2024-08-15"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
+  }
+ },
+ "tcross_high": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 373,
+   "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+   "f": "2024-08-15"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
+  }
+ },
+ "yariscross_xei": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 391,
+   "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-toyota-yaris-cross-hybrid.html",
+   "f": "2025-12-05"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    2
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/toyota-yaris-cross-6-airbags"
+  }
+ },
+ "yariscross": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10,
+   "b": 391,
+   "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-toyota-yaris-cross-hybrid.html",
+   "f": "2025-12-05"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    2
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/toyota-yaris-cross-6-airbags"
+  }
+ },
+ "jolionmt": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 430,
+   "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-haval-jolion-facelift.html",
+   "f": "2024-10-21"
+  }
+ },
+ "jolion": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 430,
+   "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-haval-jolion-facelift.html",
+   "f": "2024-10-21"
+  }
+ },
+ "duster": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 8,
+   "b": 475,
+   "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+   "f": "2024-03-20"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+  }
+ },
+ "duster_cvt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp"
+   ],
+   "p": 8,
+   "b": 475,
+   "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+   "f": "2024-03-20"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+  }
+ },
+ "duster_iconic": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp"
+   ],
+   "p": 8,
+   "b": 475,
+   "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+   "f": "2024-03-20"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+  }
+ },
+ "duster_t": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp"
+   ],
+   "p": 8,
+   "b": 475,
+   "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-renault-duster-my2024.html",
+   "f": "2024-03-20"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2021,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+  }
+ },
+ "fastback": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "aeb",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 600,
+   "u": "https://www.autoblog.com.uy/2024/02/lanzamiento-fiat-fastback-my2024.html",
+   "f": "2024-02-02"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2026,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags"
+  }
+ },
+ "fastbackimp": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "aeb",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": 600,
+   "u": "https://www.autoblog.com.uy/2024/02/lanzamiento-fiat-fastback-my2024.html",
+   "f": "2024-02-02"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2026,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags"
+  }
+ },
+ "wrvsport": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 458,
+   "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-honda-wr-v-sport-15-cvt.html",
+   "f": "2026-09-21"
+  }
+ },
+ "wrv": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 458,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-honda-wr-v-ex-15-cvt.html",
+   "f": "2026-05-11"
+  }
+ },
+ "wrvexl": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 458,
+   "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-honda-wr-v_01134291704.html",
+   "f": "2025-11-27"
+  }
+ },
+ "p2008": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.3,
+   "b": 403,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-2008-t200-mhev.html",
+   "f": "2026-11-05"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    1
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/peugeot-2008-4-airbags"
+  }
+ },
+ "p2008gt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10.3,
+   "b": 403,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-peugeot-2008-t200-mhev.html",
+   "f": "2026-11-05"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    1
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/peugeot-2008-4-airbags"
+  }
+ },
+ "creta": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 422,
+   "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-hyundai-creta-my2025.html",
+   "f": "2025-04-02"
+  }
+ },
+ "cretalim": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 422,
+   "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-hyundai-creta-my2025.html",
+   "f": "2025-04-02"
+  }
+ },
+ "cityraygc": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "cp",
+    "alea"
+   ],
+   "p": 13.2,
+   "b": 571,
+   "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-geely-cityray.html",
+   "f": "2025-03-28"
+  }
+ },
+ "cityray": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 13.2,
+   "b": 571,
+   "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-geely-cityray.html",
+   "f": "2025-03-28"
+  }
+ },
+ "cityraygf": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 13.2,
+   "b": 571,
+   "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-geely-cityray.html",
+   "f": "2025-03-28"
+  }
+ },
+ "renegade": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8.4,
+   "b": 385,
+   "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-jeep-renegade-altitude-13.html",
+   "f": "2025-08-14"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    1
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/jeep-renegade-2-airbags-2023"
+  }
+ },
+ "kickssense": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.3,
+   "b": "454 a 479",
+   "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-nissan-kicks.html",
+   "f": "2025-11-13"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/nissan-nuevo-kicks-6-airbags-2025"
+  }
+ },
+ "kicks": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.3,
+   "b": "454 a 479",
+   "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-nissan-kicks.html",
+   "f": "2025-11-13"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/nissan-nuevo-kicks-6-airbags-2025"
+  }
+ },
+ "kicksexc": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 12.3,
+   "b": "454 a 479",
+   "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-nissan-kicks.html",
+   "f": "2025-11-13"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/nissan-nuevo-kicks-6-airbags-2025"
+  }
+ },
+ "hrv": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": 354,
+   "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-honda-hr-v-my2026-facelift.html",
+   "f": "2025-10-08"
+  }
+ },
+ "compass": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8.4,
+   "b": 390,
+   "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-jeep-compass-my2025.html",
+   "f": "2025-02-26"
+  }
+ },
+ "boreal_evo": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 586,
+   "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-renault-boreal.html",
+   "f": "2026-04-23"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/renault-boreal-6-airbags"
+  }
+ },
+ "boreal": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10,
+   "b": 586,
+   "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-renault-boreal.html",
+   "f": "2026-04-23"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/renault-boreal-6-airbags"
+  }
+ },
+ "corollacross": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "cam",
+    "c360",
+    "cp",
+    "alea"
+   ],
+   "p": 9,
+   "b": 440,
+   "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
+   "f": "2025-08-19"
+  }
+ },
+ "corollacross_seg": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 9,
+   "b": 440,
+   "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
+   "f": "2025-08-19"
+  }
+ },
+ "kona": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 12.3,
+   "b": 466,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-hyundai-kona-hybrid-my2027.html",
+   "f": "2026-11-30"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2023,
+   "e": [
+    4
+   ],
+   "n": null,
+   "u": "https://news.euroncap.com/images-and-videos/all/hyundai-kona---euro-ncap-2023-results---4-stars/s/8f489793-0cc1-4801-a788-d97aa89a5c1c"
+  }
+ },
+ "taos": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10,
+   "b": 498,
+   "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-volkswagen-taos-my2026.html",
+   "f": "2026-05-01"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-taos-6-airbags-2025"
+  }
+ },
+ "taos_high": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "techo",
+    "alea"
+   ],
+   "p": 10,
+   "b": 498,
+   "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-volkswagen-taos-my2026.html",
+   "f": "2026-05-01"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2025,
+   "e": [
+    5
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/volkswagen-taos-6-airbags-2025"
+  }
+ },
+ "rav4": {
+  "eq": {
+   "a": 7,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 514,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-toyota-rav4-hybrid.html",
+   "f": "2026-05-20"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2026,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/assessments/toyota/rav4/1260/"
+  }
+ },
+ "stradaend": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc"
+   ],
+   "p": null,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-fiat-strada-my2024.html",
+   "f": "2023-10-20"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    1
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-simple-2-airbags"
+  }
+ },
+ "strada": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-fiat-strada-my2024.html",
+   "f": "2023-10-20"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    1
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-doble-4-airbags"
+  }
+ },
+ "stradavol": {
+  "eq": {
+   "a": 4,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 7,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-fiat-strada-my2024.html",
+   "f": "2023-10-20"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2022,
+   "e": [
+    1
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-doble-4-airbags"
+  }
+ },
+ "saveiro": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cp"
+   ],
+   "p": 9,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2024/09/lanzamiento-volkswagen-saveiro-my2025.html",
+   "f": "2024-09-09"
+  }
+ },
+ "saveiro_cd": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cp"
+   ],
+   "p": 9,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2024/09/lanzamiento-volkswagen-saveiro-my2025.html",
+   "f": "2024-09-09"
+  }
+ },
+ "oroch_zen": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "sens"
+   ],
+   "p": null,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+   "f": "2022-06-06"
+  }
+ },
+ "oroch_outsider": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2023/09/lanzamiento-renault-oroch-intens.html",
+   "f": "2023-09-13"
+  }
+ },
+ "oroch": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc",
+    "sens",
+    "cp"
+   ],
+   "p": 8,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+   "f": "2022-06-06"
+  }
+ },
+ "montanalt": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "cp"
+   ],
+   "p": 8,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+   "f": "2026-11-10"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags"
+  }
+ },
+ "montana": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+   "f": "2026-11-10"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags"
+  }
+ },
+ "montanapre": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+   "f": "2026-11-10"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    3
+   ],
+   "n": 6,
+   "u": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags"
+  }
+ },
+ "torovol": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "lka",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.1,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-fiat-toro-my2026-restyling.html",
+   "f": "2026-05-18"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2018,
+   "e": [
+    4,
+    4
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags"
+  }
+ },
+ "toro": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "cam",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 8.4,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2024/04/lanzamiento-fiat-toro-freedom-13-t270.html",
+   "f": "2024-04-08"
+  },
+  "nc": {
+   "o": "L",
+   "a": 2018,
+   "e": [
+    4,
+    4
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags"
+  }
+ },
+ "mg4": {
+  "eq": {
+   "a": 6,
+   "s": [
+    "esc",
+    "aeb",
+    "acc",
+    "lka",
+    "bsm",
+    "cam",
+    "c360",
+    "sens",
+    "cp",
+    "alea"
+   ],
+   "p": 10.25,
+   "b": 363,
+   "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-mg4.html",
+   "f": "2023-10-31"
+  },
+  "nc": {
+   "o": "E",
+   "a": 2022,
+   "e": [
+    5
+   ],
+   "n": null,
+   "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/"
+  }
+ },
+ "oroch_cargo": {
+  "eq": {
+   "a": 2,
+   "s": [
+    "esc"
+   ],
+   "p": null,
+   "b": null,
+   "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+   "f": "2022-06-06"
+  }
+ },
+ "tiggo2": {
+  "nc": {
+   "o": "L",
+   "a": 2026,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags"
+  }
+ },
+ "tiggo2cvt": {
+  "nc": {
+   "o": "L",
+   "a": 2026,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags"
+  }
+ },
+ "stepway16": {
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+  }
+ },
+ "stepway16cvt": {
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+  }
+ },
+ "logan": {
+  "nc": {
+   "o": "L",
+   "a": 2024,
+   "e": [
+    0
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+  }
+ },
+ "c3": {
+  "nc": {
+   "o": "L",
+   "a": 2023,
+   "e": [
+    0
+   ],
+   "n": 2,
+   "u": "https://www.latinncap.com/es/resultado/citroen-c3-2-airbags-2023"
+  }
+ },
+ "kwid_bitono": {
+  "nc": {
+   "o": "L",
+   "a": 2017,
+   "e": [
+    3,
+    3
+   ],
+   "n": 4,
+   "u": "https://www.latinncap.com/es/resultado/renault-kwid-4-airbags"
+  }
+ },
+ "xiaoma": {
+  "dec": [
+   [
+    170,
+    "CLTC"
+   ]
+  ]
+ },
+ "bawe7": {
+  "dec": [
+   [
+    220,
+    "CLTC"
+   ]
+  ]
+ },
+ "binguos": {
+  "dec": [
+   [
+    430,
+    "CLTC"
+   ]
+  ]
+ }
+}

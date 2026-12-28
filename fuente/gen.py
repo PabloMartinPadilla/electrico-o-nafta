@@ -72,6 +72,16 @@ base=dict(km=1000,ciudad=70,casa=85,lenta=10,rapida=5,horario='valle',anios=5,cu
 E=[dict(id='poco',nombre='Uso poco',txt='500 km por mes, casi todo ciudad',set=dict(km=500,ciudad=80,casa=95,lenta=5,rapida=0,anios=5,curva='base')),
  dict(id='normal',nombre='Uso normal',txt='1.000 km por mes, ciudad y algo de ruta',set=dict(km=1000,ciudad=70,casa=85,lenta=10,rapida=5,anios=5,curva='base')),
  dict(id='mucho',nombre='Uso mucho',txt='5.000 km por mes, tipo Uber o taxi',set=dict(km=5000,ciudad=90,casa=60,lenta=15,rapida=25,anios=5,curva='pesimista'))]
+# ---- equipamiento, estrellas y autonomía declarada (extra.json) ----
+EX=json.load(open('investigacion/extra.json'))
+OTRA={'ex2pro','ora5m','mgs5c','mgs5','seagull','seagullgsi'}; ESTE={'ex2','yuanpro','ex5','mgs5lr','model3','aionvmax'}
+def medido(i,t,n): return 'este' if i in ESTE else 'otra' if i in OTRA or 'otra versi' in n or 'Usamos el del' in n else 'este' if t=='mercado' else 'est'
+CM={o['id']:medido(o['id'],'estimado' if a['tipo_dato']=='estimado' else 'mercado','Medido en otra versión' if a['tipo_dato']=='estimado' else '') for a,o,_ in CAT if 'kwh' in o}
+CM.update({x['auto']['id']:medido(x['auto']['id'],x['ct'],x['cn']) for x in NV.NUEVOS if x['k']=='ev'})
+for k in AU:
+    for a in AU[k]:
+        a.update(EX.get(a['id'],{}))
+        if k=='ev': a['cm']=medido(a['id'],'','') if a['id'] in OTRA|ESTE else CM[a['id']]
 j=lambda o:json.dumps(o,ensure_ascii=False,indent=1)
 open('../datos.js','w').write('/* Valores investigados el 27/12/2026 */\nconst AUTOS = '+j(AU)+';\nconst PARES = '+j([dict(titulo=p['titulo'],ev=p['ev']['id'],na=p['na']['id']) for p in P])+';\nconst G = '+j(G)+';\nconst BASE = '+j(base)+';\nconst ESCENARIOS = '+j(E)+';\n')
 
@@ -159,6 +169,12 @@ us('Reventa a nafta después de los 10 años','Baja 5% por año','curva_nafta_11
 us('Reventa del eléctrico después de los 10 años','Baja 10% por año','curva_ev_11_20','Supuesto: todavía no hay eléctricos de esa edad en venta.')
 for n,t,o in(('Km por año que ya tiene un usado','15.000 km','Supuesto nuestro, editable.'),('Km por mes de «uso poco»','500 km por mes','Supuesto nuestro.'),('Mezcla de ciudad y ruta de cada escenario','80%, 70% y 90% ciudad','Supuesto nuestro.'),('Reparto de la carga de cada escenario','85% casa, 10% lenta y 5% rápida en uso normal','Supuesto nuestro.'),('Años que tenés el auto','5 años','Supuesto nuestro.'),('Entrega del préstamo','20% del precio','Supuesto nuestro. Varios bancos financian hasta el 100%.')):
     F.append(dict(g='Uso y reventa',n=n,v=t,f='2026-12-27',l='',t='estimado',d=True,o=o))
+for k in AU:
+    for a in AU[k]:
+        q,nc=a.get('eq'),a.get('nc')
+        if q: F.append(dict(g='Equipamiento',n=f"{a['nombre']}: equipamiento y baúl",v=', '.join([f"{q['a']} airbags"]+([f"baúl de {q['b']} litros"] if q['b'] else [])),f=q['f'],l=q['u'],t='mercado',d=False,o=q.get('v','')))
+        if nc: F.append(dict(g='Estrellas de seguridad',n=f"{a['nombre']}: {'Latin' if nc['o']=='L' else 'Euro'} NCAP",v=f"{nc['e'][0]} de 5"+(f" adultos y {nc['e'][1]} de 5 niños" if len(nc['e'])>1 else ''),f=str(nc['a']),l=nc['u'],t='mercado',d=False,o=nc.get('t','')))
+        if a.get('dec') and q: F.append(dict(g='Autonomía declarada',n=f"{a['nombre']}: autonomía que declara la marca",v=', '.join(f"{x} km {c}".strip() for x,c in a['dec']),f=q['f'],l=q['u'],t='mercado',d=False,o='Una fuente dice ciclo CLTC y otra NEDC.' if a['id'] in('seagull','seagullgsi') else ''))
 open('../datos.js','a').write('const FUENTES = '+j(F)+';\n')
 print(len(F))
 for f in F: print(f['n'],'|',f['v'],'|',f['f'],'|',f['t'],'|',f['l'][:50])

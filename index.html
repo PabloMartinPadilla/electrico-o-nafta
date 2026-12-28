@@ -215,7 +215,14 @@ dialog[open]{animation:sube .3s cubic-bezier(.2,.9,.3,1)}
 #titular:focus{outline:0}.auto .tres>div{max-width:210px}
 @media(max-width:1100px){.pares{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:960px){.caso{grid-template-columns:minmax(0,1fr)}.fijo{position:relative;top:0;order:-1}}
-@media(max-width:760px){.queda{grid-template-columns:minmax(0,1fr)}.form{columns:1}.sen>div{grid-template-columns:minmax(0,1fr)}.dupla{grid-template-columns:minmax(0,1fr)}#vivo{display:none}}
+.queda ul{margin:12px 0 0;padding:0;list-style:none}.queda li{padding:9px 0;border-top:1px solid var(--linea);line-height:1.4}.queda ul li:first-child{border:0}
+.equi{width:100%;margin-top:22px;border-collapse:collapse;table-layout:fixed}.equi col:first-child{width:34%}
+.equi th,.equi td{padding:10px 12px 10px 0;border-top:1px solid var(--linea);text-align:left;vertical-align:top;font-weight:400;line-height:1.35;overflow-wrap:break-word}
+.equi thead th,.equi thead td{border:0;font-weight:600}.equi tbody th{color:#c3c3cb}.equi .gr th{padding-top:22px;border:0;color:var(--ink);font-weight:600}
+.equi small{display:block;margin-top:4px;color:var(--suave);font-size:14px}.equi .sd{color:var(--suave)}
+.estr{letter-spacing:.08em;white-space:nowrap}.estr i{font-style:normal;color:#55555f}
+#equipoNota,#autNota,#batNota{margin-top:16px}.equi .ley{margin:0}.cols.una{grid-template-columns:repeat(var(--n),minmax(44px,1fr));min-width:calc(var(--n)*48px)}.auton{margin-top:18px}.auton>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:16px;align-items:center;padding:10px 0;border-top:1px solid var(--linea)}.auton small{display:block;color:var(--suave);font-size:14px}
+@media(max-width:760px){.queda{grid-template-columns:minmax(0,1fr)}.equi{font-size:14.5px;hyphens:auto}.equi .ley{display:block}.equi .ley::before{display:block;margin-bottom:6px}.equi th,.equi td{padding-right:8px}.auton>div{gap:10px;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.form{columns:1}.sen>div{grid-template-columns:minmax(0,1fr)}.dupla{grid-template-columns:minmax(0,1fr)}#vivo{display:none}}
 @media(max-width:600px){body{padding-bottom:64px}.vid{border-radius:16px}.esc{grid-template-columns:minmax(0,1fr)}.esc button{min-height:56px}.pares{grid-template-columns:minmax(0,1fr)}.pares button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:center}.pares strong,.pares span{grid-column:1}.pares em{grid-column:2;grid-row:1/3;margin:0;padding:0;text-align:right}
 .tres{grid-template-columns:repeat(auto-fit,minmax(118px,1fr))}.tres>:first-child:has(+.siUsado:not([hidden])){grid-column:1/-1}
 .tope{gap:8px}.tope .dos label{padding-inline:12px}
@@ -271,6 +278,23 @@ body.conVidrio:not(.enCuenta) .barra{display:none}
  <h3 class="patGraf">Cuánto va valiendo cada auto</h3>
  <div id="valores" class="scroll"></div>
  <p class="nota" id="patNota"></p>
+</section>
+<section class="vid" id="trae">
+ <h2>Qué trae cada auto</h2>
+ <p class="texto">En qué le gana cada uno al otro, según los datos que encontramos.</p>
+ <div class="queda" id="fuertes"></div>
+ <div id="equipo"></div>
+ <p class="nota" id="equipoNota"></p>
+</section>
+<section class="vid" id="bateria">
+ <h2 id="hBat">Autonomía y batería del eléctrico</h2>
+ <p class="texto" id="autTxt"></p>
+ <div class="auton" id="autonomia"></div>
+ <p class="nota" id="autNota"></p>
+ <h3 class="patGraf">Cuánta batería le quedaría</h3>
+ <p class="texto" id="batTxt"></p>
+ <div class="scroll" id="batAnios"></div>
+ <p class="nota" id="batNota"></p>
 </section>
 <section class="vid">
  <h3 id="hpar">Comparaciones rápidas, 0 km</h3>
@@ -335,7 +359,8 @@ body.conVidrio:not(.enCuenta) .barra{display:none}
   <div><h3>Precio sugerido de un usado</h3><p>Precio 0 km × lo que conserva un auto de esa edad ÷ 0,93. Ese 0,93 es el regateo: se paga más de lo que después te dan. Es una guía. Poné el precio del aviso que estés mirando.</p></div>
   <div><h3>Patente de un usado</h3><p>El naftero paga 4,5% de lo que vale cada año. El eléctrico empadronado hasta 2025 paga 2,25%. Al de 1 año lo tomamos como empadronado en 2026: paga 3% de su precio 0 km sin IVA. El mínimo es $&nbsp;8.770 por año, antes del descuento.</p></div>
   <div><h3>Comprar y mantener un usado</h3><p>Sumamos escribano (2% más IVA, con mínimos), trámites, una revisión mecánica y, en el eléctrico, un informe de batería. El service sale más caro cuando el auto pasa los 80.000 km y los 160.000 km. No sumamos roturas grandes.</p></div>
-  <div><h3>Autonomía</h3><p>Batería ÷ consumo × 100. A un usado le descontamos 2,3% de batería por año.</p></div>
+  <div><h3>Autonomía</h3><p>Batería ÷ consumo × 100, de llena a vacía. A un usado le descontamos 2,3% de batería por año.</p></div>
+  <div><h3>Batería con los años</h3><p>Usamos lo que midió Geotab en 22.700 eléctricos: 2,3% menos por año en promedio. El rango va de 1,5%, con poco uso y poca carga rápida, a 3%, cuando más del 12% de las cargas son rápidas y de mucha potencia. Es un promedio de 21 modelos y casi no incluye marcas chinas. No hay una medición propia de cada auto.</p></div>
   <div><h3>Lo que dejamos quieto</h3><p>Seguro, service y cubiertas van en dólares y sin aumentos. Patente y seguro se reparten por mes. No contamos lo que rendiría esa plata si la invirtieras.</p></div>
  </div>
 
