@@ -452,7 +452,7 @@ function listar() {
   const un = eligiendo === 'ev' ? 'kWh' : 'litro', orden = document.querySelector('[name=orden]:checked').value, a0 = S[eligiendo], N = R.N;
   // Lo que valdría cada uno al final, si se compra como el que está elegido (0 km o usado de esa edad)
   const queda = a => { const x = { ...autoInicial(eligiendo, a.id), usado: a0.usado, edad: a0.edad }; return precioDe(eligiendo, x, G) * conserva(eligiendo, x, S.curva, N, G); };
-  const marca = a => /^Lynk/.test(a.nombre) ? 'Lynk & Co' : /^MG/.test(a.nombre) ? 'MG' : a.nombre.split(' ')[0], grupo = orden === 'marca' ? marca : a => a.seg;
+  const marca = a => /^Lynk/.test(a.nombre) ? 'Lynk & Co' : /^MG/.test(a.nombre) ? 'MG' : /^Land R/.test(a.nombre) ? 'Land Rover' : a.nombre.split(' ')[0], grupo = orden === 'marca' ? marca : a => a.seg;
   const precio = a => precioDe(eligiendo, { ...autoInicial(eligiendo, a.id), usado: a0.usado, edad: a0.edad }, G);
   const O = orden === 'tam' ? L : [...L].sort((x, y) => (orden === 'marca' ? marca(x).localeCompare(marca(y)) : 0) || x.precio - y.precio);
   const fila = a => `<button type="button" data-auto-id="${a.id}"${a.id === a0.id ? ' aria-current="true"' : ''}><b>${esc(a.nombre)}${a.hibrido ? '<i>Híbrido</i>' : ''}</b><span class="num">${usd(precio(a))}</span><small>${num(alReves(a.ciudad), 1)} km por ${un} en ciudad${a.kwh ? `, batería de ${num(a.kwh, 1)} kWh` : ''}. En ${tiempo(N)} vale ${usd(queda(a))}</small></button>`;

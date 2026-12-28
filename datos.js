@@ -2,6 +2,48 @@
 const AUTOS = {
  "ev": [
   {
+   "id": "avantexfull138kwh",
+   "nombre": "Avantier EX Full",
+   "precio": 9990,
+   "ciudad": 9.5,
+   "ruta": 11.9,
+   "garantia": "",
+   "cubierta": 75,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 13.8,
+   "garantiaBat": "6 años o 100.000 km",
+   "seg": "Citycar",
+   "dec": [
+    [
+     180,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "avantexextrafull138kwh",
+   "nombre": "Avantier EX Extra-Full",
+   "precio": 10990,
+   "ciudad": 9.5,
+   "ruta": 11.9,
+   "garantia": "",
+   "cubierta": 75,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 13.8,
+   "garantiaBat": "6 años o 100.000 km",
+   "seg": "Citycar",
+   "dec": [
+    [
+     180,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
    "id": "xiaoma",
    "nombre": "Bestune Xiaoma",
    "precio": 11990,
@@ -1046,14 +1088,14 @@ const AUTOS = {
    "id": "arcfoxt1",
    "nombre": "Arcfox T1 Full",
    "precio": 23990,
-   "ciudad": 13.0,
-   "ruta": 16.3,
+   "ciudad": 12.3,
+   "ruta": 16.1,
    "garantia": "",
    "cubierta": 135,
    "hibrido": false,
    "kwh": 42.3,
    "garantiaBat": "8 años o 200.000 km",
-   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "aviso": "Consumo medido en otra versión: Arcfox T1 Extra Full.",
    "seg": "Hatchback",
    "eq": {
     "a": 4,
@@ -1079,7 +1121,7 @@ const AUTOS = {
      "WLTP"
     ]
    ],
-   "cm": "est"
+   "cm": "otra"
   },
   {
    "id": "mg4std",
@@ -1179,11 +1221,46 @@ const AUTOS = {
    "cm": "este"
   },
   {
+   "id": "arcfot1extrafull423kwh",
+   "nombre": "Arcfox T1 Extra Full",
+   "precio": 25650,
+   "ciudad": 12.3,
+   "ruta": 16.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 42.3,
+   "garantiaBat": "8 años o 200.000 km",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 459,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-arcfox-t1.html",
+    "f": "2026-05-26",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
    "id": "e2",
    "nombre": "BYD New E2 X GS",
    "precio": 25990,
-   "ciudad": 11.8,
-   "ruta": 13.3,
+   "ciudad": 12.8,
+   "ruta": 16.4,
    "garantia": "3 años o 150.000 km",
    "seg": "Hatchback",
    "cubierta": 100,
@@ -1216,7 +1293,7 @@ const AUTOS = {
      "NEDC"
     ]
    ],
-   "cm": "otra"
+   "cm": "este"
   },
   {
    "id": "mg4",
@@ -1262,6 +1339,118 @@ const AUTOS = {
    "cm": "este"
   },
   {
+   "id": "mgmg4deluxeextendedrange2wd77kwh",
+   "nombre": "MG4 Deluxe Extended Range 2WD",
+   "precio": 34900,
+   "ciudad": 13.5,
+   "ruta": 16.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MG4 Deluxe de 64 kWh.",
+   "kwh": 77.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 363,
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-mg4-deluxe-extended-range.html",
+    "f": "2025-11-03",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+    "t": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "minicoopereclassic407kwh",
+   "nombre": "MINI Cooper E Classic",
+   "precio": 42990,
+   "ciudad": 11.2,
+   "ruta": 14.0,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 40.7,
+   "garantiaBat": "",
+   "seg": "Hatchback",
+   "cm": "este"
+  },
+  {
+   "id": "minicoopersefavoured542kwh",
+   "nombre": "MINI Cooper SE Favoured",
+   "precio": 50990,
+   "ciudad": 11.2,
+   "ruta": 14.0,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Cooper E Classic.",
+   "kwh": 54.2,
+   "garantiaBat": "",
+   "seg": "Hatchback",
+   "cm": "otra"
+  },
+  {
+   "id": "minijohncooperworkse542kwh",
+   "nombre": "MINI John Cooper Works E",
+   "precio": 57990,
+   "ciudad": 11.2,
+   "ruta": 14.0,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Cooper E Classic.",
+   "kwh": 54.2,
+   "garantiaBat": "",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 210,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-mini-john-cooper-works-e-j01.html",
+    "f": "2025-07-31",
+    "v": ""
+   },
+   "dec": [
+    [
+     371,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
    "id": "aiones",
    "nombre": "GAC Aion ES",
    "precio": 26990,
@@ -1290,6 +1479,195 @@ const AUTOS = {
    "dec": [
     [
      442,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "baiceu54830kwh",
+   "nombre": "BAIC EU5",
+   "precio": 26990,
+   "ciudad": 13.3,
+   "ruta": 16.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 48.3,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "alea"
+    ],
+    "p": 9,
+    "b": 430,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-baic-eu5-my2026.html",
+    "f": "2026-03-17",
+    "v": ""
+   },
+   "dec": [
+    [
+     381,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "teslamodel3standardrangerwd63kwh",
+   "nombre": "Tesla Model 3 Standard Range RWD",
+   "precio": 34890,
+   "ciudad": 11.5,
+   "ruta": 13.2,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "kwh": 63.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "acc",
+     "techo",
+     "alea"
+    ],
+    "p": 8,
+    "b": 594,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-tesla-model-3-my2027.html",
+    "f": "2026-10-19",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/tesla/model+3/1110/",
+    "t": ""
+   },
+   "cm": "est"
+  },
+  {
+   "id": "forths7luxury57kwh",
+   "nombre": "Forthing S7 Luxury",
+   "precio": 34990,
+   "ciudad": 13.1,
+   "ruta": 16.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 57.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 512,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-s7.html",
+    "f": "2025-06-27",
+    "v": ""
+   },
+   "dec": [
+    [
+     540,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "forths7exclusive57kwh",
+   "nombre": "Forthing S7 Exclusive",
+   "precio": 38990,
+   "ciudad": 13.1,
+   "ruta": 16.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 57.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 512,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-s7.html",
+    "f": "2025-06-27",
+    "v": ""
+   },
+   "dec": [
+    [
+     540,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "arcfos5air65kwh",
+   "nombre": "Arcfox αS5 Air",
+   "precio": 39950,
+   "ciudad": 12.2,
+   "ruta": 15.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 65.0,
+   "garantiaBat": "8 años o 200.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 560,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-arcfox-s5.html",
+    "f": "2026-06-15",
+    "v": ""
+   },
+   "dec": [
+    [
+     560,
      "NEDC"
     ]
    ],
@@ -1337,6 +1715,375 @@ const AUTOS = {
     ]
    ],
    "cm": "este"
+  },
+  {
+   "id": "teslamodel3performanceawd85kwh",
+   "nombre": "Tesla Model 3 Performance AWD",
+   "precio": 54740,
+   "ciudad": 15.2,
+   "ruta": 16.5,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 85.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "acc",
+     "techo",
+     "alea"
+    ],
+    "p": 8,
+    "b": 594,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-tesla-model-3-my2027.html",
+    "f": "2026-10-19",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/tesla/model+3/1110/",
+    "t": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "bydsealev520awd8256kwh",
+   "nombre": "BYD Seal EV520 AWD",
+   "precio": 59990,
+   "ciudad": 15.9,
+   "ruta": 20.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 82.56,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 402,
+    "u": "https://www.autoblog.com.uy/2023/06/lanzamiento-byd-seal.html",
+    "f": "2023-06-12",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "cm": "este"
+  },
+  {
+   "id": "bydhanev700gsfwd854kwh",
+   "nombre": "BYD Han EV700 GS FWD",
+   "precio": 69990,
+   "ciudad": 12.7,
+   "ruta": 16.0,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 85.4,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 455,
+    "u": "https://www.autoblog.com.uy/2023/04/lanzamiento-byd-han-ev-my2023.html",
+    "f": "2023-04-05",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     705,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "bydhanev600gsawd854kwh",
+   "nombre": "BYD Han EV600 GS AWD",
+   "precio": 75990,
+   "ciudad": 16.4,
+   "ruta": 20.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BYD Han EV500 Lux.",
+   "kwh": 85.4,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 410,
+    "u": "https://www.autoblog.com.uy/2023/04/lanzamiento-byd-han-ev-my2023.html",
+    "f": "2023-04-05",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "zeekr001flagshipawd100kwh",
+   "nombre": "Zeekr 001 Flagship AWD",
+   "precio": 79990,
+   "ciudad": 17.3,
+   "ruta": 20.2,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Zeekr 001 Long Range RWD.",
+   "kwh": 100.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.4,
+    "b": 539,
+    "u": "https://www.autoblog.com.uy/2024/07/lanzamiento-zeekr-001.html",
+    "f": "2024-07-08",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "mercecla250contecnologaeqamgline850kwh",
+   "nombre": "Mercedes-Benz CLA 250+ AMG Line",
+   "precio": 84990,
+   "ciudad": 10.4,
+   "ruta": 13.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 85.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Sedán",
+   "dec": [
+    [
+     790,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "audia6sportbacketronperformance100kwh",
+   "nombre": "Audi A6 Sportback e-tron Performance",
+   "precio": 118000,
+   "ciudad": 16.3,
+   "ruta": 22.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "Sedán",
+   "cm": "est"
+  },
+  {
+   "id": "bmwi4grancoupedrive40msportpro839kwh",
+   "nombre": "BMW i4 Gran Coupé eDrive40 M Sport Pro",
+   "precio": 119990,
+   "ciudad": 16.6,
+   "ruta": 20.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 83.9,
+   "garantiaBat": "",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 470,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-bmw-i4-gran-coupe-lci.html",
+    "f": "2025-06-17",
+    "v": ""
+   },
+   "dec": [
+    [
+     490,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "merceeqe350electricart906kwh",
+   "nombre": "Mercedes-Benz EQE 350+ Electric Art",
+   "precio": 129990,
+   "ciudad": 15.5,
+   "ruta": 19.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 90.6,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 430,
+    "u": "https://www.autoblog.com.uy/2023/06/lanzamiento-mercedes-benz-eqe.html",
+    "f": "2023-06-20",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     567,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "merceeqs450electricart1084kwh",
+   "nombre": "Mercedes-Benz EQS 450+ Electric Art",
+   "precio": 189990,
+   "ciudad": 13.4,
+   "ruta": 16.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 108.4,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Sedán",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 610,
+    "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-mercedes-benz-eqs.html",
+    "f": "2023-10-03",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     783,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "bmwi7m70xdrive1124kwh",
+   "nombre": "BMW i7 M70 xDrive",
+   "precio": 245990,
+   "ciudad": 18.1,
+   "ruta": 22.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 112.4,
+   "garantiaBat": "",
+   "seg": "Sedán",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-bmw-i7-lci-neue-klasse.html",
+    "f": "2026-12-17",
+    "v": ""
+   },
+   "dec": [
+    [
+     601,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
   },
   {
    "id": "sparkeuv",
@@ -1601,6 +2348,45 @@ const AUTOS = {
    "cm": "otra"
   },
   {
+   "id": "omodaomoda4evluxury67kwh",
+   "nombre": "Omoda 4 EV Luxury",
+   "precio": 27990,
+   "ciudad": 12.8,
+   "ruta": 16.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 67.0,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": 480,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-omoda-4-ev.html",
+    "f": "2026-12-02",
+    "v": ""
+   },
+   "dec": [
+    [
+     550,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
    "id": "vigo",
    "nombre": "Dongfeng Vigo E2+",
    "precio": 28990,
@@ -1641,6 +2427,52 @@ const AUTOS = {
    "cm": "este"
   },
   {
+   "id": "nevoq05elite519kwh",
+   "nombre": "Nevo Q05 Elite",
+   "precio": 28990,
+   "ciudad": 12.6,
+   "ruta": 14.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 51.9,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 540,
+    "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+    "f": "2026-09-18",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/changan+nevo/q05/1261/",
+    "t": ""
+   },
+   "cm": "este"
+  },
+  {
    "id": "yuanpromax",
    "nombre": "BYD Yuan Pro Max",
    "precio": 29990,
@@ -1659,14 +2491,14 @@ const AUTOS = {
    "id": "fiat600e",
    "nombre": "Fiat 600e",
    "precio": 32990,
-   "ciudad": 13.0,
-   "ruta": 16.0,
+   "ciudad": 14.3,
+   "ruta": 16.5,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
    "kwh": 54.0,
    "garantiaBat": "",
-   "aviso": "Consumo estimado por el tamaño del auto.",
+   "aviso": "",
    "seg": "SUV chico",
    "eq": {
     "a": 6,
@@ -1696,20 +2528,53 @@ const AUTOS = {
      "WLTP"
     ]
    ],
-   "cm": "est"
+   "cm": "este"
+  },
+  {
+   "id": "smart1purerwd49kwh",
+   "nombre": "smart #1 Pure RWD",
+   "precio": 34990,
+   "ciudad": 16.7,
+   "ruta": 19.2,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 49.0,
+   "garantiaBat": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 323,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-smart-1.html",
+    "f": "2025-06-06",
+    "v": ""
+   },
+   "cm": "este"
   },
   {
    "id": "avenger_ev",
    "nombre": "Jeep Avenger Summit eléctrico",
    "precio": 37990,
-   "ciudad": 13.0,
-   "ruta": 16.0,
+   "ciudad": 14.3,
+   "ruta": 16.5,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
    "kwh": 54.0,
    "garantiaBat": "",
-   "aviso": "Consumo estimado por el tamaño del auto.",
+   "aviso": "",
    "seg": "SUV chico",
    "eq": {
     "a": 6,
@@ -1745,7 +2610,395 @@ const AUTOS = {
      "WLTP"
     ]
    ],
+   "cm": "este"
+  },
+  {
+   "id": "volvoex30coresingleengineextendedrangee",
+   "nombre": "Volvo EX30 Core Single Engine Extended Range (E60) RWD",
+   "precio": 39900,
+   "ciudad": 14.1,
+   "ruta": 18.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Volvo EX30 Plus Single Engine Extended Range RWD.",
+   "kwh": 69.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 400,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-volvo-ex30-my2025.html",
+    "f": "2024-11-18",
+    "v": ""
+   },
+   "dec": [
+    [
+     476,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "miniacemaneclassic407kwh",
+   "nombre": "MINI Aceman E Classic",
+   "precio": 39990,
+   "ciudad": 13.5,
+   "ruta": 15.6,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 40.7,
+   "garantiaBat": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-mini-aceman-my2026.html",
+    "f": "2025-08-28",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "smart1prorwd66kwh",
+   "nombre": "smart #1 Pro+ RWD",
+   "precio": 41990,
+   "ciudad": 16.7,
+   "ruta": 19.2,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: smart #1 Pure RWD y Brabus AWD.",
+   "kwh": 66.0,
+   "garantiaBat": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 323,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-smart-1.html",
+    "f": "2025-06-06",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "zeekrxpremiumrwd66kwh",
+   "nombre": "Zeekr X Premium RWD",
+   "precio": 42990,
+   "ciudad": 15.8,
+   "ruta": 19.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Zeekr X Flagship AWD.",
+   "kwh": 66.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 404,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-zeekr-x-my2027.html",
+    "f": "2026-11-03",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "miniacemanseclassic542kwh",
+   "nombre": "MINI Aceman SE Classic",
+   "precio": 47990,
+   "ciudad": 14.3,
+   "ruta": 15.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Aceman SE Favoured.",
+   "kwh": 54.2,
+   "garantiaBat": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-mini-aceman-se-classic-542.html",
+    "f": "2026-12-23",
+    "v": ""
+   },
+   "dec": [
+    [
+     406,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "miniacemansefavoured542kwh",
+   "nombre": "MINI Aceman SE Favoured",
+   "precio": 47990,
+   "ciudad": 14.3,
+   "ruta": 15.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 54.2,
+   "garantiaBat": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-mini-aceman-my2026.html",
+    "f": "2025-08-28",
+    "v": ""
+   },
+   "dec": [
+    [
+     406,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
+  },
+  {
+   "id": "zeekrxflagshipawd66kwh",
+   "nombre": "Zeekr X Flagship AWD",
+   "precio": 49990,
+   "ciudad": 15.8,
+   "ruta": 19.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en la versión de 2024.",
+   "kwh": 66.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 404,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-zeekr-x-my2027.html",
+    "f": "2026-11-03",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "volvoex30ultrasingleengineextendedrange",
+   "nombre": "Volvo EX30 Ultra Single Engine Extended Range (E60) RWD",
+   "precio": 54900,
+   "ciudad": 14.1,
+   "ruta": 18.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Volvo EX30 Plus Single Engine Extended Range RWD.",
+   "kwh": 69.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 400,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-volvo-ex30-my2025.html",
+    "f": "2024-11-18",
+    "v": ""
+   },
+   "dec": [
+    [
+     476,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "minijohncooperworksacemane542kwh",
+   "nombre": "MINI John Cooper Works Aceman E",
+   "precio": 54990,
+   "ciudad": 14.3,
+   "ruta": 15.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 54.2,
+   "garantiaBat": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-mini-john-cooper-works.html",
+    "f": "2025-08-07",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "smart1brabusawd66kwh",
+   "nombre": "smart #1 Brabus AWD",
+   "precio": 60990,
+   "ciudad": 16.8,
+   "ruta": 20.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "kwh": 66.0,
+   "garantiaBat": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 313,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-smart-1.html",
+    "f": "2025-06-06",
+    "v": ""
+   },
    "cm": "est"
+  },
+  {
+   "id": "merceeqa250705kwh",
+   "nombre": "Mercedes-Benz EQA 250+",
+   "precio": 62990,
+   "ciudad": 17.2,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mercedes-Benz EQA 350 4MATIC.",
+   "kwh": 70.5,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 340,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-mercedes-benz-eqa-facelift.html",
+    "f": "2026-02-27",
+    "v": ""
+   },
+   "dec": [
+    [
+     558,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
   },
   {
    "id": "ora5m",
@@ -2270,6 +3523,48 @@ const AUTOS = {
    "cm": "est"
   },
   {
+   "id": "omodaomodae5luxurystandardrange51kwh",
+   "nombre": "Omoda E5 Luxury Standard Range",
+   "precio": 27990,
+   "ciudad": 14.1,
+   "ruta": 17.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "kwh": 51.0,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 370,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+    "f": "2026-06-03",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+    "t": "Es el resultado del Omoda 5."
+   },
+   "cm": "est"
+  },
+  {
    "id": "aionvplus",
    "nombre": "GAC Aion V Plus",
    "precio": 28990,
@@ -2608,6 +3903,57 @@ const AUTOS = {
    "cm": "est"
   },
   {
+   "id": "omodajaecoo5evluxury589kwh",
+   "nombre": "Jaecoo 5 EV Luxury",
+   "precio": 30990,
+   "ciudad": 13.4,
+   "ruta": 16.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 58.9,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": 480,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-jaecoo-5-ev.html",
+    "f": "2025-10-01",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/jaecoo/5/1279/",
+    "t": ""
+   },
+   "dec": [
+    [
+     461,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
    "id": "ex5",
    "nombre": "Geely EX5 Pro",
    "precio": 31990,
@@ -2898,14 +4244,14 @@ const AUTOS = {
    "id": "lynk02",
    "nombre": "Lynk & Co 02 Pro",
    "precio": 33990,
-   "ciudad": 14.2,
-   "ruta": 16.8,
+   "ciudad": 14.7,
+   "ruta": 17.5,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
    "kwh": 66.0,
    "garantiaBat": "",
-   "aviso": "Consumo estimado por el tamaño del auto.",
+   "aviso": "Consumo medido en otra versión: Lynk & Co 02 Halo EV.",
    "seg": "SUV",
    "eq": {
     "a": 7,
@@ -2944,6 +4290,47 @@ const AUTOS = {
     [
      435,
      "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "deepas5bev5612kwh",
+   "nombre": "Deepal S5 BEV",
+   "precio": 34990,
+   "ciudad": 12.9,
+   "ruta": 16.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 56.12,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.4,
+    "b": 462,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-deepal-s5.html",
+    "f": "2025-08-04",
+    "v": ""
+   },
+   "dec": [
+    [
+     458,
+     "NEDC"
     ]
    ],
    "cm": "est"
@@ -3105,6 +4492,47 @@ const AUTOS = {
    "cm": "est"
   },
   {
+   "id": "icaurv234wd818kwh",
+   "nombre": "iCAUR V23 4WD",
+   "precio": 35990,
+   "ciudad": 20.0,
+   "ruta": 25.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 81.8,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 15.4,
+    "b": 234,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-icaur-v23.html",
+    "f": "2026-11-25",
+    "v": ""
+   },
+   "dec": [
+    [
+     430,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
    "id": "sealionblue",
    "nombre": "BYD Sealion Blue EV",
    "precio": 36490,
@@ -3149,14 +4577,14 @@ const AUTOS = {
    "id": "elexio",
    "nombre": "Hyundai Elexio Limited",
    "precio": 36990,
-   "ciudad": 14.2,
-   "ruta": 16.8,
+   "ciudad": 14.8,
+   "ruta": 18.4,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
    "kwh": 62.0,
    "garantiaBat": "",
-   "aviso": "Consumo estimado por el tamaño del auto.",
+   "aviso": "",
    "seg": "SUV",
    "eq": {
     "a": 9,
@@ -3181,7 +4609,150 @@ const AUTOS = {
      "WLTP"
     ]
    ],
+   "cm": "este"
+  },
+  {
+   "id": "gachyptechtrwd727kwh",
+   "nombre": "GAC Hyptec HT RWD",
+   "precio": 36990,
+   "ciudad": 15.9,
+   "ruta": 18.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 72.7,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 670,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-gac-hyptec-ht.html",
+    "f": "2025-09-16",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "lynkc02haloev66kwh",
+   "nombre": "Lynk & Co 02 Halo EV",
+   "precio": 36990,
+   "ciudad": 14.7,
+   "ruta": 17.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 66.0,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.4,
+    "b": 410,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-lynk-co-02.html",
+    "f": "2025-04-22",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/lynk-&-co/02/1166/",
+    "t": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "suzukevitaraglxfwd61kwh",
+   "nombre": "Suzuki e Vitara GLX FWD",
+   "precio": 37990,
+   "ciudad": 13.8,
+   "ruta": 17.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "kwh": 61.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 310,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-e-vitara.html",
+    "f": "2026-12-03",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     4
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/suzuki/e+vitara/1160/",
+    "t": ""
+   },
    "cm": "est"
+  },
+  {
+   "id": "teslamodelypremiumstandardrangerwd63kwh",
+   "nombre": "Tesla Model Y Premium Standard Range RWD",
+   "precio": 38740,
+   "ciudad": 12.6,
+   "ruta": 15.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Tesla Model Y Premium Long Range RWD.",
+   "kwh": 63.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "cm": "otra"
   },
   {
    "id": "ev3light",
@@ -3229,6 +4800,21 @@ const AUTOS = {
      "WLTP"
     ]
    ],
+   "cm": "otra"
+  },
+  {
+   "id": "smart3prorwd49kwh",
+   "nombre": "smart #3 Pro RWD",
+   "precio": 39990,
+   "ciudad": 16.3,
+   "ruta": 18.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: smart #3 Pro+ RWD y Brabus AWD.",
+   "kwh": 49.0,
+   "garantiaBat": "",
+   "seg": "SUV",
    "cm": "otra"
   },
   {
@@ -3282,6 +4868,192 @@ const AUTOS = {
    "cm": "est"
   },
   {
+   "id": "deepas7bev7997kwh",
+   "nombre": "Deepal S7 BEV",
+   "precio": 42990,
+   "ciudad": 17.0,
+   "ruta": 18.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 79.97,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 435,
+    "u": "https://www.autoblog.com.uy/2025/01/lanzamiento-deepal-s7.html",
+    "f": "2025-01-24",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "hongqehs52wd63kwh",
+   "nombre": "Hongqi EHS5 2WD",
+   "precio": 43900,
+   "ciudad": 14.3,
+   "ruta": 18.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 63.0,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 450,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-hongqi-ehs5.html",
+    "f": "2026-11-10",
+    "v": ""
+   },
+   "dec": [
+    [
+     426,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "leapmc16677kwh",
+   "nombre": "Leapmotor C16",
+   "precio": 43990,
+   "ciudad": 16.1,
+   "ruta": 20.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 67.7,
+   "garantiaBat": "5 años o 100.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": "182",
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-leapmotor-c16.html",
+    "f": "2025-04-16",
+    "v": ""
+   },
+   "dec": [
+    [
+     520,
+     "CLTC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "xpengg6airrwd6802kwh",
+   "nombre": "Xpeng G6 Air RWD",
+   "precio": 43990,
+   "ciudad": 13.3,
+   "ruta": 18.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Xpeng G6 Performance AWD.",
+   "kwh": 68.02,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.96,
+    "b": 571,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-xpeng-g6-air-rwd-6802-kwh.html",
+    "f": "2026-02-17",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "hyundelexiolimitedextendedfwd88kwh",
+   "nombre": "Hyundai Elexio Limited Extended FWD",
+   "precio": 44990,
+   "ciudad": 14.8,
+   "ruta": 18.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Hyundai Elexio Limited FWD.",
+   "kwh": 88.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 27.0,
+    "b": 506,
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-elexio.html",
+    "f": "2026-10-16",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
    "id": "ev3",
    "nombre": "Kia EV3 Light+ Long Range",
    "precio": 45990,
@@ -3333,14 +5105,14 @@ const AUTOS = {
    "id": "sealion7",
    "nombre": "BYD Sealion 7 AWD",
    "precio": 46990,
-   "ciudad": 14.2,
-   "ruta": 16.8,
+   "ciudad": 17.4,
+   "ruta": 21.5,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
    "kwh": 82.5,
    "garantiaBat": "",
-   "aviso": "Consumo estimado por el tamaño del auto.",
+   "aviso": "",
    "seg": "SUV",
    "eq": {
     "a": 9,
@@ -3376,20 +5148,86 @@ const AUTOS = {
      "WLTP"
     ]
    ],
-   "cm": "est"
+   "cm": "este"
+  },
+  {
+   "id": "smart3prorwd66kwh",
+   "nombre": "smart #3 Pro+ RWD",
+   "precio": 46990,
+   "ciudad": 16.3,
+   "ruta": 18.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 66.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "cm": "este"
+  },
+  {
+   "id": "teslamodelypremiumlongrangerwd85kwh",
+   "nombre": "Tesla Model Y Premium Long Range RWD",
+   "precio": 48240,
+   "ciudad": 12.6,
+   "ruta": 15.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 85.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "cm": "este"
+  },
+  {
+   "id": "hyundelexioultimateawd88kwh",
+   "nombre": "Hyundai Elexio Ultimate AWD",
+   "precio": 48990,
+   "ciudad": 14.8,
+   "ruta": 18.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Hyundai Elexio Limited FWD.",
+   "kwh": 88.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 27.0,
+    "b": 506,
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-elexio.html",
+    "f": "2026-10-16",
+    "v": ""
+   },
+   "cm": "otra"
   },
   {
    "id": "bz4x",
    "nombre": "Toyota bZ4X",
    "precio": 49990,
-   "ciudad": 13.5,
-   "ruta": 16.9,
+   "ciudad": 10.8,
+   "ruta": 16.4,
    "garantia": "",
    "cubierta": 135,
    "hibrido": false,
    "kwh": 73.1,
    "garantiaBat": "",
-   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "aviso": "",
    "seg": "SUV",
    "eq": {
     "a": 8,
@@ -3426,6 +5264,2334 @@ const AUTOS = {
      "WLTP"
     ]
    ],
+   "cm": "este"
+  },
+  {
+   "id": "kiaev5air2wdstandardrange642kwh",
+   "nombre": "Kia EV5 Air 2WD Standard Range",
+   "precio": 49990,
+   "ciudad": 15.4,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Kia EV5 Land 2WD Long Range.",
+   "kwh": 64.2,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 513,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev5-air_02031941669.html",
+    "f": "2025-10-16",
+    "v": ""
+   },
+   "dec": [
+    [
+     400,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "toyotbz4xlimitedawdi7311kwh",
+   "nombre": "Toyota bZ4X Limited AWD-i",
+   "precio": 52990,
+   "ciudad": 10.8,
+   "ruta": 16.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Toyota bZ4X Limited 2WD.",
+   "kwh": 73.11,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.0,
+    "b": 452,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-toyota-bz4x.html",
+    "f": "2026-04-24",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/find-a-car/toyota-bz4x---euro-ncap-2025-results---5-stars/s/20c03f60-1d43-4836-972d-62e1ceb2f187",
+    "t": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "kgmtorresevx2wd734kwh",
+   "nombre": "KGM Torres EVX 2WD",
+   "precio": 54950,
+   "ciudad": 15.4,
+   "ruta": 19.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 73.4,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "dec": [
+    [
+     462,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "xpengg6performanceawd8023kwh",
+   "nombre": "Xpeng G6 Performance AWD",
+   "precio": 54990,
+   "ciudad": 13.3,
+   "ruta": 18.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 80.23,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.96,
+    "b": 571,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-xpeng-g6.html",
+    "f": "2025-04-14",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "kiaev5land2wdlongrange8816kwh",
+   "nombre": "Kia EV5 Land 2WD Long Range",
+   "precio": 55990,
+   "ciudad": 15.4,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 88.16,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 513,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-kia-ev5.html",
+    "f": "2025-03-28",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "zeekr7xcorerwd75kwh",
+   "nombre": "Zeekr 7X Core RWD",
+   "precio": 57990,
+   "ciudad": 15.1,
+   "ruta": 19.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 75.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 539,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-zeekr-7x.html",
+    "f": "2025-09-15",
+    "v": ""
+   },
+   "dec": [
+    [
+     480,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "volvoxc40rechargep6rwd69kwh",
+   "nombre": "Volvo XC40 Recharge P6 RWD",
+   "precio": 59900,
+   "ciudad": 15.2,
+   "ruta": 19.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 69.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 419,
+    "u": "https://www.autoblog.com.uy/2023/07/lanzamiento-volvo-xc40-recharge-p6-rwd.html",
+    "f": "2023-07-25",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     438,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "bmwix2edrive20msport648kwh",
+   "nombre": "BMW iX2 eDrive20 M Sport",
+   "precio": 59990,
+   "ciudad": 14.5,
+   "ruta": 17.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX2 xDrive30 M Sport Pro.",
+   "kwh": 64.8,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.7,
+    "b": 525,
+    "u": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix2-edrive20.html",
+    "f": "2026-07-10",
+    "v": ""
+   },
+   "dec": [
+    [
+     515,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "peugee3008gtawddualmotor73kwh",
+   "nombre": "Peugeot E-3008 GT AWD Dual Motor",
+   "precio": 59990,
+   "ciudad": 15.9,
+   "ruta": 19.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 73.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 470,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-peugeot-e-3008_01257935696.html",
+    "f": "2026-05-27",
+    "v": ""
+   },
+   "dec": [
+    [
+     497,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
+  },
+  {
+   "id": "smart5prorwd100kwh",
+   "nombre": "smart #5 Pro+ RWD",
+   "precio": 59990,
+   "ciudad": 16.4,
+   "ruta": 20.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.0,
+    "b": 630,
+    "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-smart-5.html",
+    "f": "2026-09-04",
+    "v": ""
+   },
+   "dec": [
+    [
+     590,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "minicountrymaneclassicplus646kwh",
+   "nombre": "MINI Countryman E Classic Plus",
+   "precio": 61990,
+   "ciudad": 13.9,
+   "ruta": 16.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Countryman E Favoured.",
+   "kwh": 64.6,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "cm": "otra"
+  },
+  {
+   "id": "chevrequinoxeveawd85kwh",
+   "nombre": "Chevrolet Equinox EV eAWD",
+   "precio": 63990,
+   "ciudad": 14.3,
+   "ruta": 17.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 85.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.7,
+    "b": 441,
+    "u": "https://www.autoblog.com.uy/2025/01/lanzamiento-chevrolet-equinox-ev.html",
+    "f": "2025-01-31",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "smart3brabusawd66kwh",
+   "nombre": "smart #3 Brabus AWD",
+   "precio": 63990,
+   "ciudad": 16.3,
+   "ruta": 18.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: smart #3 Pro+ RWD y Brabus AWD.",
+   "kwh": 66.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.8,
+    "b": 370,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-smart-3.html",
+    "f": "2025-06-06",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "volvoc40rechargep6rwd69kwh",
+   "nombre": "Volvo C40 Recharge P6 RWD",
+   "precio": 64900,
+   "ciudad": 13.4,
+   "ruta": 20.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 69.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 413,
+    "u": "https://www.autoblog.com.uy/2023/07/lanzamiento-volvo-c40-recharge-p6-rwd.html",
+    "f": "2023-07-26",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     415,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
+  },
+  {
+   "id": "bmwix1edrive20xline647kwh",
+   "nombre": "BMW iX1 eDrive20 xLine",
+   "precio": 68990,
+   "ciudad": 13.7,
+   "ruta": 16.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX1 eDrive20 xLine Plus.",
+   "kwh": 64.7,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.7,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2023/12/lanzamiento-bmw-ix1-edrive20.html",
+    "f": "2023-12-21",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     474,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "audiq6etronadvanced83kwh",
+   "nombre": "Audi Q6 e-tron Advanced",
+   "precio": 69900,
+   "ciudad": 16.3,
+   "ruta": 22.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi Q6 e-tron quattro S line.",
+   "kwh": 83.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "cm": "otra"
+  },
+  {
+   "id": "volvoxc40rechargep8awd78kwh",
+   "nombre": "Volvo XC40 Recharge P8 AWD",
+   "precio": 69900,
+   "ciudad": 18.9,
+   "ruta": 23.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "kwh": 78.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "cm": "est"
+  },
+  {
+   "id": "avatr11longrangerwd90kwh",
+   "nombre": "Avatr 11 Long Range RWD",
+   "precio": 69990,
+   "ciudad": 16.4,
+   "ruta": 20.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 90.0,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 489,
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+    "f": "2026-08-21",
+    "v": ""
+   },
+   "dec": [
+    [
+     575,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "bmwix2edrive20msportplus648kwh",
+   "nombre": "BMW iX2 eDrive20 M Sport Plus",
+   "precio": 69990,
+   "ciudad": 14.5,
+   "ruta": 17.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX2 xDrive30 M Sport Pro.",
+   "kwh": 64.8,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.7,
+    "b": 525,
+    "u": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix2-edrive20.html",
+    "f": "2026-07-10",
+    "v": ""
+   },
+   "dec": [
+    [
+     515,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix340sdriveurban826kwh",
+   "nombre": "BMW iX3 40 sDrive Urban",
+   "precio": 69990,
+   "ciudad": 14.9,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX3 50 xDrive M Sport Pro.",
+   "kwh": 82.6,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-bmw-ix3-40-sdrive-urban.html",
+    "f": "2026-09-15",
+    "v": ""
+   },
+   "dec": [
+    [
+     637,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "smart5brabusawd100kwh",
+   "nombre": "smart #5 Brabus AWD",
+   "precio": 69990,
+   "ciudad": 17.9,
+   "ruta": 22.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.0,
+    "b": 630,
+    "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-smart-5.html",
+    "f": "2026-09-04",
+    "v": ""
+   },
+   "dec": [
+    [
+     540,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "zeekr7xprivilegeawd100kwh",
+   "nombre": "Zeekr 7X Privilege AWD",
+   "precio": 69990,
+   "ciudad": 17.8,
+   "ruta": 22.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 100.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 539,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-zeekr-7x.html",
+    "f": "2025-09-15",
+    "v": ""
+   },
+   "dec": [
+    [
+     543,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "minicountrymanefavoured646kwh",
+   "nombre": "MINI Countryman E Favoured",
+   "precio": 71990,
+   "ciudad": 13.9,
+   "ruta": 16.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 64.6,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "cm": "este"
+  },
+  {
+   "id": "xpengg9performanceawd946kwh",
+   "nombre": "Xpeng G9 Performance AWD",
+   "precio": 71990,
+   "ciudad": 14.3,
+   "ruta": 19.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 94.6,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.96,
+    "b": 660,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-xpeng-g9.html",
+    "f": "2025-04-14",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "chevrblazerevrs102kwh",
+   "nombre": "Chevrolet Blazer EV RS",
+   "precio": 72990,
+   "ciudad": 17.2,
+   "ruta": 21.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 102.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.7,
+    "b": 436,
+    "u": "https://www.autoblog.com.uy/2025/01/lanzamiento-chevrolet-blazer-ev.html",
+    "f": "2025-01-20",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "volvoc40rechargetwinultimateawd78kwh",
+   "nombre": "Volvo C40 Recharge Twin Ultimate AWD",
+   "precio": 74900,
+   "ciudad": 18.9,
+   "ruta": 23.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Volvo C40 Recharge Twin AWD.",
+   "kwh": 78.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 413,
+    "u": "https://www.autoblog.com.uy/2022/02/lanzamiento-volvo-c40-p8-recharge-awd.html",
+    "f": "2022-02-11",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix340sdrivedesign826kwh",
+   "nombre": "BMW iX3 40 sDrive Design",
+   "precio": 75990,
+   "ciudad": 14.9,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX3 50 xDrive M Sport Pro.",
+   "kwh": 82.6,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+    "f": "2026-07-08",
+    "v": ""
+   },
+   "dec": [
+    [
+     637,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "minicountrymanseall4favoured646kwh",
+   "nombre": "MINI Countryman SE ALL4 Favoured",
+   "precio": 75990,
+   "ciudad": 15.7,
+   "ruta": 19.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 64.6,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "cm": "este"
+  },
+  {
+   "id": "bmwix1edrive20xlineplus647kwh",
+   "nombre": "BMW iX1 eDrive20 xLine Plus",
+   "precio": 76990,
+   "ciudad": 13.7,
+   "ruta": 16.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 64.7,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.7,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2023/12/lanzamiento-bmw-ix1-edrive20.html",
+    "f": "2023-12-21",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     474,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
+  },
+  {
+   "id": "avatr11ultralongrange5plazasawd116kwh",
+   "nombre": "Avatr 11 Ultra Long Range 5 plazas AWD",
+   "precio": 78990,
+   "ciudad": 19.5,
+   "ruta": 24.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 116.0,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 489,
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+    "f": "2026-08-21",
+    "v": ""
+   },
+   "dec": [
+    [
+     625,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "bmwix2xdrive30city648kwh",
+   "nombre": "BMW iX2 xDrive30 City",
+   "precio": 78990,
+   "ciudad": 14.5,
+   "ruta": 17.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX2 xDrive30 M Sport Pro.",
+   "kwh": 64.8,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 525,
+    "u": "https://www.autoblog.com.uy/2024/02/lanzamiento-bmw-ix2.html",
+    "f": "2024-02-01",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "avatr11ultralongrange4plazasawd116kwh",
+   "nombre": "Avatr 11 Ultra Long Range 4 plazas AWD",
+   "precio": 79990,
+   "ciudad": 19.5,
+   "ruta": 24.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 116.0,
+   "garantiaBat": "8 años o 150.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 489,
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+    "f": "2026-08-21",
+    "v": ""
+   },
+   "dec": [
+    [
+     625,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "bmwix1edrive20msport647kwh",
+   "nombre": "BMW iX1 eDrive20 M Sport",
+   "precio": 79990,
+   "ciudad": 13.7,
+   "ruta": 16.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX1 eDrive20 xLine Plus.",
+   "kwh": 64.7,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.7,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2023/12/lanzamiento-bmw-ix1-edrive20.html",
+    "f": "2023-12-21",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     474,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix340sdrivedesignplus826kwh",
+   "nombre": "BMW iX3 40 sDrive Design Plus",
+   "precio": 79990,
+   "ciudad": 14.9,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX3 50 xDrive M Sport Pro.",
+   "kwh": 82.6,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+    "f": "2026-07-08",
+    "v": ""
+   },
+   "dec": [
+    [
+     637,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "hyundioniq9ultimaterwd1103kwh",
+   "nombre": "Hyundai Ioniq 9 Ultimate RWD",
+   "precio": 79990,
+   "ciudad": 17.8,
+   "ruta": 22.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 110.3,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 10,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": "338",
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+    "f": "2026-07-21",
+    "v": ""
+   },
+   "dec": [
+    [
+     600,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "audiq6sportbacketronperformance100kwh",
+   "nombre": "Audi Q6 Sportback e-tron performance",
+   "precio": 84900,
+   "ciudad": 16.3,
+   "ruta": 22.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi Q6 e-tron quattro S line.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 511,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-audi-q6-sportback-e-tron.html",
+    "f": "2025-08-05",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix1xdrive30xlineplus647kwh",
+   "nombre": "BMW iX1 xDrive30 xLine Plus",
+   "precio": 84990,
+   "ciudad": 13.7,
+   "ruta": 16.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX1 eDrive20 xLine Plus.",
+   "kwh": 64.7,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.7,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2023/04/lanzamiento-bmw-ix1.html",
+    "f": "2023-04-20",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix340sdriveluxury826kwh",
+   "nombre": "BMW iX3 40 sDrive Luxury",
+   "precio": 87990,
+   "ciudad": 14.9,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX3 50 xDrive M Sport Pro.",
+   "kwh": 82.6,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+    "f": "2026-07-08",
+    "v": ""
+   },
+   "dec": [
+    [
+     637,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix2xdrive30msport648kwh",
+   "nombre": "BMW iX2 xDrive30 M Sport",
+   "precio": 89990,
+   "ciudad": 14.5,
+   "ruta": 17.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX2 xDrive30 M Sport Pro.",
+   "kwh": 64.8,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 525,
+    "u": "https://www.autoblog.com.uy/2024/02/lanzamiento-bmw-ix2.html",
+    "f": "2024-02-01",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "hyundioniq9calligraphysietepasajerosawd",
+   "nombre": "Hyundai Ioniq 9 Calligraphy (siete pasajeros) AWD",
+   "precio": 89990,
+   "ciudad": 17.8,
+   "ruta": 22.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 110.3,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 10,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": "338",
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+    "f": "2026-07-21",
+    "v": ""
+   },
+   "dec": [
+    [
+     600,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "merceglb250contecnologaeq850kwh",
+   "nombre": "Mercedes-Benz GLB 250+",
+   "precio": 89990,
+   "ciudad": 13.0,
+   "ruta": 16.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 85.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "dec": [
+    [
+     631,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "audiq6etronquattro100kwh",
+   "nombre": "Audi Q6 e-tron quattro",
+   "precio": 94900,
+   "ciudad": 16.3,
+   "ruta": 22.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi Q6 e-tron quattro S line.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 526,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-audi-q6-e-tron.html",
+    "f": "2024-11-08",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix340sdrivemsport826kwh",
+   "nombre": "BMW iX3 40 sDrive M Sport",
+   "precio": 94990,
+   "ciudad": 14.9,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX3 50 xDrive M Sport Pro.",
+   "kwh": 82.6,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+    "f": "2026-07-08",
+    "v": ""
+   },
+   "dec": [
+    [
+     637,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "hyundioniq9calligraphyseispasajerosawd1",
+   "nombre": "Hyundai Ioniq 9 Calligraphy (seis pasajeros) AWD",
+   "precio": 94990,
+   "ciudad": 17.8,
+   "ruta": 22.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 110.3,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 10,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": "338",
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+    "f": "2026-07-21",
+    "v": ""
+   },
+   "dec": [
+    [
+     600,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "audiq6sportbacketronquattro100kwh",
+   "nombre": "Audi Q6 Sportback e-tron quattro",
+   "precio": 99900,
+   "ciudad": 16.3,
+   "ruta": 22.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi Q6 e-tron quattro S line.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 511,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-audi-q6-sportback-e-tron.html",
+    "f": "2025-08-05",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix2xdrive30msportpro648kwh",
+   "nombre": "BMW iX2 xDrive30 M Sport Pro",
+   "precio": 99990,
+   "ciudad": 14.5,
+   "ruta": 17.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 64.8,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 525,
+    "u": "https://www.autoblog.com.uy/2024/02/lanzamiento-bmw-ix2.html",
+    "f": "2024-02-01",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "bmwix340sdrivemsportpro826kwh",
+   "nombre": "BMW iX3 40 sDrive M Sport Pro",
+   "precio": 99990,
+   "ciudad": 14.9,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX3 50 xDrive M Sport Pro.",
+   "kwh": 82.6,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+    "f": "2026-07-08",
+    "v": ""
+   },
+   "dec": [
+    [
+     637,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "merceglc4004maticcontecnologaeqavantgar",
+   "nombre": "Mercedes-Benz GLC 400 4MATIC Avantgarde",
+   "precio": 102990,
+   "ciudad": 12.8,
+   "ruta": 16.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 94.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 620,
+    "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-mercedes-benz-glc.html",
+    "f": "2022-06-16",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     713,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "bmwix350xdriveluxury1087kwh",
+   "nombre": "BMW iX3 50 xDrive Luxury",
+   "precio": 105990,
+   "ciudad": 14.9,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX3 50 xDrive M Sport Pro.",
+   "kwh": 108.7,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-bmw-ix3-na5_02085222826.html",
+    "f": "2026-06-05",
+    "v": ""
+   },
+   "dec": [
+    [
+     805,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix350xdrivemsport1087kwh",
+   "nombre": "BMW iX3 50 xDrive M Sport",
+   "precio": 111990,
+   "ciudad": 14.9,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX3 50 xDrive M Sport Pro.",
+   "kwh": 108.7,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-bmw-ix3-na5_02085222826.html",
+    "f": "2026-06-05",
+    "v": ""
+   },
+   "dec": [
+    [
+     805,
+     "WLTP"
+    ]
+   ],
+   "cm": "otra"
+  },
+  {
+   "id": "porscmacanelectric100kwh",
+   "nombre": "Porsche Macan Electric",
+   "precio": 114000,
+   "ciudad": 14.9,
+   "ruta": 18.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Macan Electric.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "cm": "otra"
+  },
+  {
+   "id": "bmwix350xdrivemsportpro1087kwh",
+   "nombre": "BMW iX3 50 xDrive M Sport Pro",
+   "precio": 116990,
+   "ciudad": 14.9,
+   "ruta": 18.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 108.7,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.9,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/2026/06/lanzamiento-bmw-ix3-na5_02085222826.html",
+    "f": "2026-06-05",
+    "v": ""
+   },
+   "dec": [
+    [
+     805,
+     "WLTP"
+    ]
+   ],
+   "cm": "este"
+  },
+  {
+   "id": "porscmacan4electric100kwh",
+   "nombre": "Porsche Macan 4 Electric",
+   "precio": 118400,
+   "ciudad": 14.9,
+   "ruta": 18.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Macan Electric.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "cm": "otra"
+  },
+  {
+   "id": "merceglc4004maticcontecnologaeqamgline9",
+   "nombre": "Mercedes-Benz GLC 400 4MATIC AMG Line",
+   "precio": 121990,
+   "ciudad": 12.8,
+   "ruta": 16.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 94.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "dec": [
+    [
+     713,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "porscmacan4selectric100kwh",
+   "nombre": "Porsche Macan 4S Electric",
+   "precio": 130600,
+   "ciudad": 14.9,
+   "ruta": 18.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Macan Electric.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.9,
+    "b": 540,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-porsche-macan-electric.html",
+    "f": "2026-03-02",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "masergrecalefolgore105kwh",
+   "nombre": "Maserati Grecale Folgore",
+   "precio": 134990,
+   "ciudad": 20.9,
+   "ruta": 26.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "dec": [
+    [
+     487,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "bmwixxdrive45luxury943kwh",
+   "nombre": "BMW iX xDrive45 Luxury",
+   "precio": 139990,
+   "ciudad": 16.5,
+   "ruta": 21.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX xDrive40 Luxury.",
+   "kwh": 94.3,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-bmw-ix-lci-facelift.html",
+    "f": "2025-09-17",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "porsccayenneelectric113kwh",
+   "nombre": "Porsche Cayenne Electric",
+   "precio": 141600,
+   "ciudad": 15.8,
+   "ruta": 19.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 113.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "dec": [
+    [
+     691,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "porsccayennecoupelectric113kwh",
+   "nombre": "Porsche Cayenne Coupé Electric",
+   "precio": 143700,
+   "ciudad": 15.8,
+   "ruta": 19.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 113.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "dec": [
+    [
+     691,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "volvoex90plustwinmotorawd111kwh",
+   "nombre": "Volvo EX90 Plus Twin Motor AWD",
+   "precio": 144900,
+   "ciudad": 18.8,
+   "ruta": 23.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 111.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.5,
+    "b": "324",
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volvo-ex90.html",
+    "f": "2025-07-17",
+    "v": ""
+   },
+   "dec": [
+    [
+     570,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "porscmacangtselectric100kwh",
+   "nombre": "Porsche Macan GTS Electric",
+   "precio": 147300,
+   "ciudad": 14.9,
+   "ruta": 18.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Macan Electric.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.9,
+    "b": 540,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-porsche-macan-electric.html",
+    "f": "2026-03-02",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "porscmacanturboelectric100kwh",
+   "nombre": "Porsche Macan Turbo Electric",
+   "precio": 155800,
+   "ciudad": 14.9,
+   "ruta": 18.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Macan Electric.",
+   "kwh": 100.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.9,
+    "b": 540,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-porsche-macan-electric.html",
+    "f": "2026-03-02",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "porsccayenneselectric113kwh",
+   "nombre": "Porsche Cayenne S Electric",
+   "precio": 155800,
+   "ciudad": 15.8,
+   "ruta": 19.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 113.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 781,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-porsche-cayenne-s-electric.html",
+    "f": "2026-03-18",
+    "v": ""
+   },
+   "dec": [
+    [
+     691,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "porsccayennescoupelectric113kwh",
+   "nombre": "Porsche Cayenne S Coupé Electric",
+   "precio": 160100,
+   "ciudad": 15.8,
+   "ruta": 19.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 113.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 534,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-porsche-cayenne-coupe.html",
+    "f": "2026-04-27",
+    "v": ""
+   },
+   "dec": [
+    [
+     691,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "volvoex90ultratwinmotorperformanceawd11",
+   "nombre": "Volvo EX90 Ultra Twin Motor Performance AWD",
+   "precio": 164900,
+   "ciudad": 18.8,
+   "ruta": 23.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 111.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.5,
+    "b": "324",
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volvo-ex90.html",
+    "f": "2025-07-17",
+    "v": ""
+   },
+   "dec": [
+    [
+     570,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "bmwixxdrive60msportpro108kwh",
+   "nombre": "BMW iX xDrive60 M Sport Pro",
+   "precio": 169990,
+   "ciudad": 16.5,
+   "ruta": 21.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW iX xDrive40 Luxury.",
+   "kwh": 108.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-bmw-ix-lci-facelift.html",
+    "f": "2025-09-17",
+    "v": ""
+   },
+   "cm": "otra"
+  },
+  {
+   "id": "merceeqesuv350electricart906kwh",
+   "nombre": "Mercedes-Benz EQE SUV 350+ Electric Art",
+   "precio": 169990,
+   "ciudad": 15.5,
+   "ruta": 19.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 90.6,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 17.7,
+    "b": 570,
+    "u": "https://www.autoblog.com.uy/2023/07/lanzamiento-mercedes-benz-eqe-suv.html",
+    "f": "2023-07-10",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "dec": [
+    [
+     565,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "porsccayenneturboelectric113kwh",
+   "nombre": "Porsche Cayenne Turbo Electric",
+   "precio": 204800,
+   "ciudad": 16.3,
+   "ruta": 20.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 113.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 781,
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+    "f": "2025-11-25",
+    "v": ""
+   },
+   "dec": [
+    [
+     669,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "porsccayenneturbocoupelectric113kwh",
+   "nombre": "Porsche Cayenne Turbo Coupé Electric",
+   "precio": 208100,
+   "ciudad": 16.3,
+   "ruta": 20.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 113.0,
+   "garantiaBat": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 534,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-porsche-cayenne-coupe.html",
+    "f": "2026-04-27",
+    "v": ""
+   },
+   "dec": [
+    [
+     669,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "merceg580amgline116kwh",
+   "nombre": "Mercedes-Benz G 580 AMG Line",
+   "precio": 295000,
+   "ciudad": 25.9,
+   "ruta": 32.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "kwh": 116.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "SUV",
+   "dec": [
+    [
+     434,
+     "WLTP"
+    ]
+   ],
    "cm": "est"
   },
   {
@@ -3439,7 +7605,7 @@ const AUTOS = {
    "hibrido": false,
    "kwh": 55.0,
    "garantiaBat": "",
-   "aviso": "Consumo estimado con la autonomía que publica la marca.",
+   "aviso": "Consumo estimado con la autonomía que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 4,
@@ -3462,6 +7628,576 @@ const AUTOS = {
     ]
    ],
    "cm": "est"
+  },
+  {
+   "id": "riddard6ecorwd63kwh",
+   "nombre": "Riddara RD6 Eco RWD",
+   "precio": 32000,
+   "ciudad": 17.7,
+   "ruta": 22.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 63.0,
+   "garantiaBat": "8 años o 200.000 km",
+   "seg": "Pickup",
+   "dec": [
+    [
+     373,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "riddard6eco4wd73kwh",
+   "nombre": "Riddara RD6 Eco 4WD",
+   "precio": 36990,
+   "ciudad": 18.1,
+   "ruta": 22.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 73.0,
+   "garantiaBat": "8 años o 200.000 km",
+   "seg": "Pickup",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-riddara-rd6-eco.html",
+    "f": "2025-08-21",
+    "v": ""
+   },
+   "dec": [
+    [
+     424,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "riddahorizonpro4wd73kwh",
+   "nombre": "Riddara Horizon Pro 4WD",
+   "precio": 47990,
+   "ciudad": 18.1,
+   "ruta": 22.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 73.0,
+   "garantiaBat": "8 años o 200.000 km",
+   "seg": "Pickup",
+   "dec": [
+    [
+     424,
+     "NEDC"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "riddard6luxury550rwd86kwh",
+   "nombre": "Riddara RD6 Luxury 550 RWD",
+   "precio": 49990,
+   "ciudad": 15.3,
+   "ruta": 19.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 86.0,
+   "garantiaBat": "8 años o 200.000 km",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-riddara-rd6-my2025.html",
+    "f": "2025-02-27",
+    "v": ""
+   },
+   "dec": [
+    [
+     503,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
+  },
+  {
+   "id": "kgmmussoevhigh2wd806kwh",
+   "nombre": "KGM Musso EV High 2WD",
+   "precio": 52950,
+   "ciudad": 18.6,
+   "ruta": 23.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 80.6,
+   "garantiaBat": "",
+   "seg": "Pickup",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-kgm-musso-ev.html",
+    "f": "2026-11-02",
+    "v": ""
+   },
+   "dec": [
+    [
+     420,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "riddahorizonultra4wd86kwh",
+   "nombre": "Riddara Horizon Ultra 4WD",
+   "precio": 52990,
+   "ciudad": 20.0,
+   "ruta": 24.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 86.0,
+   "garantiaBat": "8 años o 200.000 km",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-riddara-horizon.html",
+    "f": "2025-02-26",
+    "v": ""
+   },
+   "dec": [
+    [
+     455,
+     "NEDC"
+    ]
+   ],
+   "cm": "este"
+  },
+  {
+   "id": "kgmmussoevlimited2wd806kwh",
+   "nombre": "KGM Musso EV Limited 2WD",
+   "precio": 54950,
+   "ciudad": 18.6,
+   "ruta": 23.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 80.6,
+   "garantiaBat": "",
+   "seg": "Pickup",
+   "dec": [
+    [
+     420,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "kgmmussoevlimited4wd806kwh",
+   "nombre": "KGM Musso EV Limited 4WD",
+   "precio": 57950,
+   "ciudad": 20.6,
+   "ruta": 25.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 80.6,
+   "garantiaBat": "",
+   "seg": "Pickup",
+   "dec": [
+    [
+     379,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "maxuseterron9luxuryawd102kwh",
+   "nombre": "Maxus eTerron 9 Luxury AWD",
+   "precio": 60987,
+   "ciudad": 22.9,
+   "ruta": 28.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 102.0,
+   "garantiaBat": "",
+   "seg": "Pickup",
+   "eq": {
+    "a": 7,
+    "s": [
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-maxus-eterron-9-luxury-102.html",
+    "f": "2025-12-23",
+    "v": ""
+   },
+   "dec": [
+    [
+     430,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "maxuseterron9premiumawd102kwh",
+   "nombre": "Maxus eTerron 9 Premium AWD",
+   "precio": 77977,
+   "ciudad": 22.9,
+   "ruta": 28.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con la autonomía que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "kwh": 102.0,
+   "garantiaBat": "",
+   "seg": "Pickup",
+   "eq": {
+    "a": 7,
+    "s": [
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-maxus-eterron-9.html",
+    "f": "2025-05-16",
+    "v": ""
+   },
+   "dec": [
+    [
+     430,
+     "WLTP"
+    ]
+   ],
+   "cm": "est"
+  },
+  {
+   "id": "mgcybersterdeluxeawd77kwh",
+   "nombre": "MG Cyberster Deluxe AWD",
+   "precio": 85000,
+   "ciudad": 18.3,
+   "ruta": 20.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "kwh": 77.0,
+   "garantiaBat": "8 años o 160.000 km",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": 249,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-mg-cyberster.html",
+    "f": "2025-04-30",
+    "v": ""
+   },
+   "cm": "este"
+  },
+  {
+   "id": "audisetrongtquattro105kwh",
+   "nombre": "Audi S e-tron GT quattro",
+   "precio": 175000,
+   "ciudad": 18.9,
+   "ruta": 22.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "est"
+  },
+  {
+   "id": "porsctaycan89kwh",
+   "nombre": "Porsche Taycan",
+   "precio": 183200,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 89.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "porsctaycan489kwh",
+   "nombre": "Porsche Taycan 4",
+   "precio": 191400,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 89.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "porsctaycan4crossturismo105kwh",
+   "nombre": "Porsche Taycan 4 Cross Turismo",
+   "precio": 202900,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "porsctaycanblackedition105kwh",
+   "nombre": "Porsche Taycan Black Edition",
+   "precio": 204400,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "porsctaycan4blackedition105kwh",
+   "nombre": "Porsche Taycan 4 Black Edition",
+   "precio": 214000,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "porsctaycan4s105kwh",
+   "nombre": "Porsche Taycan 4S",
+   "precio": 214700,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "porsctaycan4scrossturismo105kwh",
+   "nombre": "Porsche Taycan 4S Cross Turismo",
+   "precio": 223700,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "audirsetrongtperformancequattro105kwh",
+   "nombre": "Audi RS e-tron GT Performance quattro",
+   "precio": 224000,
+   "ciudad": 18.9,
+   "ruta": 22.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 350,
+    "u": "https://www.autoblog.com.uy/2021/12/lanzamiento-audi-rs-e-tron-gt.html",
+    "f": "2021-12-06",
+    "v": "La nota es de 2021. El equipamiento pudo cambiar."
+   },
+   "cm": "est"
+  },
+  {
+   "id": "porsctaycan4sblackedition105kwh",
+   "nombre": "Porsche Taycan 4S Black Edition",
+   "precio": 226700,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "porsctaycangts105kwh",
+   "nombre": "Porsche Taycan GTS",
+   "precio": 252300,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "porsctaycanturbo105kwh",
+   "nombre": "Porsche Taycan Turbo",
+   "precio": 266500,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
+  },
+  {
+   "id": "porsctaycanturbocrossturismo105kwh",
+   "nombre": "Porsche Taycan Turbo Cross Turismo",
+   "precio": 268300,
+   "ciudad": 16.6,
+   "ruta": 17.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Porsche Taycan 4S.",
+   "kwh": 105.0,
+   "garantiaBat": "",
+   "seg": "Deportivo",
+   "cm": "otra"
   }
  ],
  "na": [
@@ -3493,13 +8229,13 @@ const AUTOS = {
    "id": "mobi",
    "nombre": "Fiat Mobi Like 1.0 M/T",
    "precio": 14390,
-   "ciudad": 5.8,
-   "ruta": 5.3,
+   "ciudad": 6.0,
+   "ruta": 4.7,
    "garantia": "3 años o 100.000 km",
    "seg": "Citycar",
    "cubierta": 75,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Fiat Mobi Trekking.",
    "eq": {
     "a": 2,
     "s": [
@@ -3679,12 +8415,12 @@ const AUTOS = {
    "id": "mobitrek",
    "nombre": "Fiat Mobi Trekking 1.0 M/T",
    "precio": 16390,
-   "ciudad": 6.1,
-   "ruta": 5.6,
+   "ciudad": 6.0,
+   "ruta": 4.7,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "Citycar",
    "eq": {
     "a": 2,
@@ -3739,12 +8475,12 @@ const AUTOS = {
    "id": "c3live",
    "nombre": "Citroën C3 Live 1.0 M/T",
    "precio": 15990,
-   "ciudad": 6.4,
-   "ruta": 5.8,
+   "ciudad": 6.1,
+   "ruta": 5.1,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Citroën C3 Feel.",
    "seg": "Hatchback",
    "eq": {
     "a": 2,
@@ -3899,12 +8635,12 @@ const AUTOS = {
    "id": "c3feel",
    "nombre": "Citroën C3 Feel 1.0 M/T",
    "precio": 17990,
-   "ciudad": 6.4,
-   "ruta": 5.8,
+   "ciudad": 6.1,
+   "ruta": 5.1,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "Hatchback",
    "eq": {
     "a": 2,
@@ -3965,12 +8701,12 @@ const AUTOS = {
    "id": "p208act",
    "nombre": "Peugeot 208 Active 1.0 M/T",
    "precio": 17990,
-   "ciudad": 6.2,
-   "ruta": 5.5,
+   "ciudad": 6.8,
+   "ruta": 5.1,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Peugeot 208 Style.",
    "seg": "Hatchback",
    "eq": {
     "a": 4,
@@ -4030,11 +8766,11 @@ const AUTOS = {
    "nombre": "Chevrolet Onix LT 1.0 M/T",
    "precio": 18990,
    "ciudad": 6.3,
-   "ruta": 5.2,
+   "ruta": 4.3,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Chevrolet Onix LS 1.0.",
    "seg": "Hatchback",
    "eq": {
     "a": 6,
@@ -4166,12 +8902,12 @@ const AUTOS = {
    "id": "p208sty",
    "nombre": "Peugeot 208 Style 1.0 M/T",
    "precio": 19990,
-   "ciudad": 6.2,
-   "ruta": 5.5,
+   "ciudad": 6.8,
+   "ruta": 5.1,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "Hatchback",
    "eq": {
     "a": 4,
@@ -4197,6 +8933,18 @@ const AUTOS = {
     "n": 4,
     "u": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
    }
+  },
+  {
+   "id": "volkspolotrack16msi",
+   "nombre": "Volkswagen Polo Track 1.6 MSI",
+   "precio": 19990,
+   "ciudad": 7.2,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Hatchback"
   },
   {
    "id": "c3",
@@ -4498,13 +9246,13 @@ const AUTOS = {
    "id": "p208",
    "nombre": "Peugeot 208 T200 MHEV Allure 1.0 CVT",
    "precio": 23490,
-   "ciudad": 6.5,
-   "ruta": 6.1,
+   "ciudad": 6.9,
+   "ruta": 5.8,
    "garantia": "3 años o 100.000 km",
    "seg": "Hatchback",
    "cubierta": 100,
    "hibrido": true,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Peugeot 208 GT.",
    "eq": {
     "a": 6,
     "s": [
@@ -4799,12 +9547,12 @@ const AUTOS = {
    "id": "p208gt",
    "nombre": "Peugeot 208 GT T200 MHEV 1.0 CVT",
    "precio": 25490,
-   "ciudad": 6.5,
-   "ruta": 6.1,
+   "ciudad": 6.9,
+   "ruta": 5.8,
    "garantia": "",
    "cubierta": 100,
    "hibrido": true,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "Hatchback",
    "eq": {
     "a": 6,
@@ -4868,6 +9616,40 @@ const AUTOS = {
    }
   },
   {
+   "id": "hyundhb2016uniquemt",
+   "nombre": "Hyundai HB20 1.6 Unique M/T",
+   "precio": 25990,
+   "ciudad": 6.9,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 8,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2023/03/lanzamiento-hyundai-hb20-my2023-facelift.html",
+    "f": "2023-03-10",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+    "t": ""
+   }
+  },
+  {
    "id": "clio",
    "nombre": "Renault Clio V Intens 1.0 TCe M/T",
    "precio": 26990,
@@ -4897,12 +9679,12 @@ const AUTOS = {
    "id": "polo_high",
    "nombre": "Volkswagen Polo Highline A/T",
    "precio": 26990,
-   "ciudad": 6.8,
-   "ruta": 5.6,
+   "ciudad": 7.3,
+   "ruta": 5.3,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "Hatchback",
    "eq": {
     "a": 4,
@@ -5003,6 +9785,436 @@ const AUTOS = {
    }
   },
   {
+   "id": "hyundhb2016uniqueat",
+   "nombre": "Hyundai HB20 1.6 Unique A/T",
+   "precio": 27990,
+   "ciudad": 7.4,
+   "ruta": 5.6,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 8,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2023/03/lanzamiento-hyundai-hb20-my2023-facelift.html",
+    "f": "2023-03-10",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "kiak3crossgtline14at",
+   "nombre": "Kia K3 Cross GT-Line 1.4 A/T",
+   "precio": 29990,
+   "ciudad": 6.7,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Hatchback",
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross",
+    "t": ""
+   }
+  },
+  {
+   "id": "peuge308hybrid12145gtedcs6",
+   "nombre": "Peugeot 308 Hybrid 1.2 145 GT e-DCS6",
+   "precio": 39990,
+   "ciudad": 5.4,
+   "ruta": 5.2,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm"
+    ],
+    "p": null,
+    "b": 412,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-peugeot-308-hybrid-facelift.html",
+    "f": "2026-02-13",
+    "v": ""
+   }
+  },
+  {
+   "id": "seatlenstyle14tsitiptronic",
+   "nombre": "Seat León Style 1.4 TSI Tiptronic",
+   "precio": 43950,
+   "ciudad": 7.5,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Seat León FR 1.4 TSI.",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8.25,
+    "b": 380,
+    "u": "https://www.autoblog.com.uy/2024/07/lanzamiento-seat-leon.html",
+    "f": "2024-07-17",
+    "v": ""
+   }
+  },
+  {
+   "id": "seatlenfr14tsitiptronic",
+   "nombre": "Seat León FR 1.4 TSI Tiptronic",
+   "precio": 49950,
+   "ciudad": 7.5,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 8.25,
+    "b": 380,
+    "u": "https://www.autoblog.com.uy/2024/07/lanzamiento-seat-leon.html",
+    "f": "2024-07-17",
+    "v": ""
+   }
+  },
+  {
+   "id": "audia3sportback35tfsi14tiptronic",
+   "nombre": "Audi A3 Sportback 35 TFSI 1.4",
+   "precio": 55600,
+   "ciudad": 6.9,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi A3 Sportback S line.",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 10.1,
+    "b": 380,
+    "u": "https://www.autoblog.com.uy/2022/08/lanzamiento-audi-a3-sportback.html",
+    "f": "2022-08-08",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "minicoopercclassic15tdkgsteptronic",
+   "nombre": "MINI Cooper C Classic 1.5 T",
+   "precio": 58990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Cooper C Favoured 1.5 T.",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 210,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-mini-cooper-c-classic.html",
+    "f": "2024-08-28",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmw118sport15tdkgsteptronic",
+   "nombre": "BMW 118 Sport 1.5 T",
+   "precio": 59990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW 118 M Sport 1.5 T.",
+   "seg": "Hatchback"
+  },
+  {
+   "id": "audia3sportbackadvanced35tfsi14tiptron",
+   "nombre": "Audi A3 Sportback Advanced 35 TFSI 1.4",
+   "precio": 60500,
+   "ciudad": 6.9,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi A3 Sportback S line.",
+   "seg": "Hatchback"
+  },
+  {
+   "id": "minicooperc5doorclassic15tdkgsteptroni",
+   "nombre": "MINI Cooper C 5 Door Classic 1.5 T",
+   "precio": 60990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Cooper C Favoured 1.5 T.",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 275,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-mini-cooper-c-5-door-f65_02007007697.html",
+    "f": "2025-10-09",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmw118msport15tdkgsteptronic",
+   "nombre": "BMW 118 M Sport 1.5 T",
+   "precio": 62990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Hatchback"
+  },
+  {
+   "id": "minicoopercfavoured15tdkgsteptronic",
+   "nombre": "MINI Cooper C Favoured 1.5 T",
+   "precio": 63990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 210,
+    "u": "https://www.autoblog.com.uy/2024/07/lanzamiento-mini-cooper-c-f66.html",
+    "f": "2024-07-11",
+    "v": ""
+   }
+  },
+  {
+   "id": "audia3sportbackadvancedplus35tfsi14tip",
+   "nombre": "Audi A3 Sportback Advanced Plus 35 TFSI 1.4",
+   "precio": 65900,
+   "ciudad": 6.9,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi A3 Sportback S line.",
+   "seg": "Hatchback"
+  },
+  {
+   "id": "minicoopersclassic20tdkgsteptronic",
+   "nombre": "MINI Cooper S Classic 2.0 T",
+   "precio": 65990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Hatchback"
+  },
+  {
+   "id": "minicooperc5doorfavoured15tdkgsteptron",
+   "nombre": "MINI Cooper C 5 Door Favoured 1.5 T",
+   "precio": 66990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Cooper C Favoured 1.5 T.",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 275,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-mini-cooper-c-5-door-f65_02007007697.html",
+    "f": "2025-10-09",
+    "v": ""
+   }
+  },
+  {
+   "id": "audia3sportbacksline35tfsi14tiptronic",
+   "nombre": "Audi A3 Sportback S line 35 TFSI 1.4",
+   "precio": 68000,
+   "ciudad": 6.9,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Hatchback"
+  },
+  {
+   "id": "minicoopercjohncooperworks15tdkgsteptr",
+   "nombre": "MINI Cooper C John Cooper Works 1.5 T",
+   "precio": 69990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Cooper C Favoured 1.5 T.",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 210,
+    "u": "https://www.autoblog.com.uy/2024/07/lanzamiento-mini-cooper-c-f66.html",
+    "f": "2024-07-11",
+    "v": ""
+   }
+  },
+  {
+   "id": "audia3sportbackslineplus35tfsi14tiptro",
+   "nombre": "Audi A3 Sportback S line Plus 35 TFSI 1.4",
+   "precio": 71000,
+   "ciudad": 6.9,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi A3 Sportback S line.",
+   "seg": "Hatchback"
+  },
+  {
+   "id": "minicoopersfavoured20tdkgsteptronic",
+   "nombre": "MINI Cooper S Favoured 2.0 T",
+   "precio": 71990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Hatchback"
+  },
+  {
+   "id": "mercea200progressive7gdct",
+   "nombre": "Mercedes-Benz A 200 Progressive 7G-DCT",
+   "precio": 72990,
+   "ciudad": 6.8,
+   "ruta": 4.5,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Hatchback"
+  },
+  {
+   "id": "minicooperc5doorjohncooperworks15tdkgs",
+   "nombre": "MINI Cooper C 5 Door John Cooper Works 1.5 T",
+   "precio": 80990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Cooper C Favoured 1.5 T.",
+   "seg": "Hatchback",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 275,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-mini-cooper-c-5-door-f65_02007007697.html",
+    "f": "2025-10-09",
+    "v": ""
+   }
+  },
+  {
    "id": "soluto",
    "nombre": "Kia Soluto LX Plus 1.4 M/T",
    "precio": 17990,
@@ -5030,12 +10242,12 @@ const AUTOS = {
    "id": "hb20s",
    "nombre": "Hyundai HB20S 1.0 Comfort M/T",
    "precio": 18990,
-   "ciudad": 6.3,
-   "ruta": 5.5,
+   "ciudad": 7.3,
+   "ruta": 5.2,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "Sedán",
    "eq": {
     "a": 6,
@@ -5165,12 +10377,12 @@ const AUTOS = {
    "id": "hb20sp",
    "nombre": "Hyundai HB20S 1.0 Premium M/T",
    "precio": 20990,
-   "ciudad": 6.3,
-   "ruta": 5.5,
+   "ciudad": 7.3,
+   "ruta": 5.2,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Hyundai HB20S 1.0 Comfort.",
    "seg": "Sedán",
    "eq": {
     "a": 6,
@@ -5333,12 +10545,12 @@ const AUTOS = {
    "id": "versadrive",
    "nombre": "Nissan Versa Drive Sense 1.6 M/T",
    "precio": 23990,
-   "ciudad": 7.4,
-   "ruta": 5.7,
+   "ciudad": 7.0,
+   "ruta": 5.1,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "aviso": "Consumo medido en otra versión: Nissan Versa Advance manual.",
    "seg": "Sedán",
    "eq": {
     "a": 6,
@@ -5358,12 +10570,12 @@ const AUTOS = {
    "id": "virtus",
    "nombre": "Volkswagen Virtus Trendline 170 TSI 1.0 A/T",
    "precio": 25690,
-   "ciudad": 6.9,
-   "ruta": 5.7,
+   "ciudad": 7.4,
+   "ruta": 5.3,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Volkswagen Virtus Highline 170 TSI.",
    "seg": "Sedán",
    "eq": {
     "a": 6,
@@ -5429,12 +10641,12 @@ const AUTOS = {
    "id": "versasense",
    "nombre": "Nissan Versa Sense 1.6 M/T",
    "precio": 25990,
-   "ciudad": 7.4,
-   "ruta": 5.7,
+   "ciudad": 7.0,
+   "ruta": 5.1,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "aviso": "Consumo medido en otra versión: Nissan Versa Advance manual.",
    "seg": "Sedán",
    "eq": {
     "a": 6,
@@ -5450,16 +10662,38 @@ const AUTOS = {
    }
   },
   {
+   "id": "hyundhb20s16premiumat",
+   "nombre": "Hyundai HB20S 1.6 Premium A/T",
+   "precio": 25990,
+   "ciudad": 7.4,
+   "ruta": 5.6,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Sedán",
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+    "t": ""
+   }
+  },
+  {
    "id": "versa",
    "nombre": "Nissan Versa 1.6 Sense CVT",
    "precio": 26990,
-   "ciudad": 7.4,
-   "ruta": 5.7,
+   "ciudad": 7.0,
+   "ruta": 5.4,
    "garantia": "3 años o 100.000 km",
    "seg": "Sedán",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Nissan Versa 1.6 Exclusive.",
    "eq": {
     "a": 6,
     "s": [
@@ -5512,15 +10746,63 @@ const AUTOS = {
    }
   },
   {
-   "id": "virtus_comf",
-   "nombre": "Volkswagen Virtus Comfortline 170 TSI 1.0 A/T",
-   "precio": 27690,
+   "id": "hyundhb20s16uniquemt",
+   "nombre": "Hyundai HB20S 1.6 Unique M/T",
+   "precio": 26990,
    "ciudad": 6.9,
-   "ruta": 5.7,
+   "ruta": 5.3,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Sedán",
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "versaadv",
+   "nombre": "Nissan Versa Advance 1.6 CVT",
+   "precio": 27990,
+   "ciudad": 7.0,
+   "ruta": 5.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Nissan Versa 1.6 Exclusive.",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 482,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+    "f": "2026-07-27"
+   }
+  },
+  {
+   "id": "virtus_comf",
+   "nombre": "Volkswagen Virtus Comfortline 170 TSI 1.0 A/T",
+   "precio": 28990,
+   "ciudad": 7.4,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Volkswagen Virtus Highline 170 TSI.",
    "seg": "Sedán",
    "eq": {
     "a": 6,
@@ -5548,41 +10830,121 @@ const AUTOS = {
    }
   },
   {
-   "id": "versaadv",
-   "nombre": "Nissan Versa Advance 1.6 CVT",
-   "precio": 27990,
+   "id": "hyundhb20s16uniqueat",
+   "nombre": "Hyundai HB20S 1.6 Unique A/T",
+   "precio": 28990,
    "ciudad": 7.4,
    "ruta": 5.6,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Sedán",
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "kiak3sedngtline14at",
+   "nombre": "Kia K3 Sedán GT-Line 1.4 A/T",
+   "precio": 29990,
+   "ciudad": 6.8,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Sedán",
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross",
+    "t": ""
+   }
+  },
+  {
+   "id": "nissaversa16exclusivecvt",
+   "nombre": "Nissan Versa 1.6 Exclusive CVT",
+   "precio": 30990,
+   "ciudad": 7.0,
+   "ruta": 5.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "acc",
+     "aeb",
+     "alea",
+     "bsm",
+     "c360",
+     "cam",
+     "cp",
+     "esc",
+     "lka",
+     "sens"
+    ],
+    "p": 12.3,
+    "b": 482,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+    "f": "2026-07-27",
+    "v": ""
+   }
+  },
+  {
+   "id": "bestub70s1530tdcommander7dct",
+   "nombre": "Bestune B70S 1.5 30TD Commander 7DCT",
+   "precio": 31900,
+   "ciudad": 8.2,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
    "seg": "Sedán",
    "eq": {
     "a": 6,
     "s": [
      "esc",
      "aeb",
+     "acc",
+     "bsm",
+     "c360",
      "sens",
-     "cp",
+     "techo",
      "alea"
     ],
-    "p": 9,
-    "b": 482,
-    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
-    "f": "2026-07-27"
+    "p": 12.3,
+    "b": "440",
+    "u": "https://www.autoblog.com.uy/2024/04/lanzamiento-bestune-b70s.html",
+    "f": "2024-04-12",
+    "v": ""
    }
   },
   {
    "id": "virtus_high",
    "nombre": "Volkswagen Virtus Highline 170 TSI 1.0 A/T",
    "precio": 31990,
-   "ciudad": 6.9,
-   "ruta": 5.7,
+   "ciudad": 7.4,
+   "ruta": 5.3,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "Sedán",
    "eq": {
     "a": 6,
@@ -5608,6 +10970,36 @@ const AUTOS = {
     ],
     "n": 6,
     "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags"
+   }
+  },
+  {
+   "id": "bestub70s1530tdares7dct",
+   "nombre": "Bestune B70S 1.5 30TD Ares 7DCT",
+   "precio": 33400,
+   "ciudad": 8.2,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 440,
+    "u": "https://www.autoblog.com.uy/2024/04/lanzamiento-bestune-b70s.html",
+    "f": "2024-04-12",
+    "v": ""
    }
   },
   {
@@ -5642,6 +11034,45 @@ const AUTOS = {
     ],
     "n": 7,
     "u": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024"
+   }
+  },
+  {
+   "id": "volksvirtusexclusive250tsi14automatic",
+   "nombre": "Volkswagen Virtus Exclusive 250 TSI 1.4 Automatic",
+   "precio": 35990,
+   "ciudad": 6.9,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 521,
+    "u": "https://www.autoblog.com.uy/2023/10/lanzamiento-volkswagen-virtus-exclusive.html",
+    "f": "2023-10-20",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags",
+    "t": ""
    }
   },
   {
@@ -5681,6 +11112,382 @@ const AUTOS = {
     ],
     "n": 7,
     "u": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024"
+   }
+  },
+  {
+   "id": "nissasentra20advancecvt",
+   "nombre": "Nissan Sentra 2.0 Advance CVT",
+   "precio": 39990,
+   "ciudad": 7.9,
+   "ruta": 6.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Nissan Sentra 2.0 SR Platinum.",
+   "seg": "Sedán"
+  },
+  {
+   "id": "toyotcorollaxei20cvt",
+   "nombre": "Toyota Corolla XEI 2.0 CVT",
+   "precio": 40990,
+   "ciudad": 7.3,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Sedán",
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     4
+    ],
+    "n": 7,
+    "u": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+    "t": ""
+   }
+  },
+  {
+   "id": "nissasentra20srplatinumcvt",
+   "nombre": "Nissan Sentra 2.0 SR Platinum CVT",
+   "precio": 42990,
+   "ciudad": 7.9,
+   "ruta": 6.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-sentra.html",
+    "f": "2026-07-09",
+    "v": ""
+   }
+  },
+  {
+   "id": "toyotcorollaseg20cvt",
+   "nombre": "Toyota Corolla SEG 2.0 CVT",
+   "precio": 44990,
+   "ciudad": 7.3,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Sedán",
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     4
+    ],
+    "n": 7,
+    "u": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+    "t": ""
+   }
+  },
+  {
+   "id": "toyotcorollagrsport20cvt",
+   "nombre": "Toyota Corolla GR-Sport 2.0 CVT",
+   "precio": 45990,
+   "ciudad": 7.3,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Sedán",
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     4
+    ],
+    "n": 7,
+    "u": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+    "t": ""
+   }
+  },
+  {
+   "id": "volksventohighline250tsi14at",
+   "nombre": "Volkswagen Vento Highline 250 TSI 1.4 A/T",
+   "precio": 49790,
+   "ciudad": 6.6,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10,
+    "b": 510,
+    "u": "https://www.autoblog.com.uy/2024/12/lanzamiento-volkswagen-vento-my2025.html",
+    "f": "2024-12-31",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-jetta-vento-6-airbags-para-uruguay-y-argentina-2025",
+    "t": ""
+   }
+  },
+  {
+   "id": "volksventogli350tsi20dsg",
+   "nombre": "Volkswagen Vento GLI 350 TSI 2.0 DSG",
+   "precio": 54390,
+   "ciudad": 8.2,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10,
+    "b": 510,
+    "u": "https://www.autoblog.com.uy/2024/12/lanzamiento-volkswagen-vento-my2025.html",
+    "f": "2024-12-31",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-jetta-vento-6-airbags-para-uruguay-y-argentina-2025",
+    "t": ""
+   }
+  },
+  {
+   "id": "audia3sedn35tfsi14tiptronic",
+   "nombre": "Audi A3 Sedán 35 TFSI 1.4",
+   "precio": 58000,
+   "ciudad": 6.9,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi A3 Sportback S line.",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 425,
+    "u": "https://www.autoblog.com.uy/2022/08/lanzamiento-audi-a3-sedan.html",
+    "f": "2022-08-09",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "audia3sednadvanced35tfsi14tiptronic",
+   "nombre": "Audi A3 Sedán Advanced 35 TFSI 1.4",
+   "precio": 63000,
+   "ciudad": 6.9,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi A3 Sportback S line.",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 425,
+    "u": "https://www.autoblog.com.uy/2022/08/lanzamiento-audi-a3-sedan.html",
+    "f": "2022-08-09",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "bmw218grancoupsport15tdkgsteptronic",
+   "nombre": "BMW 218 Gran Coupé Sport 1.5 T",
+   "precio": 65990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Sedán"
+  },
+  {
+   "id": "audia3sednsline35tfsi14tiptronic",
+   "nombre": "Audi A3 Sedán S line 35 TFSI 1.4",
+   "precio": 69500,
+   "ciudad": 6.9,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Audi A3 Sportback S line.",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 425,
+    "u": "https://www.autoblog.com.uy/2022/08/lanzamiento-audi-a3-sedan.html",
+    "f": "2022-08-09",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "mercec200avantgardeeqboost9gtronicplus",
+   "nombre": "Mercedes-Benz C 200 Avantgarde",
+   "precio": 69990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Sedán",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 11.9,
+    "b": 455,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-mercedes-benz-c-200.html",
+    "f": "2025-03-24",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmw218grancoupmsport15tdkgsteptronic",
+   "nombre": "BMW 218 Gran Coupé M Sport 1.5 T",
+   "precio": 72990,
+   "ciudad": 6.8,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Sedán"
+  },
+  {
+   "id": "mercec300amglineeqboost9gtronicplus",
+   "nombre": "Mercedes-Benz C 300 AMG Line",
+   "precio": 99990,
+   "ciudad": 7.8,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Sedán"
+  },
+  {
+   "id": "mercee300avantgardeeqboost9gtronic",
+   "nombre": "Mercedes-Benz E 300 Avantgarde",
+   "precio": 107990,
+   "ciudad": 8.6,
+   "ruta": 6.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Sedán"
+  },
+  {
+   "id": "bmwm340ixdrive30tsteptronicsport",
+   "nombre": "BMW M340i xDrive 3.0 T",
+   "precio": 151990,
+   "ciudad": 9.2,
+   "ruta": 6.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en la versión de 2022.",
+   "seg": "Sedán",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 375,
+    "u": "https://www.autoblog.com.uy/2022/12/lanzamiento-bmw-m340i-xdrive-lci.html",
+    "f": "2022-12-15",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
    }
   },
   {
@@ -5820,16 +11627,79 @@ const AUTOS = {
    }
   },
   {
+   "id": "citrobasalt16mtfeel",
+   "nombre": "Citroën Basalt 1.6 M/T Feel",
+   "precio": 18990,
+   "ciudad": 7.2,
+   "ruta": 6.6,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 10,
+    "b": 490,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+    "f": "2025-05-21",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "jetoux50comfort15mt",
+   "nombre": "Jetour X50 Comfort 1.5 M/T",
+   "precio": 19990,
+   "ciudad": 8.7,
+   "ruta": 6.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 398,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-jetour-x50-comfort-15-mt.html",
+    "f": "2026-03-12",
+    "v": ""
+   }
+  },
+  {
    "id": "basalt",
    "nombre": "Citroën Basalt 1.0 Turbo 200 CVT Shine",
    "precio": 20990,
-   "ciudad": 7.0,
-   "ruta": 6.2,
+   "ciudad": 7.3,
+   "ruta": 5.6,
    "garantia": "3 años o 100.000 km",
    "seg": "SUV chico",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "eq": {
     "a": 4,
     "s": [
@@ -5881,30 +11751,9 @@ const AUTOS = {
    }
   },
   {
-   "id": "tiggo2cvt",
-   "nombre": "Chery Tiggo 2 Pro 1.5 CVT",
-   "precio": 21990,
-   "ciudad": 7.9,
-   "ruta": 6.2,
-   "garantia": "",
-   "cubierta": 100,
-   "hibrido": false,
-   "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico",
-   "nc": {
-    "o": "L",
-    "a": 2026,
-    "e": [
-     0
-    ],
-    "n": 4,
-    "u": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags"
-   }
-  },
-  {
    "id": "tera_trend",
    "nombre": "Volkswagen Tera Trend 1.0 MPI M/T",
-   "precio": 22890,
+   "precio": 20990,
    "ciudad": 7.0,
    "ruta": 5.4,
    "garantia": "3 años o 100.000 km",
@@ -5933,6 +11782,39 @@ const AUTOS = {
     ],
     "n": 6,
     "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+   }
+  },
+  {
+   "id": "mgzsstandard15at2wd",
+   "nombre": "MG ZS Standard 1.5 A/T 2WD",
+   "precio": 20990,
+   "ciudad": 8.8,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo homologado en Chile. En la calle suele gastar más.",
+   "seg": "SUV chico"
+  },
+  {
+   "id": "tiggo2cvt",
+   "nombre": "Chery Tiggo 2 Pro 1.5 CVT",
+   "precio": 21990,
+   "ciudad": 7.9,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico",
+   "nc": {
+    "o": "L",
+    "a": 2026,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags"
    }
   },
   {
@@ -5965,12 +11847,12 @@ const AUTOS = {
    "id": "pulsemt",
    "nombre": "Fiat Pulse Drive 1.3 M/T",
    "precio": 23990,
-   "ciudad": 6.7,
-   "ruta": 5.8,
+   "ciudad": 7.3,
+   "ruta": 5.3,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "SUV chico",
    "eq": {
     "a": 4,
@@ -5994,6 +11876,109 @@ const AUTOS = {
     ],
     "n": 4,
     "u": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags"
+   }
+  },
+  {
+   "id": "chevrgroovelt15mt",
+   "nombre": "Chevrolet Groove LT 1.5 M/T",
+   "precio": 23990,
+   "ciudad": 7.1,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Chevrolet Groove 1.5 RS.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 436,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-chevrolet-groove.html",
+    "f": "2026-03-11",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-groove-4-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "jetoux50premium15tdct",
+   "nombre": "Jetour X50 Premium 1.5T DCT",
+   "precio": 23990,
+   "ciudad": 8.7,
+   "ruta": 6.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 398,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-jetour-x50.html",
+    "f": "2025-10-16",
+    "v": ""
+   }
+  },
+  {
+   "id": "kardian_evo",
+   "nombre": "Renault Kardian Evolution 1.0 TCe 120 EDC",
+   "precio": 24800,
+   "ciudad": 6.1,
+   "ruta": 5.1,
+   "garantia": "3 años o 100.000 km",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "El precio es de setiembre de 2025. Confirmalo. Consumo medido por Autoblog en la Première Edition (mismo motor y caja).",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 10.1,
+    "b": 358,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+    "f": "2025-09-01"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025"
    }
   },
   {
@@ -6088,15 +12073,52 @@ const AUTOS = {
    }
   },
   {
+   "id": "tera_comf",
+   "nombre": "Volkswagen Tera Comfort 170 TSI 1.0 A/T",
+   "precio": 24990,
+   "ciudad": 7.2,
+   "ruta": 6.1,
+   "garantia": "3 años o 100.000 km",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido por Autoblog en la High.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 350,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+    "f": "2025-07-21"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+   }
+  },
+  {
    "id": "nivus_mt",
    "nombre": "Volkswagen Nivus Comfortline 170 TSI 1.0 M/T",
    "precio": 25690,
-   "ciudad": 7.0,
+   "ciudad": 7.2,
    "ruta": 5.5,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "aviso": "Consumo medido en otra versión: Volkswagen Nivus Comfortline 200 TSI.",
    "seg": "SUV chico",
    "eq": {
     "a": 6,
@@ -6120,40 +12142,6 @@ const AUTOS = {
     ],
     "n": 6,
     "u": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags"
-   }
-  },
-  {
-   "id": "kardian_evo",
-   "nombre": "Renault Kardian Evolution 1.0 TCe 120 EDC",
-   "precio": 25800,
-   "ciudad": 6.1,
-   "ruta": 5.1,
-   "garantia": "3 años o 100.000 km",
-   "cubierta": 100,
-   "hibrido": false,
-   "aviso": "El precio es de setiembre de 2025. Confirmalo. Consumo medido por Autoblog en la Première Edition (mismo motor y caja).",
-   "seg": "SUV chico",
-   "eq": {
-    "a": 6,
-    "s": [
-     "esc",
-     "cam",
-     "sens",
-     "cp"
-    ],
-    "p": 10.1,
-    "b": 358,
-    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
-    "f": "2025-09-01"
-   },
-   "nc": {
-    "o": "L",
-    "a": 2025,
-    "e": [
-     5
-    ],
-    "n": 6,
-    "u": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025"
    }
   },
   {
@@ -6219,6 +12207,46 @@ const AUTOS = {
    }
   },
   {
+   "id": "chevrgroovers15mt",
+   "nombre": "Chevrolet Groove RS 1.5 M/T",
+   "precio": 25990,
+   "ciudad": 7.1,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 436,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-chevrolet-groove.html",
+    "f": "2026-03-11",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-groove-4-airbags",
+    "t": ""
+   }
+  },
+  {
    "id": "magnitecvt",
    "nombre": "Nissan Magnite Advance 1.0 Turbo CVT",
    "precio": 26490,
@@ -6246,22 +12274,23 @@ const AUTOS = {
    }
   },
   {
-   "id": "tera_comf",
-   "nombre": "Volkswagen Tera Comfort 170 TSI 1.0 A/T",
-   "precio": 26790,
+   "id": "tera",
+   "nombre": "Volkswagen Tera High 170 TSI 1.0 A/T",
+   "precio": 26990,
    "ciudad": 7.2,
    "ruta": 6.1,
    "garantia": "3 años o 100.000 km",
-   "cubierta": 100,
-   "hibrido": false,
-   "aviso": "Consumo medido por Autoblog en la High.",
    "seg": "SUV chico",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
    "eq": {
     "a": 6,
     "s": [
      "esc",
      "aeb",
      "acc",
+     "bsm",
      "cam",
      "sens",
      "cp",
@@ -6286,12 +12315,12 @@ const AUTOS = {
    "id": "sonic",
    "nombre": "Chevrolet Sonic Premier 1.0 Turbo A/T",
    "precio": 26990,
-   "ciudad": 7.2,
-   "ruta": 5.6,
+   "ciudad": 6.9,
+   "ruta": 6.1,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "aviso": "Consumo medido en otra versión: Chevrolet Sonic RS 1.0 Turbo.",
    "seg": "SUV chico",
    "eq": {
     "a": 6,
@@ -6311,9 +12340,37 @@ const AUTOS = {
    }
   },
   {
+   "id": "nissamagnite10turbodarkarmourcvt",
+   "nombre": "Nissan Magnite 1.0 Turbo Dark Armour CVT",
+   "precio": 26990,
+   "ciudad": 6.5,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Nissan Magnite 1.0 Turbo Exclusive.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 336,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-nissan-magnite-dark-armour.html",
+    "f": "2026-03-12",
+    "v": ""
+   }
+  },
+  {
    "id": "kardian",
    "nombre": "Renault Kardian Techno 1.0 TCe 120 EDC",
-   "precio": 27500,
+   "precio": 27000,
    "ciudad": 6.1,
    "ruta": 5.1,
    "garantia": "3 años o 100.000 km",
@@ -6437,51 +12494,16 @@ const AUTOS = {
    }
   },
   {
-   "id": "tcross_mt",
-   "nombre": "Volkswagen T-Cross Trendline 170 TSI 1.0 M/T",
-   "precio": 28190,
-   "ciudad": 6.8,
-   "ruta": 5.6,
-   "garantia": "",
-   "cubierta": 100,
-   "hibrido": false,
-   "aviso": "Consumo estimado a partir de un auto parecido.",
-   "seg": "SUV chico",
-   "eq": {
-    "a": 6,
-    "s": [
-     "esc",
-     "cam",
-     "sens",
-     "cp",
-     "alea"
-    ],
-    "p": 10.1,
-    "b": 373,
-    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
-    "f": "2024-08-15"
-   },
-   "nc": {
-    "o": "L",
-    "a": 2024,
-    "e": [
-     5
-    ],
-    "n": 6,
-    "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
-   }
-  },
-  {
-   "id": "tera",
-   "nombre": "Volkswagen Tera High 170 TSI 1.0 A/T",
-   "precio": 28990,
+   "id": "tera_outfit",
+   "nombre": "Volkswagen Tera Outfit 170 TSI 1.0 A/T",
+   "precio": 27990,
    "ciudad": 7.2,
    "ruta": 6.1,
    "garantia": "3 años o 100.000 km",
-   "seg": "SUV chico",
    "cubierta": 135,
    "hibrido": false,
-   "aviso": "El precio es de setiembre de 2025. Confirmalo.",
+   "aviso": "Consumo medido por Autoblog en la High.",
+   "seg": "SUV chico",
    "eq": {
     "a": 6,
     "s": [
@@ -6507,6 +12529,122 @@ const AUTOS = {
     ],
     "n": 6,
     "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+   }
+  },
+  {
+   "id": "chevrsonicrs10turboat",
+   "nombre": "Chevrolet Sonic RS 1.0 Turbo A/T",
+   "precio": 27990,
+   "ciudad": 6.9,
+   "ruta": 6.1,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 392,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-chevrolet-sonic.html",
+    "f": "2026-05-08",
+    "v": ""
+   }
+  },
+  {
+   "id": "suzukjimny3puertas15glmt",
+   "nombre": "Suzuki Jimny 3 Puertas 1.5 GL M/T",
+   "precio": 27990,
+   "ciudad": 8.8,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Suzuki Jimny 1.5 GLX.",
+   "seg": "SUV chico"
+  },
+  {
+   "id": "kardian_iconic",
+   "nombre": "Renault Kardian Iconic 1.0 TCe 120 EDC",
+   "precio": 28000,
+   "ciudad": 6.1,
+   "ruta": 5.1,
+   "garantia": "3 años o 100.000 km",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio es de setiembre de 2025. Confirmalo. Consumo medido por Autoblog en la Première Edition (mismo motor y caja).",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 358,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+    "f": "2025-09-01"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025"
+   }
+  },
+  {
+   "id": "tcross_mt",
+   "nombre": "Volkswagen T-Cross Trendline 170 TSI 1.0 M/T",
+   "precio": 28190,
+   "ciudad": 6.9,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 373,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-volkswagen-t-cross-my2025.html",
+    "f": "2024-08-15"
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
    }
   },
   {
@@ -6549,12 +12687,12 @@ const AUTOS = {
    "id": "nivus",
    "nombre": "Volkswagen Nivus Comfortline 200 TSI 1.0 A/T",
    "precio": 28990,
-   "ciudad": 7.0,
+   "ciudad": 7.2,
    "ruta": 5.5,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo medido por Autoblog en el Nivus Highline 200 TSI 2021 (mismo motor).",
+   "aviso": "",
    "seg": "SUV chico",
    "eq": {
     "a": 6,
@@ -6583,15 +12721,43 @@ const AUTOS = {
    }
   },
   {
-   "id": "tera_outfit",
-   "nombre": "Volkswagen Tera Outfit 170 TSI 1.0 A/T",
-   "precio": 29990,
-   "ciudad": 7.2,
-   "ruta": 6.1,
-   "garantia": "3 años o 100.000 km",
-   "cubierta": 135,
+   "id": "nissamagnite10turboexclusivemt",
+   "nombre": "Nissan Magnite 1.0 Turbo Exclusive M/T",
+   "precio": 28990,
+   "ciudad": 6.5,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo medido por Autoblog en la High.",
+   "aviso": "Consumo medido en otra versión: Nissan Magnite 1.0 Turbo Exclusive.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 336,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
+    "f": "2025-07-16",
+    "v": ""
+   }
+  },
+  {
+   "id": "seatarona10tsistyleat",
+   "nombre": "Seat Arona 1.0 TSI Style A/T",
+   "precio": 28990,
+   "ciudad": 7.2,
+   "ruta": 5.5,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
    "seg": "SUV chico",
    "eq": {
     "a": 6,
@@ -6599,37 +12765,39 @@ const AUTOS = {
      "esc",
      "aeb",
      "acc",
+     "lka",
      "bsm",
-     "cam",
-     "sens",
      "cp",
      "alea"
     ],
-    "p": 10.1,
-    "b": 350,
-    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
-    "f": "2025-07-21"
+    "p": 10.25,
+    "b": 400,
+    "u": "https://www.autoblog.com.uy/2024/03/lanzamiento-seat-arona-10-tsi-at.html",
+    "f": "2024-03-04",
+    "v": ""
    },
    "nc": {
     "o": "L",
-    "a": 2025,
+    "a": 2018,
     "e": [
+     5,
      5
     ],
     "n": 6,
-    "u": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags"
+    "u": "https://www.latinncap.com/es/resultado/seat-arona-6-airbags-desde-01-09-2018-vin-vsszzzkjzkr021211",
+    "t": ""
    }
   },
   {
-   "id": "kardian_iconic",
-   "nombre": "Renault Kardian Iconic 1.0 TCe 120 EDC",
-   "precio": 30000,
+   "id": "renaukardianiconicccuero10tce120edc",
+   "nombre": "Renault Kardian Iconic (c/cuero) 1.0 TCe 120 EDC",
+   "precio": 29000,
    "ciudad": 6.1,
    "ruta": 5.1,
-   "garantia": "3 años o 100.000 km",
-   "cubierta": 135,
+   "garantia": "",
+   "cubierta": 100,
    "hibrido": false,
-   "aviso": "El precio es de setiembre de 2025. Confirmalo. Consumo medido por Autoblog en la Première Edition (mismo motor y caja).",
+   "aviso": "Consumo estimado a partir de un auto parecido.",
    "seg": "SUV chico",
    "eq": {
     "a": 6,
@@ -6662,7 +12830,7 @@ const AUTOS = {
   {
    "id": "tcross",
    "nombre": "Volkswagen T-Cross Trendline 200 TSI 1.0 A/T",
-   "precio": 30490,
+   "precio": 29490,
    "ciudad": 6.8,
    "ruta": 5.6,
    "garantia": "",
@@ -6695,6 +12863,126 @@ const AUTOS = {
    }
   },
   {
+   "id": "jeepavengerlimitedt200hybridmhev10cvt",
+   "nombre": "Jeep Avenger Limited T200 Hybrid MHEV 1.0 CVT",
+   "precio": 29990,
+   "ciudad": 6.9,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10,
+    "b": 321,
+    "u": "https://www.autoblog.com.uy/5027/08/lanzamiento-jeep-avenger-hybrid-mhev.html",
+    "f": "2026-08-25",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/",
+    "t": "Probaron el Avenger eléctrico."
+   }
+  },
+  {
+   "id": "nissamagnite10turboexclusivecvt",
+   "nombre": "Nissan Magnite 1.0 Turbo Exclusive CVT",
+   "precio": 29990,
+   "ciudad": 6.5,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": 336,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
+    "f": "2025-07-16",
+    "v": ""
+   }
+  },
+  {
+   "id": "kgmtivolidlx15tgdiat",
+   "nombre": "KGM Tivoli DLX 1.5 T-GDI A/T",
+   "precio": 30950,
+   "ciudad": 9.7,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 427,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-kgm-tivoli.html",
+    "f": "2025-05-10",
+    "v": ""
+   }
+  },
+  {
+   "id": "fiatpulseabarth13turbo270at6",
+   "nombre": "Fiat Pulse Abarth 1.3 Turbo 270 AT6",
+   "precio": 31690,
+   "ciudad": 7.8,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Pulse y Fastback Abarth 1.3 Turbo 270.",
+   "seg": "SUV chico",
+   "nc": {
+    "o": "L",
+    "a": 2023,
+    "e": [
+     2
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags",
+    "t": ""
+   }
+  },
+  {
    "id": "trackerltz",
    "nombre": "Chevrolet Tracker LTZ 1.2 Turbo A/T",
    "precio": 31990,
@@ -6723,15 +13011,39 @@ const AUTOS = {
    }
   },
   {
+   "id": "suzukjimny5puertas15glmt",
+   "nombre": "Suzuki Jimny 5 Puertas 1.5 GL M/T",
+   "precio": 31990,
+   "ciudad": 8.8,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Suzuki Jimny 1.5 GLX.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cp"
+    ],
+    "p": 7,
+    "b": 208,
+    "u": "https://www.autoblog.com.uy/2023/11/lanzamiento-suzuki-jimny-5-puertas.html",
+    "f": "2023-11-02",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
    "id": "nivus_high",
    "nombre": "Volkswagen Nivus Highline 200 TSI 1.0 A/T",
    "precio": 32990,
-   "ciudad": 7.0,
+   "ciudad": 7.2,
    "ruta": 5.5,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo medido por Autoblog en el Nivus Highline 200 TSI 2021 (mismo motor).",
+   "aviso": "Consumo medido en otra versión: Volkswagen Nivus Comfortline 200 TSI.",
    "seg": "SUV chico",
    "eq": {
     "a": 6,
@@ -6800,6 +13112,18 @@ const AUTOS = {
    }
   },
   {
+   "id": "suzukjimny3puertas15glxat",
+   "nombre": "Suzuki Jimny 3 Puertas 1.5 GLX A/T",
+   "precio": 32990,
+   "ciudad": 8.8,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en la versión de 2019.",
+   "seg": "SUV chico"
+  },
+  {
    "id": "tcross_comf",
    "nombre": "Volkswagen T-Cross Comfortline 200 TSI 1.0 A/T",
    "precio": 33290,
@@ -6865,6 +13189,101 @@ const AUTOS = {
    }
   },
   {
+   "id": "chevrtrackerrs12turboat",
+   "nombre": "Chevrolet Tracker RS 1.2 Turbo A/T",
+   "precio": 33990,
+   "ciudad": 7.7,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.0,
+    "b": 393,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-tracker-my2026.html",
+    "f": "2025-09-08",
+    "v": ""
+   }
+  },
+  {
+   "id": "volksnivusoutfit200tsi10at",
+   "nombre": "Volkswagen Nivus Outfit 200 TSI 1.0 A/T",
+   "precio": 33990,
+   "ciudad": 7.2,
+   "ruta": 5.5,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Volkswagen Nivus Comfortline 200 TSI.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 415,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+    "f": "2025-03-13",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "suzukjimny5puertas15glxat",
+   "nombre": "Suzuki Jimny 5 Puertas 1.5 GLX A/T",
+   "precio": 34990,
+   "ciudad": 8.8,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Suzuki Jimny 1.5 GLX.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 208,
+    "u": "https://www.autoblog.com.uy/2023/11/lanzamiento-suzuki-jimny-5-puertas.html",
+    "f": "2023-11-02",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
    "id": "yariscross",
    "nombre": "Toyota Yaris Cross Hybrid SEG 1.5 e-CVT",
    "precio": 35990,
@@ -6906,6 +13325,46 @@ const AUTOS = {
    }
   },
   {
+   "id": "volksnivusgts250tsi14at",
+   "nombre": "Volkswagen Nivus GTS 250 TSI 1.4 A/T",
+   "precio": 35990,
+   "ciudad": 7.7,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 415,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-volkswagen-nivus-gts.html",
+    "f": "2026-07-28",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags",
+    "t": ""
+   }
+  },
+  {
    "id": "tcross_high",
    "nombre": "Volkswagen T-Cross Highline 200 TSI 1.0 A/T",
    "precio": 36490,
@@ -6941,6 +13400,163 @@ const AUTOS = {
     ],
     "n": 6,
     "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024"
+   }
+  },
+  {
+   "id": "volkstcrossextreme200tsi10at",
+   "nombre": "Volkswagen T-Cross Extreme 200 TSI 1.0 A/T",
+   "precio": 37500,
+   "ciudad": 7.0,
+   "ruta": 5.5,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 414,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-volkswagen-t-cross-extreme.html",
+    "f": "2025-09-19",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024",
+    "t": ""
+   }
+  },
+  {
+   "id": "kgmtivolidlxplus15tgdiat",
+   "nombre": "KGM Tivoli DLX Plus 1.5 T-GDI A/T",
+   "precio": 45950,
+   "ciudad": 9.7,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9,
+    "b": 427,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-kgm-tivoli.html",
+    "f": "2025-05-10",
+    "v": ""
+   }
+  },
+  {
+   "id": "audiq3advanced14tfsistronic",
+   "nombre": "Audi Q3 Advanced 1.4 TFSI",
+   "precio": 68000,
+   "ciudad": 6.9,
+   "ruta": 5.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico"
+  },
+  {
+   "id": "mercegla2204maticprogressive8gdct",
+   "nombre": "Mercedes-Benz GLA 220 4MATIC Progressive 8G-DCT",
+   "precio": 68990,
+   "ciudad": 8.1,
+   "ruta": 6.5,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 425,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-mercedes-benz-gla-220.html",
+    "f": "2026-10-06",
+    "v": ""
+   }
+  },
+  {
+   "id": "audiq3advancedplus14tfsistronic",
+   "nombre": "Audi Q3 Advanced Plus 1.4 TFSI",
+   "precio": 76000,
+   "ciudad": 6.9,
+   "ruta": 5.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico"
+  },
+  {
+   "id": "audiq3sportbacksline14tfsistronic",
+   "nombre": "Audi Q3 Sportback S line 1.4 TFSI",
+   "precio": 84000,
+   "ciudad": 6.9,
+   "ruta": 5.4,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV chico"
+  },
+  {
+   "id": "mercegla354maticamgspeedshiftdct8g",
+   "nombre": "Mercedes-Benz GLA 35 4MATIC",
+   "precio": 107990,
+   "ciudad": 9.6,
+   "ruta": 7.8,
+   "garantia": "",
+   "cubierta": 100,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV chico",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 435,
+    "u": "https://www.autoblog.com.uy/2023/06/lanzamiento-mercedes-benz-gla-facelift.html",
+    "f": "2023-06-23",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
    }
   },
   {
@@ -6998,9 +13614,36 @@ const AUTOS = {
    }
   },
   {
+   "id": "jetoux70comfort15tmt",
+   "nombre": "Jetour X70 Comfort 1.5T M/T",
+   "precio": 21990,
+   "ciudad": 9.2,
+   "ruta": 7.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-jetour-x70-comfort-15t-mt.html",
+    "f": "2025-06-02",
+    "v": ""
+   }
+  },
+  {
    "id": "duster",
    "nombre": "Renault Duster Intens Plus 1.6 SCe M/T",
-   "precio": 25800,
+   "precio": 24500,
    "ciudad": 7.3,
    "ruta": 5.6,
    "garantia": "3 años o 100.000 km",
@@ -7034,7 +13677,7 @@ const AUTOS = {
   {
    "id": "duster_cvt",
    "nombre": "Renault Duster Intens Plus 1.6 SCe CVT",
-   "precio": 26800,
+   "precio": 24990,
    "ciudad": 7.5,
    "ruta": 5.7,
    "garantia": "3 años o 100.000 km",
@@ -7063,6 +13706,61 @@ const AUTOS = {
     ],
     "n": 2,
     "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+   }
+  },
+  {
+   "id": "jetoux70luxury15tmt",
+   "nombre": "Jetour X70 Luxury 1.5T M/T",
+   "precio": 25990,
+   "ciudad": 9.2,
+   "ruta": 7.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-jetour-x70-my2025-facelift.html",
+    "f": "2025-02-25",
+    "v": ""
+   }
+  },
+  {
+   "id": "bestut9015tluxury7dct",
+   "nombre": "Bestune T90 1.5T Luxury 7DCT",
+   "precio": 26900,
+   "ciudad": 8.8,
+   "ruta": 6.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "alea"
+    ],
+    "p": 12.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/05/lanzamiento-bestune-t90.html",
+    "f": "2024-05-28",
+    "v": ""
    }
   },
   {
@@ -7102,15 +13800,42 @@ const AUTOS = {
    }
   },
   {
+   "id": "cherym715tmt",
+   "nombre": "Chery M7 1.5T M/T",
+   "precio": 26990,
+   "ciudad": 8.9,
+   "ruta": 6.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": "193",
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-chery-m7.html",
+    "f": "2025-08-26",
+    "v": ""
+   }
+  },
+  {
    "id": "wrvsport",
    "nombre": "Honda WR-V Sport 1.5 CVT",
    "precio": 27900,
-   "ciudad": 7.1,
-   "ruta": 6.6,
+   "ciudad": 6.7,
+   "ruta": 5.4,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Honda WR-V EX-L 1.5.",
    "seg": "SUV",
    "eq": {
     "a": 6,
@@ -7205,6 +13930,64 @@ const AUTOS = {
    }
   },
   {
+   "id": "baicx55e15comfort",
+   "nombre": "BAIC X55e 1.5 Comfort",
+   "precio": 27990,
+   "ciudad": 4.4,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo medido en otra versión: BAIC X55e 1.5 Luxury.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 350,
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-baic-x55-rehev.html",
+    "f": "2026-08-24",
+    "v": ""
+   }
+  },
+  {
+   "id": "omodaomoda5shsluxury15tdht",
+   "nombre": "Omoda 5 SHS Luxury 1.5T DHT",
+   "precio": 27990,
+   "ciudad": 4.8,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 442,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-omoda-5-shs.html",
+    "f": "2025-08-04",
+    "v": ""
+   }
+  },
+  {
    "id": "fastbackimp",
    "nombre": "Fiat Fastback Impetus T200 1.0 CVT",
    "precio": 28990,
@@ -7241,6 +14024,33 @@ const AUTOS = {
    }
   },
   {
+   "id": "gacemzoom15tgbat",
+   "nombre": "GAC Emzoom 1.5 T GB+ A/T",
+   "precio": 29490,
+   "ciudad": 8.3,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: GAC Emzoom 1.5 T R-Style.",
+   "seg": "SUV",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 341,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-emzoom.html",
+    "f": "2024-11-13",
+    "v": ""
+   }
+  },
+  {
    "id": "creta",
    "nombre": "Hyundai Creta Safe 1.0 T-GDi A/T",
    "precio": 29990,
@@ -7270,13 +14080,13 @@ const AUTOS = {
    "id": "wrv",
    "nombre": "Honda WR-V EX 1.5 CVT",
    "precio": 29990,
-   "ciudad": 7.0,
-   "ruta": 6.6,
+   "ciudad": 6.7,
+   "ruta": 5.4,
    "garantia": "3 años o 100.000 km",
    "seg": "SUV",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Honda WR-V EX-L 1.5.",
    "eq": {
     "a": 6,
     "s": [
@@ -7324,12 +14134,12 @@ const AUTOS = {
    "id": "renegade",
    "nombre": "Jeep Renegade Altitude 1.3 T270 A/T",
    "precio": 29990,
-   "ciudad": 7.6,
-   "ruta": 6.8,
+   "ciudad": 7.8,
+   "ruta": 6.3,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Jeep Renegade Longitude.",
    "seg": "SUV",
    "eq": {
     "a": 7,
@@ -7397,6 +14207,156 @@ const AUTOS = {
    }
   },
   {
+   "id": "baicx55e15luxury",
+   "nombre": "BAIC X55e 1.5 Luxury",
+   "precio": 29990,
+   "ciudad": 4.4,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 350,
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-baic-x55-rehev.html",
+    "f": "2026-08-24",
+    "v": ""
+   }
+  },
+  {
+   "id": "cherym715tdct",
+   "nombre": "Chery M7 1.5T DCT",
+   "precio": 29990,
+   "ciudad": 9.0,
+   "ruta": 7.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": "193",
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-chery-m7.html",
+    "f": "2025-08-26",
+    "v": ""
+   }
+  },
+  {
+   "id": "jetoux70luxury15tdct",
+   "nombre": "Jetour X70 Luxury 1.5T DCT",
+   "precio": 29990,
+   "ciudad": 9.2,
+   "ruta": 7.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-jetour-x70-my2025-facelift.html",
+    "f": "2025-02-25",
+    "v": ""
+   }
+  },
+  {
+   "id": "soueas07luxury15t230ttcimt",
+   "nombre": "Soueast S07 Luxury 1.5T 230T TCI M/T",
+   "precio": 29990,
+   "ciudad": 9.2,
+   "ruta": 7.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-soueast-s07.html",
+    "f": "2025-12-03",
+    "v": ""
+   }
+  },
+  {
+   "id": "suzukvitaraacrosshybrid15dualjetshvsglx",
+   "nombre": "Suzuki Vitara Across Hybrid 1.5 Dualjet SHVS GLX A/T",
+   "precio": 29990,
+   "ciudad": 6.0,
+   "ruta": 4.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 333,
+    "u": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-vitara-across-hybrid.html",
+    "f": "2026-12-04",
+    "v": ""
+   }
+  },
+  {
    "id": "duster_iconic",
    "nombre": "Renault Duster Iconic Plus 1.6 SCe CVT",
    "precio": 30800,
@@ -7430,6 +14390,38 @@ const AUTOS = {
     ],
     "n": 2,
     "u": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags"
+   }
+  },
+  {
+   "id": "bestut9015tpremium7dct",
+   "nombre": "Bestune T90 1.5T Premium 7DCT",
+   "precio": 30900,
+   "ciudad": 8.8,
+   "ruta": 6.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 12.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/05/lanzamiento-bestune-t90.html",
+    "f": "2024-05-28",
+    "v": ""
    }
   },
   {
@@ -7476,12 +14468,12 @@ const AUTOS = {
    "id": "duster_t",
    "nombre": "Renault Duster Iconic Plus 1.3 TCe CVT",
    "precio": 31200,
-   "ciudad": 7.5,
-   "ruta": 5.7,
+   "ciudad": 7.1,
+   "ruta": 5.3,
    "garantia": "3 años o 100.000 km",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
+   "aviso": "Consumo medido en otra versión: Renault Duster 1.3 CVT.",
    "seg": "SUV",
    "eq": {
     "a": 6,
@@ -7512,12 +14504,12 @@ const AUTOS = {
    "id": "wrvexl",
    "nombre": "Honda WR-V EX-L 1.5 CVT",
    "precio": 31900,
-   "ciudad": 7.1,
-   "ruta": 6.6,
+   "ciudad": 6.7,
+   "ruta": 5.4,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "SUV",
    "eq": {
     "a": 6,
@@ -7609,6 +14601,99 @@ const AUTOS = {
    }
   },
   {
+   "id": "gacgs4maxhev20dht",
+   "nombre": "GAC GS4 Max HEV 2.0 DHT",
+   "precio": 31990,
+   "ciudad": 4.4,
+   "ruta": 5.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 638,
+    "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-gac-gs4-max.html",
+    "f": "2026-09-17",
+    "v": ""
+   }
+  },
+  {
+   "id": "omodaomoda5shspremium15tdht",
+   "nombre": "Omoda 5 SHS Premium 1.5T DHT",
+   "precio": 31990,
+   "ciudad": 4.8,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 442,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-omoda-5-shs.html",
+    "f": "2025-08-04",
+    "v": ""
+   }
+  },
+  {
+   "id": "soueas07luxury15t230ttci6dct",
+   "nombre": "Soueast S07 Luxury 1.5T 230T TCI 6DCT",
+   "precio": 32490,
+   "ciudad": 9.2,
+   "ruta": 7.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-soueast-s07.html",
+    "f": "2025-12-03",
+    "v": ""
+   }
+  },
+  {
    "id": "cretalim",
    "nombre": "Hyundai Creta Limited 1.0 T-GDi A/T",
    "precio": 32990,
@@ -7637,6 +14722,76 @@ const AUTOS = {
     "b": 422,
     "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-hyundai-creta-my2025.html",
     "f": "2025-04-02"
+   }
+  },
+  {
+   "id": "gacemzoom15tglat",
+   "nombre": "GAC Emzoom 1.5 T GL+ A/T",
+   "precio": 32990,
+   "ciudad": 8.3,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: GAC Emzoom 1.5 T R-Style.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 341,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-emzoom.html",
+    "f": "2024-11-13",
+    "v": ""
+   }
+  },
+  {
+   "id": "fiatfastbackabarth13turbo270at6",
+   "nombre": "Fiat Fastback Abarth 1.3 Turbo 270 AT6",
+   "precio": 33690,
+   "ciudad": 7.8,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Pulse y Fastback Abarth 1.3 Turbo 270.",
+   "seg": "SUV",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 600,
+    "u": "https://www.autoblog.com.uy/2024/02/lanzamiento-fiat-fastback-my2024.html",
+    "f": "2024-02-02",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2026,
+    "e": [
+     0
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags",
+    "t": ""
    }
   },
   {
@@ -7714,12 +14869,12 @@ const AUTOS = {
    "id": "hrv",
    "nombre": "Honda HR-V EX-L 1.5 CVT",
    "precio": 34900,
-   "ciudad": 6.8,
-   "ruta": 6.1,
+   "ciudad": 7.0,
+   "ruta": 5.4,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "",
    "seg": "SUV",
    "eq": {
     "a": 6,
@@ -7744,12 +14899,12 @@ const AUTOS = {
    "id": "compass",
    "nombre": "Jeep Compass Sport 1.3 T270 A/T",
    "precio": 34990,
-   "ciudad": 8.4,
-   "ruta": 7.0,
+   "ciudad": 8.6,
+   "ruta": 6.6,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Jeep Compass Limited.",
    "seg": "SUV",
    "eq": {
     "a": 6,
@@ -7765,6 +14920,82 @@ const AUTOS = {
     "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-jeep-compass-my2025.html",
     "f": "2025-02-26"
    }
+  },
+  {
+   "id": "dongfhugehev15tdecvt",
+   "nombre": "Dongfeng Huge HEV 1.5TD e-CVT",
+   "precio": 34990,
+   "ciudad": 5.2,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 375,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-dongfeng-huge-hev.html",
+    "f": "2025-07-04",
+    "v": ""
+   }
+  },
+  {
+   "id": "gacemzoom15trstyleat",
+   "nombre": "GAC Emzoom 1.5 T R-Style A/T",
+   "precio": 34990,
+   "ciudad": 8.3,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 341,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-emzoom.html",
+    "f": "2024-11-13",
+    "v": ""
+   }
+  },
+  {
+   "id": "mazdacx3020skyactivg2wdcoreat",
+   "nombre": "Mazda CX-30 2.0 SKYACTIV-G 2WD Core A/T",
+   "precio": 34990,
+   "ciudad": 7.3,
+   "ruta": 5.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mazda CX-30 2.0 High.",
+   "seg": "SUV"
   },
   {
    "id": "boreal_evo",
@@ -7845,6 +15076,191 @@ const AUTOS = {
    }
   },
   {
+   "id": "fordbroncosportbigbend15ecoboost4wdat",
+   "nombre": "Ford Bronco Sport Big Bend 1.5 EcoBoost 4WD A/T",
+   "precio": 36990,
+   "ciudad": 9.0,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV"
+  },
+  {
+   "id": "fortht5evohevluxury15tddht",
+   "nombre": "Forthing T5 Evo HEV Luxury 1.5TD DHT",
+   "precio": 36990,
+   "ciudad": 4.8,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-t5-hev.html",
+    "f": "2025-06-26",
+    "v": ""
+   }
+  },
+  {
+   "id": "gwmhavalh6hevdeluxe15gditdht",
+   "nombre": "GWM Haval H6 HEV Deluxe 1.5 GDIT DHT",
+   "precio": 36990,
+   "ciudad": 4.7,
+   "ruta": 5.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 407,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-gwm-haval-h6-hev-my2026.html",
+    "f": "2025-10-09",
+    "v": ""
+   }
+  },
+  {
+   "id": "mitsueclipsecrossblackedition15dit2wdcv",
+   "nombre": "Mitsubishi Eclipse Cross Black Edition 1.5 DIT 2WD CVT",
+   "precio": 36990,
+   "ciudad": 8.2,
+   "ruta": 7.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 8,
+    "b": 378,
+    "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-mitsubishi-eclipse-cross.html",
+    "f": "2025-08-27",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     4,
+     3
+    ],
+    "n": 3,
+    "u": "https://www.latinncap.com/es/resultado/mitsubishi-eclipse-cross-3-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "peuge2008hybrid12145gtedcs6",
+   "nombre": "Peugeot 2008 Hybrid 1.2 145 GT e-DCS6",
+   "precio": 36990,
+   "ciudad": 4.6,
+   "ruta": 5.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10,
+    "b": 434,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-peugeot-2008-hybrid.html",
+    "f": "2025-05-23",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     1
+    ],
+    "n": 4,
+    "u": "https://www.latinncap.com/es/resultado/peugeot-2008-4-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "baicbj30e15tdht2wd",
+   "nombre": "BAIC BJ30e 1.5T DHT 2WD",
+   "precio": 38900,
+   "ciudad": 4.5,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo medido en otra versión: BAIC BJ30e 1.5T DHT AWD.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 560,
+    "u": "https://www.autoblog.com.uy/5026/11/lanzamiento-baic-bj30e.html",
+    "f": "2026-03-17",
+    "v": ""
+   }
+  },
+  {
    "id": "corollacross",
    "nombre": "Toyota Corolla Cross Hybrid XEI 1.8 e-CVT",
    "precio": 38990,
@@ -7871,6 +15287,35 @@ const AUTOS = {
     "b": 440,
     "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
     "f": "2025-08-19"
+   }
+  },
+  {
+   "id": "fortht5evohevexclusive15tddht",
+   "nombre": "Forthing T5 Evo HEV Exclusive 1.5TD DHT",
+   "precio": 39590,
+   "ciudad": 4.8,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 300,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-t5-hev.html",
+    "f": "2025-06-26",
+    "v": ""
    }
   },
   {
@@ -7908,6 +15353,65 @@ const AUTOS = {
     ],
     "n": null,
     "u": "https://news.euroncap.com/images-and-videos/all/hyundai-kona---euro-ncap-2023-results---4-stars/s/8f489793-0cc1-4801-a788-d97aa89a5c1c"
+   }
+  },
+  {
+   "id": "renauarkanaespritalpineetechhybrid13tce",
+   "nombre": "Renault Arkana esprit Alpine E-Tech Hybrid 1.3 TCe EDC",
+   "precio": 39990,
+   "ciudad": 6.5,
+   "ruta": 5.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.3,
+    "b": 480,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-renault-arkana-e-tech.html",
+    "f": "2025-03-10",
+    "v": ""
+   }
+  },
+  {
+   "id": "mazdacx3020skyactivg2wdcarboneditioncor",
+   "nombre": "Mazda CX-30 2.0 SKYACTIV-G 2WD Carbon Edition Core Plus A/T",
+   "precio": 40990,
+   "ciudad": 7.3,
+   "ruta": 5.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mazda CX-30 2.0 High.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8.8,
+    "b": 430,
+    "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-mazda-cx-30-carbon-edition.html",
+    "f": "2024-10-07",
+    "v": ""
    }
   },
   {
@@ -7989,6 +15493,39 @@ const AUTOS = {
    }
   },
   {
+   "id": "baicbj30e15tdhtawd",
+   "nombre": "BAIC BJ30e 1.5T DHT AWD",
+   "precio": 41900,
+   "ciudad": 4.5,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.6,
+    "b": 560,
+    "u": "https://www.autoblog.com.uy/5026/11/lanzamiento-baic-bj30e.html",
+    "f": "2026-03-17",
+    "v": ""
+   }
+  },
+  {
    "id": "corollacross_seg",
    "nombre": "Toyota Corolla Cross Hybrid SEG 1.8 e-CVT",
    "precio": 41990,
@@ -8018,6 +15555,39 @@ const AUTOS = {
     "b": 440,
     "u": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
     "f": "2025-08-19"
+   }
+  },
+  {
+   "id": "fordterritorytitaniumhybrid15t2dht",
+   "nombre": "Ford Territory Titanium Hybrid 1.5 T 2DHT",
+   "precio": 42990,
+   "ciudad": 5.6,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.0,
+    "b": 448,
+    "u": "https://www.autoblog.com.uy/2025/11/lanzamiento-ford-territory-hybrid.html",
+    "f": "2025-11-24",
+    "v": ""
    }
   },
   {
@@ -8061,6 +15631,973 @@ const AUTOS = {
    }
   },
   {
+   "id": "peuge3008hybrid12145allureedcs6",
+   "nombre": "Peugeot 3008 Hybrid 1.2 145 Allure e-DCS6",
+   "precio": 43490,
+   "ciudad": 5.6,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo medido en otra versión: Peugeot 3008 Hybrid 1.2 145 GT.",
+   "seg": "SUV"
+  },
+  {
+   "id": "hyundkonahybridlimited16gdidct",
+   "nombre": "Hyundai Kona Hybrid Limited 1.6 GDi DCT",
+   "precio": 43990,
+   "ciudad": 4.1,
+   "ruta": 4.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo medido en otra versión: Hyundai Kona Hybrid Limited 1.6 GDi.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 466,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-hyundai-kona-hybrid-my2027.html",
+    "f": "2026-11-30",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2023,
+    "e": [
+     4
+    ],
+    "n": null,
+    "u": "https://news.euroncap.com/images-and-videos/all/hyundai-kona---euro-ncap-2023-results---4-stars/s/8f489793-0cc1-4801-a788-d97aa89a5c1c",
+    "t": ""
+   }
+  },
+  {
+   "id": "kgmtorreshybriddlx15tgdi2wdedht",
+   "nombre": "KGM Torres Hybrid DLX 1.5 T-GDI 2WD e-DHT",
+   "precio": 44950,
+   "ciudad": 5.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 599,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-kgm-torres-hybrid.html",
+    "f": "2026-02-23",
+    "v": ""
+   }
+  },
+  {
+   "id": "jeepcompasslimited13t270at6fwd",
+   "nombre": "Jeep Compass Limited 1.3 T270 AT6 FWD",
+   "precio": 44990,
+   "ciudad": 8.6,
+   "ruta": 6.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 390,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-jeep-compass-my2025.html",
+    "f": "2025-02-26",
+    "v": ""
+   }
+  },
+  {
+   "id": "mazdacx3020skyactivg2wdhighplusat",
+   "nombre": "Mazda CX-30 2.0 SKYACTIV-G 2WD High Plus A/T",
+   "precio": 44990,
+   "ciudad": 7.3,
+   "ruta": 5.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mazda CX-30 2.0 High.",
+   "seg": "SUV"
+  },
+  {
+   "id": "subarcrosstrek20ileboxercvteyesightlb",
+   "nombre": "Subaru Crosstrek 2.0i-L e-Boxer CVT EyeSight (LB)",
+   "precio": 45800,
+   "ciudad": 7.8,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo medido en otra versión: Subaru Crosstrek 2.0i-S e-Boxer.",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2023/06/lanzamiento-subaru-crosstrek.html",
+    "f": "2023-06-26",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "hondazrvehevtouring20ecvt2wd",
+   "nombre": "Honda ZR-V e:HEV Touring 2.0 E-CVT 2WD",
+   "precio": 45900,
+   "ciudad": 4.1,
+   "ruta": 5.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 380,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-honda-zr-v-ehev.html",
+    "f": "2026-07-13",
+    "v": ""
+   }
+  },
+  {
+   "id": "chevrequinox15trsfwdat",
+   "nombre": "Chevrolet Equinox 1.5 T RS FWD A/T",
+   "precio": 45990,
+   "ciudad": 9.4,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "mazdacx3020skyactivg2wdcarboneditionhig",
+   "nombre": "Mazda CX-30 2.0 SKYACTIV-G 2WD Carbon Edition High Plus A/T",
+   "precio": 45990,
+   "ciudad": 7.3,
+   "ruta": 5.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mazda CX-30 2.0 High.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 430,
+    "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-mazda-cx-30-carbon-edition.html",
+    "f": "2024-10-07",
+    "v": ""
+   }
+  },
+  {
+   "id": "volkstiguanlife250tsi14automatic",
+   "nombre": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic",
+   "precio": 45990,
+   "ciudad": 7.5,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Volkswagen Tiguan R-Line 250 TSI 1.4 Automatic.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.9,
+    "b": 652,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tiguan.html",
+    "f": "2025-07-29",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-tiguan-6-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "fordbroncosportwildtrak20ecoboost4wdat",
+   "nombre": "Ford Bronco Sport Wildtrak 2.0 EcoBoost 4WD A/T",
+   "precio": 46990,
+   "ciudad": 10.7,
+   "ruta": 7.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV"
+  },
+  {
+   "id": "nissaqashqai13texclusiveawdcvt",
+   "nombre": "Nissan Qashqai 1.3 T Exclusive AWD CVT",
+   "precio": 46990,
+   "ciudad": 7.3,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 504,
+    "u": "https://www.autoblog.com.uy/2025/03/lanzamiento-nissan-qashqai-my2025.html",
+    "f": "2025-03-17",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/nissan-qashqai-6-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "peuge3008hybrid12145gtedcs6",
+   "nombre": "Peugeot 3008 Hybrid 1.2 145 GT e-DCS6",
+   "precio": 48490,
+   "ciudad": 5.6,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 520,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-peugeot-3008-hybrid.html",
+    "f": "2025-05-23",
+    "v": ""
+   }
+  },
+  {
+   "id": "kgmtorreshybridhigh15tgdi2wdedht",
+   "nombre": "KGM Torres Hybrid High 1.5 T-GDI 2WD e-DHT",
+   "precio": 48950,
+   "ciudad": 5.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 599,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-kgm-torres-hybrid.html",
+    "f": "2026-02-23",
+    "v": ""
+   }
+  },
+  {
+   "id": "chevrequinox15tpremierawdat",
+   "nombre": "Chevrolet Equinox 1.5 T Premier AWD A/T",
+   "precio": 48990,
+   "ciudad": 9.4,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "toyotcorollacrossseg20cvt",
+   "nombre": "Toyota Corolla Cross SEG 2.0 CVT",
+   "precio": 48990,
+   "ciudad": 7.4,
+   "ruta": 6.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "volkstiguanlife250tsi14automaticctechos",
+   "nombre": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic (c/techo solar)",
+   "precio": 48990,
+   "ciudad": 7.5,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Volkswagen Tiguan R-Line 250 TSI 1.4 Automatic.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.9,
+    "b": 652,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tiguan.html",
+    "f": "2025-07-29",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-tiguan-6-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "hyundtucsonhybridsafe16tgdi2wdat",
+   "nombre": "Hyundai Tucson Hybrid Safe 1.6 T-GDi 2WD A/T",
+   "precio": 49990,
+   "ciudad": 5.0,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo medido en otra versión: Hyundai Tucson Hybrid 2WD.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 582,
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-hyundai-tucson-hybrid-safe.html",
+    "f": "2026-08-18",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-tucson-6-airbags-2025",
+    "t": ""
+   }
+  },
+  {
+   "id": "mazdacx3025skyactivgawdhighat",
+   "nombre": "Mazda CX-30 2.5 SKYACTIV-G AWD High A/T",
+   "precio": 49990,
+   "ciudad": 8.8,
+   "ruta": 6.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en la versión de 2021.",
+   "seg": "SUV"
+  },
+  {
+   "id": "mazdacx525eskyactivgmhev2wdactiveat",
+   "nombre": "Mazda CX-5 2.5 e-Skyactiv G MHEV 2WD Active A/T",
+   "precio": 49990,
+   "ciudad": 8.5,
+   "ruta": 6.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.9,
+    "b": 583,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+    "f": "2026-10-22",
+    "v": ""
+   }
+  },
+  {
+   "id": "nissaxtrail15epowere4orceadvance",
+   "nombre": "Nissan X-Trail 1.5 e-Power e-4ORCE Advance",
+   "precio": 49990,
+   "ciudad": 4.8,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 8,
+    "b": 575,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-x-trail-e-power.html",
+    "f": "2026-07-14",
+    "v": ""
+   }
+  },
+  {
+   "id": "mazdacx3025skyactivgawdcarboneditionhig",
+   "nombre": "Mazda CX-30 2.5 SKYACTIV-G AWD Carbon Edition High Plus A/T",
+   "precio": 50990,
+   "ciudad": 8.8,
+   "ruta": 6.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mazda CX-30 2.5 SKYACTIV-G AWD High.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 430,
+    "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-mazda-cx-30-carbon-edition.html",
+    "f": "2024-10-07",
+    "v": ""
+   }
+  },
+  {
+   "id": "renaukoleosetechhybrid15t3dht2wd",
+   "nombre": "Renault Koleos E-Tech Hybrid 1.5T 3-DHT 2WD",
+   "precio": 51990,
+   "ciudad": 4.7,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 633,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-koleos-e-tech-hybrid.html",
+    "f": "2025-09-12",
+    "v": ""
+   }
+  },
+  {
+   "id": "volkstiguanrline250tsi14automatic",
+   "nombre": "Volkswagen Tiguan R-Line 250 TSI 1.4 Automatic",
+   "precio": 52790,
+   "ciudad": 7.5,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.0,
+    "b": 652,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tiguan.html",
+    "f": "2025-07-29",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-tiguan-6-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "peuge5008hybrid12145gtedcs6",
+   "nombre": "Peugeot 5008 Hybrid 1.2 145 GT e-DCS6",
+   "precio": 52990,
+   "ciudad": 7.1,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": "259",
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-peugeot-5008-hybrid.html",
+    "f": "2025-05-23",
+    "v": ""
+   }
+  },
+  {
+   "id": "subarcrosstrek20iseboxercvteyesightji",
+   "nombre": "Subaru Crosstrek 2.0i-S e-Boxer CVT EyeSight (JI)",
+   "precio": 53800,
+   "ciudad": 7.8,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2023/06/lanzamiento-subaru-crosstrek.html",
+    "f": "2023-06-26",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "kgmtorreshybridlimited15tgdi2wdedht",
+   "nombre": "KGM Torres Hybrid Limited 1.5 T-GDI 2WD e-DHT",
+   "precio": 53950,
+   "ciudad": 5.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 599,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-kgm-torres-hybrid.html",
+    "f": "2026-02-23",
+    "v": ""
+   }
+  },
+  {
+   "id": "kgmactyonhybridhigh15tgdi2wdedht",
+   "nombre": "KGM Actyon Hybrid High 1.5 T-GDI 2WD e-DHT",
+   "precio": 53950,
+   "ciudad": 6.2,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo medido en otra versión: KGM Actyon Hybrid Limited 1.5 T-GDI 2WD e-DHT.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 668,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-kgm-actyon-hybrid.html",
+    "f": "2026-03-06",
+    "v": ""
+   }
+  },
+  {
+   "id": "mazdacx525eskyactivgmhev2wdcoreat",
+   "nombre": "Mazda CX-5 2.5 e-Skyactiv G MHEV 2WD Core A/T",
+   "precio": 53990,
+   "ciudad": 8.5,
+   "ruta": 6.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.9,
+    "b": 583,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+    "f": "2026-10-22",
+    "v": ""
+   }
+  },
+  {
+   "id": "jeepcommanderlimited13t270at6fwd",
+   "nombre": "Jeep Commander Limited 1.3 T270 AT6 FWD",
+   "precio": 54990,
+   "ciudad": 8.5,
+   "ruta": 7.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": "233",
+    "u": "https://www.autoblog.com.uy/2023/11/lanzamiento-jeep-commander-limited-13.html",
+    "f": "2023-11-08",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "nissaxtrail15epowere4orceexclusive",
+   "nombre": "Nissan X-Trail 1.5 e-Power e-4ORCE Exclusive",
+   "precio": 54990,
+   "ciudad": 4.8,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo medido en otra versión: Nissan X-Trail 1.5 e-Power e-4ORCE Advance.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 575,
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-x-trail-e-power.html",
+    "f": "2026-07-14",
+    "v": ""
+   }
+  },
+  {
+   "id": "subarcrosstrek20ilcvteyesightwi",
+   "nombre": "Subaru Crosstrek 2.0i-L CVT EyeSight (WI)",
+   "precio": 56000,
+   "ciudad": 7.8,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm"
+    ],
+    "p": null,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2023/06/lanzamiento-subaru-crosstrek.html",
+    "f": "2023-06-26",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "kgmactyonhybridlimited15tgdi2wdedht",
+   "nombre": "KGM Actyon Hybrid Limited 1.5 T-GDI 2WD e-DHT",
+   "precio": 57950,
+   "ciudad": 6.2,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 668,
+    "u": "https://www.autoblog.com.uy/2026/03/lanzamiento-kgm-actyon-hybrid.html",
+    "f": "2026-03-06",
+    "v": ""
+   }
+  },
+  {
+   "id": "subarcrosstrek20iscvteyesightji",
+   "nombre": "Subaru Crosstrek 2.0i-S CVT EyeSight (JI)",
+   "precio": 58800,
+   "ciudad": 7.8,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2023/06/lanzamiento-subaru-crosstrek.html",
+    "f": "2023-06-26",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
    "id": "rav4",
    "nombre": "Toyota RAV4 Hybrid S Plus 2.5 e-CVT 2WD",
    "precio": 58990,
@@ -8100,6 +16637,2453 @@ const AUTOS = {
    }
   },
   {
+   "id": "jeepcommanderoverland13t270at6fwd",
+   "nombre": "Jeep Commander Overland 1.3 T270 AT6 FWD",
+   "precio": 58990,
+   "ciudad": 8.5,
+   "ruta": 7.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": "233",
+    "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-jeep-commander.html",
+    "f": "2022-06-23",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "hyundtucsonhybridlimited16tgdi2wdat",
+   "nombre": "Hyundai Tucson Hybrid Limited 1.6 T-GDi 2WD A/T",
+   "precio": 59990,
+   "ciudad": 5.0,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 582,
+    "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-hyundai-tucson-hybrid.html",
+    "f": "2024-10-14",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-tucson-6-airbags-2025",
+    "t": ""
+   }
+  },
+  {
+   "id": "kiasportagehevxlineplus16tgdiat2wd",
+   "nombre": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T 2WD",
+   "precio": 59990,
+   "ciudad": 4.3,
+   "ruta": 4.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 586,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-kia-sportage-hev-facelift.html",
+    "f": "2025-12-09",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/kia-sportage-6-airbags-2025",
+    "t": ""
+   }
+  },
+  {
+   "id": "minicountrymancclassic15tdkgsteptronic",
+   "nombre": "MINI Countryman C Classic 1.5 T",
+   "precio": 59990,
+   "ciudad": 7.1,
+   "ruta": 5.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Countryman C Classic Plus.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 450,
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-mini-countryman-c.html",
+    "f": "2024-06-25",
+    "v": ""
+   }
+  },
+  {
+   "id": "jeepcompassblackhawk20t400gmeat9awd",
+   "nombre": "Jeep Compass Blackhawk 2.0 T400 GME AT9 AWD",
+   "precio": 61490,
+   "ciudad": 10.0,
+   "ruta": 7.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 390,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-jeep-compass-blackhawk-20.html",
+    "f": "2025-05-28",
+    "v": ""
+   }
+  },
+  {
+   "id": "mazdacx525eskyactivgmhevawdhighat",
+   "nombre": "Mazda CX-5 2.5 e-Skyactiv G MHEV AWD High A/T",
+   "precio": 61990,
+   "ciudad": 9.2,
+   "ruta": 7.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.9,
+    "b": 583,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+    "f": "2026-10-22",
+    "v": ""
+   }
+  },
+  {
+   "id": "minicountrymancclassicplus15tdkgsteptr",
+   "nombre": "MINI Countryman C Classic Plus 1.5 T",
+   "precio": 63990,
+   "ciudad": 7.1,
+   "ruta": 5.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 450,
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-mini-countryman-c.html",
+    "f": "2024-06-25",
+    "v": ""
+   }
+  },
+  {
+   "id": "volvoxc40b4plusdark20t8at",
+   "nombre": "Volvo XC40 B4 Plus Dark 2.0T 8AT",
+   "precio": 64900,
+   "ciudad": 8.1,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9,
+    "b": 443,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-volvo-xc40-b4.html",
+    "f": "2026-11-12",
+    "v": ""
+   }
+  },
+  {
+   "id": "hyundtucsonhybridlimited16tgdiawdat",
+   "nombre": "Hyundai Tucson Hybrid Limited 1.6 T-GDi AWD A/T",
+   "precio": 64990,
+   "ciudad": 5.0,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo medido en otra versión: Hyundai Tucson Hybrid 2WD.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 582,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-hyundai-tucson-hybrid.html",
+    "f": "2025-12-17",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/hyundai-tucson-6-airbags-2025",
+    "t": ""
+   }
+  },
+  {
+   "id": "kiasportagehevxlineplus16tgdiatawd",
+   "nombre": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T AWD",
+   "precio": 64990,
+   "ciudad": 5.3,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 586,
+    "u": "https://www.autoblog.com.uy/2026/02/lanzamiento-kia-sportage-hev-x-line.html",
+    "f": "2026-02-10",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2025,
+    "e": [
+     5
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/kia-sportage-6-airbags-2025",
+    "t": ""
+   }
+  },
+  {
+   "id": "subarforester25iseseboxershevcvt",
+   "nombre": "Subaru Forester 2.5i-S ES e-Boxer SHEV CVT",
+   "precio": 66800,
+   "ciudad": 7.0,
+   "ruta": 5.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-subaru-forester.html",
+    "f": "2025-12-10",
+    "v": ""
+   }
+  },
+  {
+   "id": "hondacrvehev20ecvtawd",
+   "nombre": "Honda CR-V e:HEV 2.0 E-CVT AWD",
+   "precio": 66900,
+   "ciudad": 4.2,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 10,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9,
+    "b": 581,
+    "u": "https://www.autoblog.com.uy/2024/10/lanzamiento-honda-cr-v-ehev-awd.html",
+    "f": "2024-10-03",
+    "v": ""
+   }
+  },
+  {
+   "id": "mazdacx525eskyactivgmhevawdhighplusat",
+   "nombre": "Mazda CX-5 2.5 e-Skyactiv G MHEV AWD High Plus A/T",
+   "precio": 66990,
+   "ciudad": 9.2,
+   "ruta": 7.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 15.6,
+    "b": 583,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+    "f": "2026-10-22",
+    "v": ""
+   }
+  },
+  {
+   "id": "toyotrav4hybridadventure25ecvtefourawd",
+   "nombre": "Toyota RAV4 Hybrid Adventure 2.5 e-CVT E-Four AWD",
+   "precio": 66990,
+   "ciudad": 4.3,
+   "ruta": 5.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.9,
+    "b": 514,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-toyota-rav4-hybrid.html",
+    "f": "2026-05-20",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/toyota/rav4/1260/",
+    "t": ""
+   }
+  },
+  {
+   "id": "toyotrav4hybridlimited25ecvt2wd",
+   "nombre": "Toyota RAV4 Hybrid Limited 2.5 e-CVT 2WD",
+   "precio": 68990,
+   "ciudad": 3.9,
+   "ruta": 4.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.9,
+    "b": 514,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-toyota-rav4-hybrid.html",
+    "f": "2026-05-20",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/toyota/rav4/1260/",
+    "t": ""
+   }
+  },
+  {
+   "id": "subarforester25ilescvt",
+   "nombre": "Subaru Forester 2.5i-L ES CVT",
+   "precio": 69900,
+   "ciudad": 8.6,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 11.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamiento-subaru-forester-25i-l-es-cvt.html",
+    "f": "2026-07-29",
+    "v": ""
+   }
+  },
+  {
+   "id": "volvoxc40b4ultradark20t8at",
+   "nombre": "Volvo XC40 B4 Ultra Dark 2.0T 8AT",
+   "precio": 69900,
+   "ciudad": 8.1,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9,
+    "b": 443,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-volvo-xc40-b4.html",
+    "f": "2026-11-12",
+    "v": ""
+   }
+  },
+  {
+   "id": "hyundsantafehybridlimited16tgdiat2wd",
+   "nombre": "Hyundai Santa Fe Hybrid Limited 1.6 T-GDi A/T 2WD",
+   "precio": 69990,
+   "ciudad": 4.7,
+   "ruta": 5.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 413,
+    "u": "https://www.autoblog.com.uy/2024/12/lanzamiento-hyundai-santa-fe-hybrid.html",
+    "f": "2024-12-19",
+    "v": ""
+   }
+  },
+  {
+   "id": "jeepcommanderblackhawk20t400gmeat9awd",
+   "nombre": "Jeep Commander Blackhawk 2.0 T400 GME AT9 AWD",
+   "precio": 69990,
+   "ciudad": 10.6,
+   "ruta": 8.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": "233",
+    "u": "https://www.autoblog.com.uy/2026/07/lanzamiento-jeep-commander-blackhawk.html",
+    "f": "2026-07-30",
+    "v": ""
+   }
+  },
+  {
+   "id": "merceglb180progressive8fedct",
+   "nombre": "Mercedes-Benz GLB 180 Progressive 8F-eDCT",
+   "precio": 69990,
+   "ciudad": 7.4,
+   "ruta": 5.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "bsm",
+     "alea"
+    ],
+    "p": null,
+    "b": "145",
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-mercedes-benz-glb.html",
+    "f": "2026-08-10",
+    "v": ""
+   }
+  },
+  {
+   "id": "minicountrymancfavoured15tdkgsteptroni",
+   "nombre": "MINI Countryman C Favoured 1.5 T",
+   "precio": 69990,
+   "ciudad": 7.1,
+   "ruta": 5.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: MINI Countryman C Classic Plus.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 450,
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-mini-countryman-c.html",
+    "f": "2024-06-25",
+    "v": ""
+   }
+  },
+  {
+   "id": "mitsuoutlander25gdi4wdglspluscvt",
+   "nombre": "Mitsubishi Outlander 2.5 GDI 4WD GLS Plus CVT",
+   "precio": 69990,
+   "ciudad": 9.1,
+   "ruta": 6.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 7,
+    "b": "478",
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-mitsubishi-outlander-25-gdi.html",
+    "f": "2024-08-13",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     5
+    ],
+    "n": 7,
+    "u": "https://www.latinncap.com/es/resultado/mitsubishi-outlander-7-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "toyotrav4hybridlimited25ecvtefourawd",
+   "nombre": "Toyota RAV4 Hybrid Limited 2.5 e-CVT E-Four AWD",
+   "precio": 71990,
+   "ciudad": 4.3,
+   "ruta": 5.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.9,
+    "b": 514,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-toyota-rav4-hybrid.html",
+    "f": "2026-05-20",
+    "v": ""
+   },
+   "nc": {
+    "o": "E",
+    "a": 2026,
+    "e": [
+     5
+    ],
+    "n": null,
+    "u": "https://www.euroncap.com/assessments/toyota/rav4/1260/",
+    "t": ""
+   }
+  },
+  {
+   "id": "subarforester25isescvt",
+   "nombre": "Subaru Forester 2.5i-S ES CVT",
+   "precio": 73800,
+   "ciudad": 8.6,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-subaru-forester.html",
+    "f": "2025-12-10",
+    "v": ""
+   }
+  },
+  {
+   "id": "merceglb200progressive8fedct",
+   "nombre": "Mercedes-Benz GLB 200 Progressive 8F-eDCT",
+   "precio": 74990,
+   "ciudad": 7.4,
+   "ruta": 5.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "lka",
+     "bsm",
+     "alea"
+    ],
+    "p": null,
+    "b": "145",
+    "u": "https://www.autoblog.com.uy/2026/08/lanzamiento-mercedes-benz-glb.html",
+    "f": "2026-08-10",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmwx2xdrive20i20tcitydkgsteptronic",
+   "nombre": "BMW X2 xDrive20i 2.0 T City",
+   "precio": 77990,
+   "ciudad": 8.6,
+   "ruta": 6.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "kiasorentohevexplus16tgdiatawd",
+   "nombre": "Kia Sorento HEV EX Plus 1.6 T-GDi A/T AWD",
+   "precio": 77990,
+   "ciudad": 5.9,
+   "ruta": 6.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/04/lanzamiento-kia-sorento-hev.html",
+    "f": "2026-04-29",
+    "v": ""
+   }
+  },
+  {
+   "id": "hyundsantafehybridcalligraphy16tgdiataw",
+   "nombre": "Hyundai Santa Fe Hybrid Calligraphy 1.6 T-GDi A/T AWD",
+   "precio": 78990,
+   "ciudad": 5.3,
+   "ruta": 5.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 413,
+    "u": "https://www.autoblog.com.uy/2024/12/lanzamiento-hyundai-santa-fe-hybrid.html",
+    "f": "2024-12-19",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmwx32020turbansteptronic",
+   "nombre": "BMW X3 20 2.0 T Urban",
+   "precio": 79990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 570,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+    "f": "2025-05-28",
+    "v": ""
+   }
+  },
+  {
+   "id": "merceglc2004maticcoreeqboost9gtronicplu",
+   "nombre": "Mercedes-Benz GLC 200 4MATIC Core",
+   "precio": 79990,
+   "ciudad": 6.7,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mercedes-Benz GLC 200 4MATIC Avantgarde EQ Boost.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx1sdrive18ixlineplus15tdkgsteptron",
+   "nombre": "BMW X1 sDrive18i xLine Plus 1.5 T",
+   "precio": 80990,
+   "ciudad": 7.2,
+   "ruta": 5.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en la versión de 2022.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.7,
+    "b": 540,
+    "u": "https://www.autoblog.com.uy/2022/10/lanzamiento-bmw-x1.html",
+    "f": "2022-10-07",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "audiq520tfsistronic",
+   "nombre": "Audi Q5 2.0 TFSI",
+   "precio": 81700,
+   "ciudad": 10.2,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx32020txlinesteptronic",
+   "nombre": "BMW X3 20 2.0 T xLine",
+   "precio": 83990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 570,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+    "f": "2025-05-28",
+    "v": ""
+   }
+  },
+  {
+   "id": "minicountrymansall4classicplus20tdkgst",
+   "nombre": "MINI Countryman S ALL4 Classic Plus 2.0 T",
+   "precio": 84990,
+   "ciudad": 8.9,
+   "ruta": 7.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "SUV"
+  },
+  {
+   "id": "merceglccoup2004maticcoreeqboost9gtroni",
+   "nombre": "Mercedes-Benz GLC Coupé 200 4MATIC Core",
+   "precio": 88500,
+   "ciudad": 6.7,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mercedes-Benz GLC 200 4MATIC Avantgarde EQ Boost.",
+   "seg": "SUV"
+  },
+  {
+   "id": "landrrangeroverevoquesawd20mhevp200at",
+   "nombre": "Land Rover Range Rover Evoque S AWD 2.0 MHEV P200 A/T",
+   "precio": 89900,
+   "ciudad": 9.8,
+   "ruta": 7.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV"
+  },
+  {
+   "id": "merceglc2004maticavantgardeeqboost9gtro",
+   "nombre": "Mercedes-Benz GLC 200 4MATIC Avantgarde",
+   "precio": 89990,
+   "ciudad": 6.7,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mercedes-Benz GLC 200 4MATIC Avantgarde EQ Boost.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 620,
+    "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-mercedes-benz-glc.html",
+    "f": "2022-06-16",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "audiq5advanced20tfsiquattrostronic",
+   "nombre": "Audi Q5 Advanced 2.0 TFSI quattro",
+   "precio": 93900,
+   "ciudad": 10.2,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx32020txlineplussteptronic",
+   "nombre": "BMW X3 20 2.0 T xLine Plus",
+   "precio": 94990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 570,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+    "f": "2025-05-28",
+    "v": ""
+   }
+  },
+  {
+   "id": "minicountrymansall4favoured20tdkgstept",
+   "nombre": "MINI Countryman S ALL4 Favoured 2.0 T",
+   "precio": 94990,
+   "ciudad": 8.9,
+   "ruta": 7.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx2xdrive20i20tmsportdkgsteptronic",
+   "nombre": "BMW X2 xDrive20i 2.0 T M Sport",
+   "precio": 95990,
+   "ciudad": 8.6,
+   "ruta": 6.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "merceglccoup2004maticavantgardeeqboost9",
+   "nombre": "Mercedes-Benz GLC Coupé 200 4MATIC Avantgarde",
+   "precio": 99500,
+   "ciudad": 6.7,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mercedes-Benz GLC 200 4MATIC Avantgarde EQ Boost.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.9,
+    "b": 545,
+    "u": "https://www.autoblog.com.uy/2023/04/lanzamiento-mercedes-benz-glc-coupe.html",
+    "f": "2023-04-26",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "fordeveresttitanium23gtdiecoboost4wdat",
+   "nombre": "Ford Everest Titanium 2.3 GTDi EcoBoost 4WD AT10",
+   "precio": 99990,
+   "ciudad": 11.8,
+   "ruta": 8.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la Ford Ranger con el mismo motor.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.0,
+    "b": "259",
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-ford-everest.html",
+    "f": "2025-12-30",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmwx32020tmsportsteptronic",
+   "nombre": "BMW X3 20 2.0 T M Sport",
+   "precio": 100990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 570,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+    "f": "2025-05-28",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmwx32020tmsportprosteptronic",
+   "nombre": "BMW X3 20 2.0 T M Sport Pro",
+   "precio": 104990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 570,
+    "u": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+    "f": "2025-05-28",
+    "v": ""
+   }
+  },
+  {
+   "id": "audiq5sline20tfsiquattrostronic",
+   "nombre": "Audi Q5 S line 2.0 TFSI quattro",
+   "precio": 106400,
+   "ciudad": 10.2,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "merceglc3004maticavantgardeeqboost9gtro",
+   "nombre": "Mercedes-Benz GLC 300 4MATIC Avantgarde",
+   "precio": 107990,
+   "ciudad": 8.9,
+   "ruta": 7.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": 620,
+    "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-mercedes-benz-glc.html",
+    "f": "2022-06-16",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "bmwx4xdrive20ixline20tsteptronicsport",
+   "nombre": "BMW X4 xDrive20i xLine 2.0 T",
+   "precio": 110990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV"
+  },
+  {
+   "id": "audiq5sportbacksline20tfsiquattrostron",
+   "nombre": "Audi Q5 Sportback S line 2.0 TFSI quattro",
+   "precio": 111000,
+   "ciudad": 10.2,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 510,
+    "u": "https://www.autoblog.com.uy/2021/09/lanzamiento-audi-q5-sportback.html",
+    "f": "2021-09-16",
+    "v": "La nota es de 2021. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "bmwx4xdrive20imsportx20tsteptronicspo",
+   "nombre": "BMW X4 xDrive20i M Sport X 2.0 T",
+   "precio": 115990,
+   "ciudad": 7.4,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV"
+  },
+  {
+   "id": "landrrangeroverevoquedynamicseawd20mhev",
+   "nombre": "Land Rover Range Rover Evoque Dynamic SE AWD 2.0 MHEV P200 A/T",
+   "precio": 119900,
+   "ciudad": 9.8,
+   "ruta": 7.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx1m35ixdrive20tdkgsteptronic",
+   "nombre": "BMW X1 M35i xDrive 2.0 T",
+   "precio": 119990,
+   "ciudad": 9.5,
+   "ruta": 7.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "fordexplorer23ecoboostplatinum4wdselec",
+   "nombre": "Ford Explorer 2.3 EcoBoost Platinum 4WD",
+   "precio": 119990,
+   "ciudad": 11.2,
+   "ruta": 7.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": "515",
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-ford-explorer-restyling.html",
+    "f": "2025-07-03",
+    "v": ""
+   }
+  },
+  {
+   "id": "minijohncooperworkscountrymanall4favou",
+   "nombre": "MINI John Cooper Works Countryman ALL4 Favoured 2.0 T",
+   "precio": 119990,
+   "ciudad": 8.9,
+   "ruta": 7.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "hondapilotelite35v6awdat",
+   "nombre": "Honda Pilot Elite 3.5 V6 AWD A/T",
+   "precio": 122500,
+   "ciudad": 12.7,
+   "ruta": 10.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/5027/05/lanzamiento-honda-pilot-my2026-facelift.html",
+    "f": "2026-07-24",
+    "v": ""
+   }
+  },
+  {
+   "id": "merceglccoup3004maticavantgardeeqboost9",
+   "nombre": "Mercedes-Benz GLC Coupé 300 4MATIC Avantgarde",
+   "precio": 122990,
+   "ciudad": 8.9,
+   "ruta": 7.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.9,
+    "b": 545,
+    "u": "https://www.autoblog.com.uy/2023/04/lanzamiento-mercedes-benz-glc-coupe.html",
+    "f": "2023-04-26",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "jeepwranglerunlimitedrubicon20gmet4at8",
+   "nombre": "Jeep Wrangler Unlimited Rubicon 2.0 GME T4 AT8 4WD",
+   "precio": 129900,
+   "ciudad": 11.8,
+   "ruta": 11.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.5,
+    "b": 870,
+    "u": "https://www.autoblog.com.uy/2023/12/lanzamiento-jeep-wrangler-unlimited-jl.html",
+    "f": "2023-12-08",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "landrrangeroverevoquedynamicseawd20mhevb",
+   "nombre": "Land Rover Range Rover Evoque Dynamic SE AWD 2.0 MHEV P250 A/T",
+   "precio": 129900,
+   "ciudad": 10.9,
+   "ruta": 8.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx2m35ixdrive20tdkgsteptronic",
+   "nombre": "BMW X2 M35i xDrive 2.0 T",
+   "precio": 131990,
+   "ciudad": 9.5,
+   "ruta": 7.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "jeepgrandcherokeelimited36v6at84wd",
+   "nombre": "Jeep Grand Cherokee Limited 3.6 V6 AT8 4WD",
+   "precio": 136000,
+   "ciudad": 12.4,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 487,
+    "u": "https://www.autoblog.com.uy/2023/12/lanzamiento-jeep-grand-cherokee.html",
+    "f": "2023-12-14",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "jeepgrandcherokeellimited36v6at84wd",
+   "nombre": "Jeep Grand Cherokee L Limited 3.6 V6 AT8 4WD",
+   "precio": 139900,
+   "ciudad": 12.4,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 487,
+    "u": "https://www.autoblog.com.uy/2023/12/lanzamiento-jeep-grand-cherokee.html",
+    "f": "2023-12-14",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "audiq745tfsi20mhevtiptronicquattro",
+   "nombre": "Audi Q7 45 TFSI 2.0 MHEV quattro",
+   "precio": 140900,
+   "ciudad": 11.2,
+   "ruta": 8.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 8.6,
+    "b": "295",
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-audi-q7-my2025-facelift.html",
+    "f": "2024-06-12",
+    "v": ""
+   }
+  },
+  {
+   "id": "porscmacan20turbopdk",
+   "nombre": "Porsche Macan 2.0 turbo PDK",
+   "precio": 145100,
+   "ciudad": 11.6,
+   "ruta": 10.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "porscmacant20turbopdk",
+   "nombre": "Porsche Macan T 2.0 turbo PDK",
+   "precio": 155300,
+   "ciudad": 11.6,
+   "ruta": 10.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": null,
+    "b": 488,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-porsche-macan-my2026.html",
+    "f": "2025-04-16",
+    "v": ""
+   }
+  },
+  {
+   "id": "merceglc434maticamgspeedshiftmct9g",
+   "nombre": "Mercedes-Benz GLC 43 4MATIC",
+   "precio": 157990,
+   "ciudad": 12.5,
+   "ruta": 9.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "fordbroncobadlands27ecoboost4wdat10",
+   "nombre": "Ford Bronco Badlands 2.7 EcoBoost 4WD AT10",
+   "precio": 159990,
+   "ciudad": 13.2,
+   "ruta": 12.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.0,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/01/lanzamiento-ford-bronco.html",
+    "f": "2026-01-14",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmwx3m50xdrive30tmsportprosteptronic",
+   "nombre": "BMW X3 M50 xDrive 3.0 T M Sport Pro",
+   "precio": 161990,
+   "ciudad": 10.6,
+   "ruta": 8.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 570,
+    "u": "https://www.autoblog.com.uy/2025/01/lanzamiento-bmw-x3.html",
+    "f": "2025-01-10",
+    "v": ""
+   }
+  },
+  {
+   "id": "merceglc43coup4maticamgspeedshiftmct9g",
+   "nombre": "Mercedes-Benz GLC 43 Coupé 4MATIC",
+   "precio": 162990,
+   "ciudad": 12.5,
+   "ruta": 9.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "jeepgrandcherokeelsummitreserve36v6at8",
+   "nombre": "Jeep Grand Cherokee L Summit Reserve 3.6 V6 AT8 4WD",
+   "precio": 169900,
+   "ciudad": 12.4,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "SUV",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 487,
+    "u": "https://www.autoblog.com.uy/2024/05/lanzamiento-jeep-grand-cherokee-l.html",
+    "f": "2024-05-07",
+    "v": ""
+   }
+  },
+  {
+   "id": "audisq530tfsiquattrostronic",
+   "nombre": "Audi SQ5 3.0 TFSI quattro",
+   "precio": 172000,
+   "ciudad": 11.8,
+   "ruta": 9.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx5xdrive40ixlineplus30steptronic",
+   "nombre": "BMW X5 xDrive40i xLine Plus 3.0",
+   "precio": 172990,
+   "ciudad": 9.7,
+   "ruta": 7.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en la versión de 2022.",
+   "seg": "SUV"
+  },
+  {
+   "id": "audiq755tfsi30mhevtiptronicquattro",
+   "nombre": "Audi Q7 55 TFSI 3.0 MHEV quattro",
+   "precio": 174800,
+   "ciudad": 12.1,
+   "ruta": 9.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 8.6,
+    "b": "295",
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-audi-q7-my2025-facelift.html",
+    "f": "2024-06-12",
+    "v": ""
+   }
+  },
+  {
+   "id": "mercegle4504matic9gtronic",
+   "nombre": "Mercedes-Benz GLE 450 4MATIC",
+   "precio": 174990,
+   "ciudad": 11.3,
+   "ruta": 9.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "SUV"
+  },
+  {
+   "id": "audisq5sportback30tfsiquattrostronic",
+   "nombre": "Audi SQ5 Sportback 3.0 TFSI quattro",
+   "precio": 178000,
+   "ciudad": 12.3,
+   "ruta": 9.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "mercegle4504maticamglinecoup9gtronic",
+   "nombre": "Mercedes-Benz GLE 450 4MATIC AMG Line Coupé",
+   "precio": 179990,
+   "ciudad": 11.3,
+   "ruta": 9.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 655,
+    "u": "https://www.autoblog.com.uy/2022/08/lanzamiento-mercedes-benz-gle-450.html",
+    "f": "2022-08-26",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "bmwx5xdrive40imsport30steptronic",
+   "nombre": "BMW X5 xDrive40i M Sport 3.0",
+   "precio": 180990,
+   "ciudad": 9.7,
+   "ruta": 7.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en la versión de 2022.",
+   "seg": "SUV"
+  },
+  {
+   "id": "audiq755tfsi30mhevslinetiptronicquattr",
+   "nombre": "Audi Q7 55 TFSI 3.0 MHEV S line quattro",
+   "precio": 190900,
+   "ciudad": 12.1,
+   "ruta": 9.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 8.6,
+    "b": "295",
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-audi-q7-my2025-facelift.html",
+    "f": "2024-06-12",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmwx6xdrive40imsport30steptronic",
+   "nombre": "BMW X6 xDrive40i M Sport 3.0",
+   "precio": 192990,
+   "ciudad": 9.7,
+   "ruta": 7.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx7xdrive40iurban30steptronic",
+   "nombre": "BMW X7 xDrive40i Urban 3.0",
+   "precio": 197990,
+   "ciudad": 10.2,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": "326",
+    "u": "https://www.autoblog.com.uy/2022/12/lanzamiento-bmw-x7-lci-facelift.html",
+    "f": "2022-12-26",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "mercegle450plus4matic9gtronic",
+   "nombre": "Mercedes-Benz GLE 450 Plus 4MATIC",
+   "precio": 204990,
+   "ciudad": 11.3,
+   "ruta": 9.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": 630,
+    "u": "https://www.autoblog.com.uy/2022/04/lanzamiento-mercedes-benz-gle-450.html",
+    "f": "2022-04-26",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "porscmacans29v6biturbopdk",
+   "nombre": "Porsche Macan S 2.9 V6 bi-turbo PDK",
+   "precio": 210000,
+   "ciudad": 12.1,
+   "ruta": 10.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.9,
+    "b": 488,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-porsche-macan-my2026.html",
+    "f": "2025-04-16",
+    "v": ""
+   }
+  },
+  {
+   "id": "audiq855tfsi30mhevstronicquattro",
+   "nombre": "Audi Q8 55 TFSI 3.0 MHEV quattro",
+   "precio": 212000,
+   "ciudad": 12.5,
+   "ruta": 11.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo"
+    ],
+    "p": 8.6,
+    "b": 605,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-audi-q8-my2025-facelift.html",
+    "f": "2024-08-27",
+    "v": ""
+   }
+  },
+  {
+   "id": "porsccayenne30v6turbotiptronics",
+   "nombre": "Porsche Cayenne 3.0 V6 turbo Tiptronic S",
+   "precio": 212200,
+   "ciudad": 12.3,
+   "ruta": 10.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx7xdrive40iexcellence30steptronic",
+   "nombre": "BMW X7 xDrive40i Excellence 3.0",
+   "precio": 212990,
+   "ciudad": 10.2,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW X7 xDrive40i Urban 3.0.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": "326",
+    "u": "https://www.autoblog.com.uy/2022/12/lanzamiento-bmw-x7-lci-facelift.html",
+    "f": "2022-12-26",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "porsccayennecoup30v6turbotiptronics",
+   "nombre": "Porsche Cayenne Coupé 3.0 V6 turbo Tiptronic S",
+   "precio": 215600,
+   "ciudad": 12.3,
+   "ruta": 10.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "bmwx7xdrive40imsport30steptronic",
+   "nombre": "BMW X7 xDrive40i M Sport 3.0",
+   "precio": 223990,
+   "ciudad": 10.2,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: BMW X7 xDrive40i Urban 3.0.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": null,
+    "b": "326",
+    "u": "https://www.autoblog.com.uy/2022/12/lanzamiento-bmw-x7-lci-facelift.html",
+    "f": "2022-12-26",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "porsccayenneblackedition30v6turbotiptro",
+   "nombre": "Porsche Cayenne Black Edition 3.0 V6 turbo Tiptronic S",
+   "precio": 235500,
+   "ciudad": 12.3,
+   "ruta": 10.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "porscmacangts29v6biturbopdk",
+   "nombre": "Porsche Macan GTS 2.9 V6 bi-turbo PDK",
+   "precio": 237100,
+   "ciudad": 12.1,
+   "ruta": 10.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.9,
+    "b": 488,
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-porsche-macan-my2026.html",
+    "f": "2025-04-16",
+    "v": ""
+   }
+  },
+  {
+   "id": "porsccayennecoupblackedition30v6turboti",
+   "nombre": "Porsche Cayenne Coupé Black Edition 3.0 V6 turbo Tiptronic S",
+   "precio": 239900,
+   "ciudad": 12.3,
+   "ruta": 10.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "mercegle534maticamgspeedshifttct9g",
+   "nombre": "Mercedes-Benz GLE 53 4MATIC+",
+   "precio": 239990,
+   "ciudad": 10.7,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Mercedes-AMG GLE 53 4MATIC+ Coupé.",
+   "seg": "SUV"
+  },
+  {
+   "id": "mercegle534maticcoupamgspeedshifttct9g",
+   "nombre": "Mercedes-Benz GLE 53 4MATIC+ Coupé",
+   "precio": 239990,
+   "ciudad": 10.7,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "",
+   "seg": "SUV"
+  },
+  {
+   "id": "mercegls4504matic9gtronic",
+   "nombre": "Mercedes-Benz GLS 450 4MATIC",
+   "precio": 249990,
+   "ciudad": 11.3,
+   "ruta": 9.4,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": "355",
+    "u": "https://www.autoblog.com.uy/2025/04/lanzamiento-mercedes-benz-gls-facelift.html",
+    "f": "2025-04-09",
+    "v": ""
+   }
+  },
+  {
+   "id": "porsccayennes40v8biturbotiptronics",
+   "nombre": "Porsche Cayenne S 4.0 V8 bi-turbo Tiptronic S",
+   "precio": 285900,
+   "ciudad": 14.4,
+   "ruta": 10.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "porsccayennescoup40biturbotiptronics",
+   "nombre": "Porsche Cayenne S Coupé 4.0 bi-turbo Tiptronic S",
+   "precio": 289500,
+   "ciudad": 14.4,
+   "ruta": 10.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "SUV"
+  },
+  {
+   "id": "hyundstariahevsafe16tgdiat",
+   "nombre": "Hyundai Staria HEV Safe 1.6 T-GDi A/T",
+   "precio": 59990,
+   "ciudad": 6.8,
+   "ruta": 7.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "Familiar grande",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-staria-hev.html",
+    "f": "2026-08-13",
+    "v": ""
+   }
+  },
+  {
+   "id": "hyundstariahevlimited16tgdiat",
+   "nombre": "Hyundai Staria HEV Limited 1.6 T-GDi A/T",
+   "precio": 67990,
+   "ciudad": 6.8,
+   "ruta": 7.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "Familiar grande",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-staria-hev.html",
+    "f": "2026-08-13",
+    "v": ""
+   }
+  },
+  {
+   "id": "hyundstariahevultimate16tgdiat",
+   "nombre": "Hyundai Staria HEV Ultimate 1.6 T-GDi A/T",
+   "precio": 72990,
+   "ciudad": 6.8,
+   "ruta": 7.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "Consumo estimado con el promedio que publica la marca.",
+   "seg": "Familiar grande",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-staria-hev.html",
+    "f": "2026-08-13",
+    "v": ""
+   }
+  },
+  {
+   "id": "kiacarnivalhevexplus16tgdiat",
+   "nombre": "Kia Carnival HEV EX Plus 1.6 T-GDi A/T",
+   "precio": 89990,
+   "ciudad": 5.8,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "",
+   "seg": "Familiar grande",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/09/lanzamiento-kia-carnival-hev.html",
+    "f": "2025-09-18",
+    "v": ""
+   }
+  },
+  {
+   "id": "kiacarnivalexplus35v6at",
+   "nombre": "Kia Carnival EX Plus 3.5 V6 A/T",
+   "precio": 114990,
+   "ciudad": 12.4,
+   "ruta": 8.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "Familiar grande",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/12/lanzamiento-kia-carnival-restyling.html",
+    "f": "2024-12-23",
+    "v": ""
+   }
+  },
+  {
    "id": "stradaend",
    "nombre": "Fiat Strada Endurance Cabina Plus 1.3 M/T",
    "precio": 16490,
@@ -8108,7 +19092,7 @@ const AUTOS = {
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo estimado a partir de la medición de Brasil. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 2,
@@ -8134,12 +19118,12 @@ const AUTOS = {
    "id": "saveiro",
    "nombre": "Volkswagen Saveiro Cabina Simple 1.6 M/T",
    "precio": 17590,
-   "ciudad": 7.6,
-   "ruta": 6.6,
+   "ciudad": 8.9,
+   "ruta": 6.2,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Volkswagen Saveiro Cabina Doble 1.6. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 2,
@@ -8163,7 +19147,7 @@ const AUTOS = {
    "seg": "Pickup",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo estimado a partir de la medición de Brasil. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "eq": {
     "a": 4,
     "s": [
@@ -8191,13 +19175,13 @@ const AUTOS = {
   {
    "id": "saveiro_cd",
    "nombre": "Volkswagen Saveiro Cabina Doble 1.6 M/T",
-   "precio": 19290,
-   "ciudad": 7.5,
-   "ruta": 6.8,
+   "precio": 17990,
+   "ciudad": 8.9,
+   "ruta": 6.2,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 2,
@@ -8214,13 +19198,13 @@ const AUTOS = {
   {
    "id": "oroch_cargo",
    "nombre": "Renault Oroch Cargo 1.6 SCe M/T",
-   "precio": 19800,
-   "ciudad": 7.3,
-   "ruta": 5.6,
+   "precio": 19990,
+   "ciudad": 7.0,
+   "ruta": 6.0,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
+   "aviso": "Consumo medido en otra versión: Renault Oroch Zen 1.6. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 2,
@@ -8234,15 +19218,27 @@ const AUTOS = {
    }
   },
   {
+   "id": "volkssaveirocabinadobleextreme16",
+   "nombre": "Volkswagen Saveiro Cabina Doble Extreme 1.6",
+   "precio": 20690,
+   "ciudad": 8.9,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en la Cabina Doble de 2024. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup"
+  },
+  {
    "id": "montanalt",
    "nombre": "Chevrolet Montana LT 1.2 Turbo A/T",
    "precio": 20990,
-   "ciudad": 7.7,
-   "ruta": 6.3,
+   "ciudad": 7.3,
+   "ruta": 5.3,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Chevrolet Montana Premier 1.2 Turbo. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 6,
@@ -8267,15 +19263,41 @@ const AUTOS = {
    }
   },
   {
+   "id": "renauorochcargopro16scemt2wd",
+   "nombre": "Renault Oroch Cargo Pro 1.6 SCe M/T 2WD",
+   "precio": 20990,
+   "ciudad": 7.0,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Renault Oroch Zen 1.6. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/09/lanzamiento-renault-oroch-cargo-pro.html",
+    "f": "2026-09-09",
+    "v": ""
+   }
+  },
+  {
    "id": "stradavol",
    "nombre": "Fiat Strada Volcano Cabina Doble 1.3 CVT",
    "precio": 21290,
-   "ciudad": 6.7,
-   "ruta": 6.3,
+   "ciudad": 7.3,
+   "ruta": 6.2,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 4,
@@ -8304,13 +19326,13 @@ const AUTOS = {
   {
    "id": "oroch_zen",
    "nombre": "Renault Oroch Zen 1.6 SCe M/T",
-   "precio": 23000,
-   "ciudad": 7.3,
-   "ruta": 5.6,
+   "precio": 21900,
+   "ciudad": 7.0,
+   "ruta": 6.0,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 2,
@@ -8325,15 +19347,64 @@ const AUTOS = {
    }
   },
   {
+   "id": "volkssaveirocabinadobleextremeplus16",
+   "nombre": "Volkswagen Saveiro Cabina Doble Extreme Plus 1.6",
+   "precio": 21990,
+   "ciudad": 8.9,
+   "ruta": 6.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en la Cabina Doble de 2024. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup"
+  },
+  {
+   "id": "fiatstradaultracabinadobleturbo20010cv",
+   "nombre": "Fiat Strada Ultra Cabina Doble Turbo 200 1.0 CVT",
+   "precio": 22990,
+   "ciudad": 7.1,
+   "ruta": 5.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 7,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/04/lanzamiento-fiat-strada-turbo-200-10-cvt.html",
+    "f": "2024-04-08",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2022,
+    "e": [
+     1
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-simple-2-airbags",
+    "t": ""
+   }
+  },
+  {
    "id": "oroch_outsider",
    "nombre": "Renault Oroch Intens Outsider 1.6 SCe M/T",
-   "precio": 24600,
-   "ciudad": 7.3,
-   "ruta": 5.6,
+   "precio": 24490,
+   "ciudad": 7.0,
+   "ruta": 6.0,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
+   "aviso": "Consumo medido en otra versión: Renault Oroch Zen 1.6. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 2,
@@ -8354,13 +19425,13 @@ const AUTOS = {
    "id": "montana",
    "nombre": "Chevrolet Montana LTZ 1.2 Turbo A/T",
    "precio": 24990,
-   "ciudad": 7.7,
-   "ruta": 6.3,
+   "ciudad": 7.3,
+   "ruta": 5.3,
    "garantia": "3 años o 100.000 km",
    "seg": "Pickup",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Chevrolet Montana Premier 1.2 Turbo. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "eq": {
     "a": 6,
     "s": [
@@ -8387,13 +19458,13 @@ const AUTOS = {
   {
    "id": "oroch",
    "nombre": "Renault Oroch Intens 1.3 TCe CVT",
-   "precio": 26000,
+   "precio": 25990,
    "ciudad": 7.5,
    "ruta": 5.7,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Hay listas con otro precio. Confirmalo. Consumo estimado a partir de un auto parecido.",
+   "aviso": "Consumo medido en otra versión: Renault Oroch 1.3 CVT. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 2,
@@ -8412,12 +19483,12 @@ const AUTOS = {
    "id": "montanapre",
    "nombre": "Chevrolet Montana Premier 1.2 Turbo A/T",
    "precio": 26990,
-   "ciudad": 7.7,
-   "ruta": 6.3,
+   "ciudad": 7.3,
+   "ruta": 5.3,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 6,
@@ -8444,15 +19515,90 @@ const AUTOS = {
    }
   },
   {
+   "id": "chevrmontanars12turboat",
+   "nombre": "Chevrolet Montana RS 1.2 Turbo A/T",
+   "precio": 27490,
+   "ciudad": 7.3,
+   "ruta": 5.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": null,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+    "f": "2026-11-10",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2024,
+    "e": [
+     3
+    ],
+    "n": 6,
+    "u": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "renauorochintensoutsider13tcecvt2wd",
+   "nombre": "Renault Oroch Intens Outsider 1.3 TCe CVT 2WD",
+   "precio": 27490,
+   "ciudad": 7.5,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 2,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+    "f": "2022-06-06",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "renauorochintensoutsider13tcemt4wd",
+   "nombre": "Renault Oroch Intens Outsider 1.3 TCe M/T 4WD",
+   "precio": 28990,
+   "ciudad": 7.8,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup"
+  },
+  {
    "id": "toro",
    "nombre": "Fiat Toro Freedom 1.3 T270 A/T",
    "precio": 29990,
-   "ciudad": 9.0,
-   "ruta": 7.8,
+   "ciudad": 7.8,
+   "ruta": 6.5,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "Consumo medido en otra versión: Fiat Toro Volcano. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 6,
@@ -8483,12 +19629,12 @@ const AUTOS = {
    "id": "torovol",
    "nombre": "Fiat Toro Volcano 1.3 T270 A/T",
    "precio": 32990,
-   "ciudad": 9.0,
-   "ruta": 7.8,
+   "ciudad": 7.8,
+   "ruta": 6.5,
    "garantia": "",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
    "seg": "Pickup",
    "eq": {
     "a": 6,
@@ -8515,6 +19661,1472 @@ const AUTOS = {
     ],
     "n": 2,
     "u": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags"
+   }
+  },
+  {
+   "id": "nissafrontiercss4x225mt",
+   "nombre": "Nissan Frontier C/S S 4x2 2.5 M/T",
+   "precio": 32990,
+   "ciudad": 10.5,
+   "ruta": 8.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+    "f": "2025-10-08",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "nissafrontiercds4x225mt",
+   "nombre": "Nissan Frontier C/D S 4x2 2.5 M/T",
+   "precio": 34990,
+   "ciudad": 10.5,
+   "ruta": 8.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+    "f": "2025-10-08",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "fiattoroultra13t270at6fwd",
+   "nombre": "Fiat Toro Ultra 1.3 T270 AT6 FWD",
+   "precio": 35990,
+   "ciudad": 7.8,
+   "ruta": 6.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Fiat Toro Volcano. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/05/lanzamiento-fiat-toro-my2026-restyling.html",
+    "f": "2026-05-18",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2018,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "nissafrontiercdse4x225mt",
+   "nombre": "Nissan Frontier C/D SE 4x2 2.5 M/T",
+   "precio": 37990,
+   "ciudad": 10.5,
+   "ruta": 8.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+    "f": "2025-10-08",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "nissafrontiercdxe4x225at",
+   "nombre": "Nissan Frontier C/D XE 4x2 2.5 A/T",
+   "precio": 38990,
+   "ciudad": 11.1,
+   "ruta": 8.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 8,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+    "f": "2025-10-08",
+    "v": ""
+   },
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "fordmaverickxlt20ecoboostawdat8",
+   "nombre": "Ford Maverick XLT 2.0 EcoBoost AWD AT8",
+   "precio": 44990,
+   "ciudad": 8.8,
+   "ruta": 6.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Ford Maverick Lariat FX4 2.0 EcoBoost AWD. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "bsm",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-ford-maverick-facelift.html",
+    "f": "2025-06-04",
+    "v": ""
+   }
+  },
+  {
+   "id": "nissafrontiercdpro4x4x425at",
+   "nombre": "Nissan Frontier C/D PRO-4X 4x4 2.5 A/T",
+   "precio": 44990,
+   "ciudad": 11.1,
+   "ruta": 8.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado con el promedio que publica la marca. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "nc": {
+    "o": "L",
+    "a": 2019,
+    "e": [
+     4,
+     4
+    ],
+    "n": 2,
+    "u": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+    "t": ""
+   }
+  },
+  {
+   "id": "ramrampagerebel20gmet4at94x4",
+   "nombre": "RAM Rampage Rebel 2.0 GME T4 AT9 4x4",
+   "precio": 48490,
+   "ciudad": 9.7,
+   "ruta": 7.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/05/lanzamiento-ram-rampage-rebel-20-gme-t4.html",
+    "f": "2024-05-27",
+    "v": ""
+   }
+  },
+  {
+   "id": "fordmavericklariat20ecoboostawdat8",
+   "nombre": "Ford Maverick Lariat 2.0 EcoBoost AWD AT8",
+   "precio": 49990,
+   "ciudad": 8.8,
+   "ruta": 6.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en la Lariat FX4 de 2024. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-ford-maverick-facelift.html",
+    "f": "2025-06-04",
+    "v": ""
+   }
+  },
+  {
+   "id": "fordmavericklariat25hybridawdecvt",
+   "nombre": "Ford Maverick Lariat 2.5 Hybrid AWD eCVT",
+   "precio": 53490,
+   "ciudad": 5.8,
+   "ruta": 6.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": true,
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/06/lanzamiento-ford-maverick-facelift.html",
+    "f": "2025-06-04",
+    "v": ""
+   }
+  },
+  {
+   "id": "fordmavericktremor20ecoboost4wdat8",
+   "nombre": "Ford Maverick Tremor 2.0 EcoBoost 4WD AT8",
+   "precio": 56990,
+   "ciudad": 8.8,
+   "ruta": 6.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Ford Maverick Lariat FX4 2.0 EcoBoost AWD. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.2,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/12/lanzamiento-ford-maverick-tremor-20.html",
+    "f": "2025-12-16",
+    "v": ""
+   }
+  },
+  {
+   "id": "ramrampagert20gmet4at94x4",
+   "nombre": "RAM Rampage R/T 2.0 GME T4 AT9 4x4",
+   "precio": 58490,
+   "ciudad": 9.7,
+   "ruta": 7.5,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: RAM Rampage Rebel. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.3,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2023/12/lanzamiento-ram-rampage.html",
+    "f": "2023-12-28",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "hondaridgelinertl35v6awdat",
+   "nombre": "Honda Ridgeline RTL 3.5 V6 AWD A/T",
+   "precio": 69198,
+   "ciudad": 12.4,
+   "ruta": 8.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/10/lanzamiento-honda-ridgeline-my2026.html",
+    "f": "2025-10-22",
+    "v": ""
+   }
+  },
+  {
+   "id": "hondaridgelinesport35v6awdat",
+   "nombre": "Honda Ridgeline Sport 3.5 V6 AWD A/T",
+   "precio": 69900,
+   "ciudad": 12.4,
+   "ruta": 8.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-honda-ridgeline-sport.html",
+    "f": "2026-10-30",
+    "v": ""
+   }
+  },
+  {
+   "id": "chevrsilveradolttrailbossz7153v84x4at",
+   "nombre": "Chevrolet Silverado LT Trail Boss Z71 5.3 V8 4x4 A/T",
+   "precio": 74990,
+   "ciudad": 14.1,
+   "ruta": 11.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 13.4,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/08/lanzamiento-chevrolet-silverado-lt.html",
+    "f": "2024-08-02",
+    "v": ""
+   }
+  },
+  {
+   "id": "ram1500blackexpress36v6etorqueat4x4",
+   "nombre": "RAM 1500 Black Express 3.6 V6 eTorque A/T 4x4",
+   "precio": 76900,
+   "ciudad": 11.8,
+   "ruta": 8.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 8.4,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-ram-1500-black-express.html",
+    "f": "2026-11-11",
+    "v": ""
+   }
+  },
+  {
+   "id": "ram1500bighornblackedition36v6etorque",
+   "nombre": "RAM 1500 Big Horn Black Edition 3.6 V6 eTorque A/T 4x4",
+   "precio": 92500,
+   "ciudad": 11.8,
+   "ruta": 8.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.0,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-ram-1500-my2025-restyling.html",
+    "f": "2025-02-07",
+    "v": ""
+   }
+  },
+  {
+   "id": "fordrangerraptorv630ecoboost4x4at10",
+   "nombre": "Ford Ranger Raptor V6 3.0 EcoBoost 4x4 AT10",
+   "precio": 99900,
+   "ciudad": 19.7,
+   "ruta": 12.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup"
+  },
+  {
+   "id": "fordf15035v6ecoboostlariatselectshift",
+   "nombre": "Ford F-150 3.5 V6 EcoBoost Lariat",
+   "precio": 109900,
+   "ciudad": 13.2,
+   "ruta": 9.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 8,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 12.0,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2021/09/lanzamiento-ford-f-150.html",
+    "f": "2021-09-23",
+    "v": "La nota es de 2021. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "ram1500laramie30hurricanesstsoat4x4",
+   "nombre": "RAM 1500 Laramie 3.0 Hurricane SST SO A/T 4x4",
+   "precio": 114900,
+   "ciudad": 14.9,
+   "ruta": 9.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-ram-1500-my2025-restyling.html",
+    "f": "2025-02-07",
+    "v": ""
+   }
+  },
+  {
+   "id": "fordf150raptor35v6ecoboosthighoutputse",
+   "nombre": "Ford F-150 Raptor 3.5 V6 EcoBoost High-Output",
+   "precio": 159900,
+   "ciudad": 16.0,
+   "ruta": 11.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 12.0,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2021/11/lanzamiento-ford-f-150-raptor.html",
+    "f": "2021-11-18",
+    "v": "La nota es de 2021. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "ram1500rho30hurricanessthoat4x4",
+   "nombre": "RAM 1500 RHO 3.0 Hurricane SST HO A/T 4x4",
+   "precio": 182900,
+   "ciudad": 16.0,
+   "ruta": 13.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos. El precio puede incluir un descuento de IMESI para empresas. Confirmalo.",
+   "seg": "Pickup",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-ram-1500-my2025-restyling.html",
+    "f": "2025-02-07",
+    "v": ""
+   }
+  },
+  {
+   "id": "suzukswiftsport14boosterjetmt",
+   "nombre": "Suzuki Swift Sport 1.4 Boosterjet M/T",
+   "precio": 29990,
+   "ciudad": 7.5,
+   "ruta": 5.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo homologado en Chile. En la calle suele gastar más.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "suzukswiftsport14boosterjetat",
+   "nombre": "Suzuki Swift Sport 1.4 Boosterjet A/T",
+   "precio": 32990,
+   "ciudad": 7.8,
+   "ruta": 4.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo homologado en Chile. En la calle suele gastar más.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "mazdamx5softtop20skyactivgmt",
+   "nombre": "Mazda MX-5 Soft Top 2.0 SKYACTIV-G M/T",
+   "precio": 69990,
+   "ciudad": 8.6,
+   "ruta": 6.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "toyotgryaris16turbogrfourmt",
+   "nombre": "Toyota GR Yaris 1.6 Turbo GR-Four M/T",
+   "precio": 72990,
+   "ciudad": 8.0,
+   "ruta": 7.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Toyota GR Yaris 1.6 Turbo GR-Four.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "toyotgryaris16turbogrfourat",
+   "nombre": "Toyota GR Yaris 1.6 Turbo GR-Four A/T",
+   "precio": 74990,
+   "ciudad": 8.0,
+   "ruta": 7.2,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo medido en otra versión: Toyota GR Yaris 1.6 Turbo GR-Four.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "minicoopercabriosclassic20tdkgsteptron",
+   "nombre": "MINI Cooper Cabrio S Classic 2.0 T",
+   "precio": 77990,
+   "ciudad": 7.6,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 215,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-mini-cooper-cabrio-f67.html",
+    "f": "2025-02-18",
+    "v": ""
+   }
+  },
+  {
+   "id": "minijohncooperworks20tdkgsteptronic",
+   "nombre": "MINI John Cooper Works 2.0 T",
+   "precio": 79990,
+   "ciudad": 7.8,
+   "ruta": 6.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 210,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-mini-john-cooper-works-f66.html",
+    "f": "2025-02-17",
+    "v": ""
+   }
+  },
+  {
+   "id": "subarwrxsedn24ihigheyesightmtawdhf",
+   "nombre": "Subaru WRX Sedán 2.4i High EyeSight M/T AWD (HF)",
+   "precio": 80800,
+   "ciudad": 11.8,
+   "ruta": 8.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-subaru-wrx-sedan-my2025.html",
+    "f": "2024-11-05",
+    "v": ""
+   }
+  },
+  {
+   "id": "minicoopercabriosjohncooperworkstrim20",
+   "nombre": "MINI Cooper Cabrio S John Cooper Works Trim 2.0 T",
+   "precio": 83990,
+   "ciudad": 7.6,
+   "ruta": 5.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 9.4,
+    "b": 215,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-mini-cooper-cabrio-f67.html",
+    "f": "2025-02-18",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmw220isport20tsteptronicsport",
+   "nombre": "BMW 220i Sport 2.0 T",
+   "precio": 85990,
+   "ciudad": 7.4,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "subarwrxsedn24itseyesightmtawdrw",
+   "nombre": "Subaru WRX Sedán 2.4i tS EyeSight M/T AWD (RW)",
+   "precio": 86800,
+   "ciudad": 11.8,
+   "ruta": 8.0,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-subaru-wrx-sedan-my2025.html",
+    "f": "2024-11-05",
+    "v": ""
+   }
+  },
+  {
+   "id": "mercecle2004maticcoupavantgardeeqboost9",
+   "nombre": "Mercedes-Benz CLE 200 4MATIC Coupé Avantgarde",
+   "precio": 86990,
+   "ciudad": 7.8,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.9,
+    "b": 420,
+    "u": "https://www.autoblog.com.uy/2023/11/lanzamiento-mercedes-benz-cle-coupe.html",
+    "f": "2023-11-13",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "hondacivictyper20tmt",
+   "nombre": "Honda Civic Type R 2.0 T M/T",
+   "precio": 89900,
+   "ciudad": 10.4,
+   "ruta": 7.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 10,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 9,
+    "b": 410,
+    "u": "https://www.autoblog.com.uy/2023/12/lanzamiento-honda-civic-type-r.html",
+    "f": "2023-12-18",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "subarwrxsedn24itseyesightcvtawdqf",
+   "nombre": "Subaru WRX Sedán 2.4i tS EyeSight CVT AWD (QF)",
+   "precio": 92800,
+   "ciudad": 12.4,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 9,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.6,
+    "b": null,
+    "u": "https://www.autoblog.com.uy/2024/11/lanzamiento-subaru-wrx-sedan-my2025.html",
+    "f": "2024-11-05",
+    "v": ""
+   }
+  },
+  {
+   "id": "subarwrxwagon24ieyesightcvtawdqf",
+   "nombre": "Subaru WRX Wagon 2.4i EyeSight CVT AWD (QF)",
+   "precio": 92800,
+   "ciudad": 12.4,
+   "ruta": 8.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "bmw220imsport20tsteptronicsport",
+   "nombre": "BMW 220i M Sport 2.0 T",
+   "precio": 94990,
+   "ciudad": 7.4,
+   "ruta": 5.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "mercea354maticamgspeedshiftdct8g",
+   "nombre": "Mercedes-Benz A 35 4MATIC",
+   "precio": 94990,
+   "ciudad": 8.3,
+   "ruta": 6.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "minijohncooperworkscabrio20tdkgsteptro",
+   "nombre": "MINI John Cooper Works Cabrio 2.0 T",
+   "precio": 94990,
+   "ciudad": 8.4,
+   "ruta": 6.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "mercecle3004maticcoupavantgardeeqboost9",
+   "nombre": "Mercedes-Benz CLE 300 4MATIC Coupé Avantgarde",
+   "precio": 99990,
+   "ciudad": 7.8,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.9,
+    "b": 420,
+    "u": "https://www.autoblog.com.uy/2023/11/lanzamiento-mercedes-benz-cle-coupe.html",
+    "f": "2023-11-13",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "mercecle2004maticcabrioavantgardeeqboos",
+   "nombre": "Mercedes-Benz CLE 200 4MATIC Cabrio Avantgarde",
+   "precio": 99990,
+   "ciudad": 7.8,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 11.9,
+    "b": 385,
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-mercedes-benz-cle-cabrio.html",
+    "f": "2024-06-19",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmw420icabriosport20tsteptronicsport",
+   "nombre": "BMW 420i Cabrio Sport 2.0 T",
+   "precio": 109990,
+   "ciudad": 8.6,
+   "ruta": 6.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 385,
+    "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-bmw-420i-cabrio.html",
+    "f": "2023-05-16",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "mercecle3004maticcabrioavantgardeeqboos",
+   "nombre": "Mercedes-Benz CLE 300 4MATIC Cabrio Avantgarde",
+   "precio": 112990,
+   "ciudad": 7.8,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "cp",
+     "alea"
+    ],
+    "p": 11.9,
+    "b": 385,
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-mercedes-benz-cle-cabrio.html",
+    "f": "2024-06-19",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmwm135ixdrivegrancoupmsport20tdkgste",
+   "nombre": "BMW M135i xDrive Gran Coupé M Sport 2.0 T",
+   "precio": 117990,
+   "ciudad": 8.7,
+   "ruta": 6.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "bmwm235xdrivegrancoupmsport20tdkgstep",
+   "nombre": "BMW M235 xDrive Gran Coupé M Sport 2.0 T",
+   "precio": 127990,
+   "ciudad": 9.5,
+   "ruta": 6.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "bmwm240ixdrive30tsteptronicsport",
+   "nombre": "BMW M240i xDrive 3.0 T",
+   "precio": 129990,
+   "ciudad": 9.2,
+   "ruta": 6.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "mercecle3004maticcoupamglineeqboost9gtr",
+   "nombre": "Mercedes-Benz CLE 300 4MATIC Coupé AMG Line",
+   "precio": 129990,
+   "ciudad": 7.8,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 11.9,
+    "b": 420,
+    "u": "https://www.autoblog.com.uy/2023/11/lanzamiento-mercedes-benz-cle-coupe.html",
+    "f": "2023-11-13",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "bmw420icabriomsport20tsteptronicsport",
+   "nombre": "BMW 420i Cabrio M Sport 2.0 T",
+   "precio": 130990,
+   "ciudad": 8.6,
+   "ruta": 6.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 385,
+    "u": "https://www.autoblog.com.uy/2023/05/lanzamiento-bmw-420i-cabrio.html",
+    "f": "2023-05-16",
+    "v": "La nota es de 2023. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "mercecle3004maticcabrioamglineeqboost9g",
+   "nombre": "Mercedes-Benz CLE 300 4MATIC Cabrio AMG Line",
+   "precio": 136990,
+   "ciudad": 7.8,
+   "ruta": 6.3,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "bsm",
+     "cam",
+     "c360",
+     "cp",
+     "alea"
+    ],
+    "p": 11.9,
+    "b": 385,
+    "u": "https://www.autoblog.com.uy/2024/06/lanzamiento-mercedes-benz-cle-cabrio.html",
+    "f": "2024-06-19",
+    "v": ""
+   }
+  },
+  {
+   "id": "fordmustanggtperformance50v8at10",
+   "nombre": "Ford Mustang GT Performance 5.0 V8 AT10",
+   "precio": 155000,
+   "ciudad": 14.0,
+   "ruta": 8.7,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Estados Unidos.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 7,
+    "s": [
+     "esc",
+     "aeb",
+     "acc",
+     "lka",
+     "bsm",
+     "cam",
+     "sens",
+     "cp"
+    ],
+    "p": 13.2,
+    "b": 382,
+    "u": "https://www.autoblog.com.uy/2025/07/lanzamiento-ford-mustang-gt-performance.html",
+    "f": "2025-07-02",
+    "v": ""
+   }
+  },
+  {
+   "id": "audirs3sedn25tfsiquattrostronic",
+   "nombre": "Audi RS 3 Sedán 2.5 TFSI quattro",
+   "precio": 161100,
+   "ciudad": 11.6,
+   "ruta": 8.6,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "acc",
+     "cam",
+     "c360",
+     "sens",
+     "cp",
+     "techo",
+     "alea"
+    ],
+    "p": 10.1,
+    "b": 321,
+    "u": "https://www.autoblog.com.uy/2025/02/lanzamiento-audi-rs-3-sedan-facelift.html",
+    "f": "2025-02-18",
+    "v": ""
+   }
+  },
+  {
+   "id": "bmwm440icoupxdrive30tsteptronicsport",
+   "nombre": "BMW M440i Coupé xDrive 3.0 T",
+   "precio": 161990,
+   "ciudad": 9.2,
+   "ruta": 6.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "mercea45s4maticamgspeedshiftdct8g",
+   "nombre": "Mercedes-Benz A 45 S 4MATIC+",
+   "precio": 162990,
+   "ciudad": 10.2,
+   "ruta": 7.9,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "bmwm440icabrioxdrive30tsteptronicspor",
+   "nombre": "BMW M440i Cabrio xDrive 3.0 T",
+   "precio": 170990,
+   "ciudad": 9.2,
+   "ruta": 6.8,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de un auto parecido.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "bmwm230tmsteptronicdrivelogic",
+   "nombre": "BMW M2 3.0 T",
+   "precio": 199990,
+   "ciudad": 11.8,
+   "ruta": 9.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "bmwm3competitionmxdrive30tmsteptronic",
+   "nombre": "BMW M3 Competition M xDrive 3.0 T",
+   "precio": 233990,
+   "ciudad": 12.1,
+   "ruta": 9.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "bmwm4competitioncoupmxdrive30tmsteptr",
+   "nombre": "BMW M4 Competition Coupé M xDrive 3.0 T",
+   "precio": 246990,
+   "ciudad": 12.1,
+   "ruta": 9.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "Deportivo"
+  },
+  {
+   "id": "bmwm4competitioncabriomxdrive30tmstep",
+   "nombre": "BMW M4 Competition Cabrio M xDrive 3.0 T",
+   "precio": 256990,
+   "ciudad": 12.1,
+   "ruta": 9.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil de un auto parecido.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 4,
+    "s": [
+     "esc",
+     "cam",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 10.25,
+    "b": 385,
+    "u": "https://www.autoblog.com.uy/2022/08/lanzamiento-bmw-m4-competition-cabrio.html",
+    "f": "2022-08-04",
+    "v": "La nota es de 2022. El equipamiento pudo cambiar."
+   }
+  },
+  {
+   "id": "bmwm3competitiontouringmxdrive30tmste",
+   "nombre": "BMW M3 Competition Touring M xDrive 3.0 T",
+   "precio": 274990,
+   "ciudad": 12.1,
+   "ruta": 9.1,
+   "garantia": "",
+   "cubierta": 135,
+   "hibrido": false,
+   "aviso": "Consumo estimado a partir de la medición de Brasil.",
+   "seg": "Deportivo",
+   "eq": {
+    "a": 6,
+    "s": [
+     "esc",
+     "c360",
+     "sens",
+     "cp",
+     "alea"
+    ],
+    "p": 14.9,
+    "b": 500,
+    "u": "https://www.autoblog.com.uy/2026/10/lanzamiento-bmw-m3-competition-m-xdrive.html",
+    "f": "2026-10-26",
+    "v": ""
    }
   }
  ]
@@ -9850,12 +22462,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "BYD New E2 X GS: consumo en ciudad y en ruta",
-  "v": "8,5 y 7,5 km por kWh (11,8 y 13,3 kWh/100 km)",
-  "f": "2022-03-11",
-  "l": "https://www.autoblog.com.uy/2022/03/prueba-byd-new-e2-gs-at-449-kwh.html",
-  "t": "estimado",
+  "v": "7,8 y 6,1 km por kWh (12,8 y 16,4 kWh/100 km)",
+  "f": "2026-06-18",
+  "l": "https://www.autoblog.com.uy/2026/06/contacto-byd-new-e2-x-gs-4512-kwh.html",
+  "t": "mercado",
   "d": true,
-  "o": "Medido en otra versión o año."
+  "o": ""
  },
  {
   "g": "Autos",
@@ -10090,12 +22702,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Fiat Mobi Like 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "17,2 y 18,9 km por litro (5,8 y 5,3 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "16,7 y 21,3 km por litro (6 y 4,7 L/100 km)",
+  "f": "2023-08-09",
+  "l": "https://www.autoblog.com.uy/2023/08/contacto-fiat-mobi-trekking-10.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 14,5 y 15,9 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión o año."
  },
  {
   "g": "Autos",
@@ -10190,12 +22802,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Peugeot 208 T200 MHEV Allure 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "15,4 y 16,4 km por litro (6,5 y 6,1 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "14,5 y 17,2 km por litro (6,9 y 5,8 L/100 km)",
+  "f": "2024-10-10",
+  "l": "https://www.autoblog.com.uy/2024/10/contacto-peugeot-208-gt-10-turbo-200-cvt.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 13,0 y 13,9 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión o año."
  },
  {
   "g": "Autos",
@@ -10210,12 +22822,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Citroën Basalt 1.0 Turbo 200 CVT Shine: consumo en ciudad y en ruta",
-  "v": "14,3 y 16,1 km por litro (7 y 6,2 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
+  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
+  "f": "2025-09-26",
+  "l": "https://www.autoblog.com.uy/2025/09/prueba-citroen-basalt-10-turbo-200-cvt.html",
+  "t": "mercado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 12,0 y 13,7 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": ""
  },
  {
   "g": "Autos",
@@ -10230,22 +22842,22 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Nissan Versa 1.6 Sense CVT: consumo en ciudad y en ruta",
-  "v": "13,5 y 17,5 km por litro (7,4 y 5,7 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "14,3 y 18,5 km por litro (7 y 5,4 L/100 km)",
+  "f": "2026-11-27",
+  "l": "https://www.autoblog.com.uy/2026/11/prueba-nissan-versa-16-exclusive-cvt.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 11,5 y 14,9 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión o año."
  },
  {
   "g": "Autos",
   "n": "Volkswagen Tera High 170 TSI 1.0 A/T: precio de lista 0 km",
-  "v": "USD 28.990",
-  "f": "2025-09-11",
-  "l": "https://www.autoblog.com.uy/2025/09/prueba-volkswagen-tera-trend-10-mpi-mt.html",
+  "v": "USD 26.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
   "d": false,
-  "o": "Precio viejo, sin confirmar."
+  "o": ""
  },
  {
   "g": "Autos",
@@ -10350,12 +22962,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Honda WR-V EX 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "14,3 y 15,2 km por litro (7 y 6,6 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "14,9 y 18,5 km por litro (6,7 y 5,4 L/100 km)",
+  "f": "2026-03-13",
+  "l": "https://www.autoblog.com.uy/2026/03/prueba-honda-wr-v-ex-l-15-cvt.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 12,0 y 12,8 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión o año."
  },
  {
   "g": "Autos",
@@ -10430,12 +23042,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Chevrolet Montana LTZ 1.2 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "13,0 y 15,9 km por litro (7,7 y 6,3 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "13,7 y 18,9 km por litro (7,3 y 5,3 L/100 km)",
+  "f": "2023-03-29",
+  "l": "https://www.autoblog.com.uy/2023/03/prueba-chevrolet-montana-premier-12.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 11,0 y 13,5 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión o año."
  },
  {
   "g": "Más autos eléctricos",
@@ -10970,12 +23582,12 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BYD Sealion 7 AWD: consumo en ciudad y en ruta",
-  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
-  "f": "2026-12",
-  "l": "",
-  "t": "estimado",
-  "d": true,
-  "o": "Estimado por el tamaño del auto: no encontramos una medición."
+  "v": "5,7 y 4,7 km por kWh (17,4 y 21,5 kWh/100 km)",
+  "f": "2025-06-20",
+  "l": "https://www.autoblog.com.uy/2025/06/prueba-byd-sealion-7-ev-awd-825-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos eléctricos",
@@ -11270,12 +23882,12 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Arcfox T1 Full: consumo en ciudad y en ruta",
-  "v": "7,7 y 6,1 km por kWh (13 y 16,3 kWh/100 km)",
-  "f": "2026-05-26",
-  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-arcfox-t1.html",
+  "v": "8,1 y 6,2 km por kWh (12,3 y 16,1 kWh/100 km)",
+  "f": "2026-12-23",
+  "l": "https://www.autoblog.com.uy/2026/12/prueba-arcfox-t1-extra-full-424-kwh.html",
   "t": "estimado",
   "d": true,
-  "o": "Calculado con la autonomía publicada (315 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+  "o": "Medido en otra versión: Arcfox T1 Extra Full."
  },
  {
   "g": "Más autos eléctricos",
@@ -11530,12 +24142,12 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Lynk & Co 02 Pro: consumo en ciudad y en ruta",
-  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
-  "f": "2026-12",
-  "l": "",
+  "v": "6,8 y 5,7 km por kWh (14,7 y 17,5 kWh/100 km)",
+  "f": "2025-07-17",
+  "l": "https://www.autoblog.com.uy/2025/07/prueba-lynk-co-02-halo-ev-66-kwh.html",
   "t": "estimado",
   "d": true,
-  "o": "Estimado por el tamaño del auto: no encontramos una medición."
+  "o": "Medido en otra versión: Lynk & Co 02 Halo EV."
  },
  {
   "g": "Más autos eléctricos",
@@ -11570,12 +24182,12 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Fiat 600e: consumo en ciudad y en ruta",
-  "v": "7,7 y 6,2 km por kWh (13 y 16 kWh/100 km)",
-  "f": "2026-12",
-  "l": "",
-  "t": "estimado",
-  "d": true,
-  "o": "Estimado por el tamaño del auto: no encontramos una medición."
+  "v": "7,0 y 6,1 km por kWh (14,3 y 16,5 kWh/100 km)",
+  "f": "2026-02-27",
+  "l": "https://www.autoblog.com.uy/2026/02/prueba-fiat-600e-54-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos eléctricos",
@@ -11590,12 +24202,12 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Hyundai Elexio Limited: consumo en ciudad y en ruta",
-  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
-  "f": "2026-12",
-  "l": "",
-  "t": "estimado",
-  "d": true,
-  "o": "Estimado por el tamaño del auto: no encontramos una medición."
+  "v": "6,8 y 5,4 km por kWh (14,8 y 18,4 kWh/100 km)",
+  "f": "2026-12-18",
+  "l": "https://www.autoblog.com.uy/2026/12/prueba-hyundai-elexio-limited-fwd-62-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos eléctricos",
@@ -11610,12 +24222,12 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Jeep Avenger Summit eléctrico: consumo en ciudad y en ruta",
-  "v": "7,7 y 6,2 km por kWh (13 y 16 kWh/100 km)",
-  "f": "2026-12",
-  "l": "",
-  "t": "estimado",
-  "d": true,
-  "o": "Estimado por el tamaño del auto: no encontramos una medición."
+  "v": "7,0 y 6,1 km por kWh (14,3 y 16,5 kWh/100 km)",
+  "f": "2025-09-05",
+  "l": "https://www.autoblog.com.uy/2025/09/prueba-jeep-avenger-summit-54-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos eléctricos",
@@ -11730,12 +24342,12 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Toyota bZ4X: consumo en ciudad y en ruta",
-  "v": "7,4 y 5,9 km por kWh (13,5 y 16,9 kWh/100 km)",
-  "f": "2026-04-24",
-  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-toyota-bz4x.html",
-  "t": "estimado",
-  "d": true,
-  "o": "Calculado con la autonomía publicada (525 km WLTC), ajustada a lo que miden las pruebas uruguayas."
+  "v": "9,3 y 6,1 km por kWh (10,8 y 16,4 kWh/100 km)",
+  "f": "2026-06-25",
+  "l": "https://www.autoblog.com.uy/2026/06/prueba-toyota-bz4x-limited-2wd-7311-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos eléctricos",
@@ -11790,12 +24402,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Onix LT 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "15,9 y 19,2 km por litro (6,3 y 5,2 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "15,9 y 23,3 km por litro (6,3 y 4,3 L/100 km)",
+  "f": "2023-09-04",
+  "l": "https://www.autoblog.com.uy/2023/09/contacto-chevrolet-onix-ls-10.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 13,5 y 16,3 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Chevrolet Onix LS 1.0."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -11910,12 +24522,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Sonic Premier 1.0 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "13,9 y 17,9 km por litro (7,2 y 5,6 L/100 km)",
-  "f": "2026-12",
-  "l": "",
+  "v": "14,5 y 16,4 km por litro (6,9 y 6,1 L/100 km)",
+  "f": "2026-09-11",
+  "l": "https://www.autoblog.com.uy/2026/09/prueba-chevrolet-sonic-rs-10-turbo-at.html",
   "t": "estimado",
   "d": true,
-  "o": "Usamos el del Onix automático en la tabla de INMETRO, con algo más por el tamaño."
+  "o": "Medido en otra versión: Chevrolet Sonic RS 1.0 Turbo."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -11970,12 +24582,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Montana LT 1.2 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "13,0 y 15,9 km por litro (7,7 y 6,3 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "13,7 y 18,9 km por litro (7,3 y 5,3 L/100 km)",
+  "f": "2023-03-29",
+  "l": "https://www.autoblog.com.uy/2023/03/prueba-chevrolet-montana-premier-12.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 11,0 y 13,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Chevrolet Montana Premier 1.2 Turbo."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -11990,12 +24602,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Montana Premier 1.2 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "13,0 y 15,9 km por litro (7,7 y 6,3 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 11,0 y 13,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "13,7 y 18,9 km por litro (7,3 y 5,3 L/100 km)",
+  "f": "2023-03-29",
+  "l": "https://www.autoblog.com.uy/2023/03/prueba-chevrolet-montana-premier-12.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12010,12 +24622,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Citroën C3 Live 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "15,6 y 17,2 km por litro (6,4 y 5,8 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "16,4 y 19,6 km por litro (6,1 y 5,1 L/100 km)",
+  "f": "2024-05-31",
+  "l": "https://www.autoblog.com.uy/2024/05/contacto-citroen-c3-10-mt-feel.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 13,2 y 14,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Citroën C3 Feel."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12030,12 +24642,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Citroën C3 Feel 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "15,6 y 17,2 km por litro (6,4 y 5,8 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 13,2 y 14,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "16,4 y 19,6 km por litro (6,1 y 5,1 L/100 km)",
+  "f": "2024-05-31",
+  "l": "https://www.autoblog.com.uy/2024/05/contacto-citroen-c3-10-mt-feel.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12110,12 +24722,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Mobi Trekking 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "16,4 y 17,9 km por litro (6,1 y 5,6 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 14,0 y 15,1 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "16,7 y 21,3 km por litro (6 y 4,7 L/100 km)",
+  "f": "2023-08-09",
+  "l": "https://www.autoblog.com.uy/2023/08/contacto-fiat-mobi-trekking-10.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12170,12 +24782,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Pulse Drive 1.3 M/T: consumo en ciudad y en ruta",
-  "v": "14,9 y 17,2 km por litro (6,7 y 5,8 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 12,6 y 14,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "13,7 y 18,9 km por litro (7,3 y 5,3 L/100 km)",
+  "f": "2023-03-27",
+  "l": "https://www.autoblog.com.uy/2023/03/contacto-fiat-pulse-drive-13-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12250,12 +24862,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Strada Volcano Cabina Doble 1.3 CVT: consumo en ciudad y en ruta",
-  "v": "14,9 y 15,9 km por litro (6,7 y 6,3 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 12,6 y 13,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "13,7 y 16,1 km por litro (7,3 y 6,2 L/100 km)",
+  "f": "2024-01-22",
+  "l": "https://www.autoblog.com.uy/2024/01/contacto-fiat-strada-volcano-cabina.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12270,12 +24882,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Toro Freedom 1.3 T270 A/T: consumo en ciudad y en ruta",
-  "v": "11,1 y 12,8 km por litro (9 y 7,8 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "12,8 y 15,4 km por litro (7,8 y 6,5 L/100 km)",
+  "f": "2023-07-31",
+  "l": "https://www.autoblog.com.uy/2023/07/contacto-fiat-toro-volcano-13-270-turbo.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 9,4 y 10,8 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Fiat Toro Volcano."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12290,12 +24902,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Toro Volcano 1.3 T270 A/T: consumo en ciudad y en ruta",
-  "v": "11,1 y 12,8 km por litro (9 y 7,8 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 9,4 y 10,8 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "12,8 y 15,4 km por litro (7,8 y 6,5 L/100 km)",
+  "f": "2023-07-31",
+  "l": "https://www.autoblog.com.uy/2023/07/contacto-fiat-toro-volcano-13-270-turbo.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12310,12 +24922,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Honda WR-V Sport 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "14,1 y 15,2 km por litro (7,1 y 6,6 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "14,9 y 18,5 km por litro (6,7 y 5,4 L/100 km)",
+  "f": "2026-03-13",
+  "l": "https://www.autoblog.com.uy/2026/03/prueba-honda-wr-v-ex-l-15-cvt.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 12,0 y 12,8 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Honda WR-V EX-L 1.5."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12330,12 +24942,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Honda WR-V EX-L 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "14,1 y 15,2 km por litro (7,1 y 6,6 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 12,0 y 12,8 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "14,9 y 18,5 km por litro (6,7 y 5,4 L/100 km)",
+  "f": "2026-03-13",
+  "l": "https://www.autoblog.com.uy/2026/03/prueba-honda-wr-v-ex-l-15-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12350,12 +24962,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Honda HR-V EX-L 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "14,7 y 16,4 km por litro (6,8 y 6,1 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 12,5 y 13,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "14,3 y 18,5 km por litro (7 y 5,4 L/100 km)",
+  "f": "2024-01-11",
+  "l": "https://www.autoblog.com.uy/2024/01/prueba-honda-hr-v-ex-l-15-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12430,12 +25042,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai HB20S 1.0 Comfort M/T: consumo en ciudad y en ruta",
-  "v": "15,9 y 18,2 km por litro (6,3 y 5,5 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 13,4 y 15,4 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "13,7 y 19,2 km por litro (7,3 y 5,2 L/100 km)",
+  "f": "2021-05-27",
+  "l": "https://www.autoblog.com.uy/2021/05/contacto-hyundai-hb20s-10-comfort-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12450,12 +25062,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai HB20S 1.0 Premium M/T: consumo en ciudad y en ruta",
-  "v": "15,9 y 18,2 km por litro (6,3 y 5,5 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "13,7 y 19,2 km por litro (7,3 y 5,2 L/100 km)",
+  "f": "2021-05-27",
+  "l": "https://www.autoblog.com.uy/2021/05/contacto-hyundai-hb20s-10-comfort-mt.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 13,4 y 15,4 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Hyundai HB20S 1.0 Comfort."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12910,12 +25522,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Jeep Renegade Altitude 1.3 T270 A/T: consumo en ciudad y en ruta",
-  "v": "13,2 y 14,7 km por litro (7,6 y 6,8 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "12,8 y 15,9 km por litro (7,8 y 6,3 L/100 km)",
+  "f": "2022-12-16",
+  "l": "https://www.autoblog.com.uy/2022/12/contacto-jeep-renegade-longitude-13.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 11,1 y 12,4 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Jeep Renegade Longitude."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12930,12 +25542,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Jeep Compass Sport 1.3 T270 A/T: consumo en ciudad y en ruta",
-  "v": "11,9 y 14,3 km por litro (8,4 y 7 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "11,6 y 15,2 km por litro (8,6 y 6,6 L/100 km)",
+  "f": "2021-10-19",
+  "l": "https://www.autoblog.com.uy/2021/10/contacto-jeep-compass-limited-13-t270.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 10,1 y 12,1 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Jeep Compass Limited."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12950,12 +25562,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Versa Drive Sense 1.6 M/T: consumo en ciudad y en ruta",
-  "v": "13,5 y 17,5 km por litro (7,4 y 5,7 L/100 km)",
-  "f": "2026-12",
-  "l": "",
+  "v": "14,3 y 19,6 km por litro (7 y 5,1 L/100 km)",
+  "f": "2023-06-02",
+  "l": "https://www.autoblog.com.uy/2023/06/contacto-nissan-versa-16-advance-mt.html",
   "t": "estimado",
   "d": true,
-  "o": "Usamos el del Versa automático."
+  "o": "Medido en otra versión: Nissan Versa Advance manual."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12970,12 +25582,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Versa Sense 1.6 M/T: consumo en ciudad y en ruta",
-  "v": "13,5 y 17,5 km por litro (7,4 y 5,7 L/100 km)",
-  "f": "2026-12",
-  "l": "",
+  "v": "14,3 y 19,6 km por litro (7 y 5,1 L/100 km)",
+  "f": "2023-06-02",
+  "l": "https://www.autoblog.com.uy/2023/06/contacto-nissan-versa-16-advance-mt.html",
   "t": "estimado",
   "d": true,
-  "o": "Usamos el del Versa automático."
+  "o": "Medido en otra versión: Nissan Versa Advance manual."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -12990,12 +25602,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Versa Advance 1.6 CVT: consumo en ciudad y en ruta",
-  "v": "13,5 y 17,9 km por litro (7,4 y 5,6 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "14,3 y 18,5 km por litro (7 y 5,4 L/100 km)",
+  "f": "2026-11-27",
+  "l": "https://www.autoblog.com.uy/2026/11/prueba-nissan-versa-16-exclusive-cvt.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 11,5 y 15,0 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Nissan Versa 1.6 Exclusive."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13090,12 +25702,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Peugeot 208 Active 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "16,1 y 18,2 km por litro (6,2 y 5,5 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "14,7 y 19,6 km por litro (6,8 y 5,1 L/100 km)",
+  "f": "2023-10-16",
+  "l": "https://www.autoblog.com.uy/2023/10/contacto-peugeot-208-style-10-bvm5.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 13,6 y 15,3 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Peugeot 208 Style."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13110,12 +25722,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Peugeot 208 Style 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "16,1 y 18,2 km por litro (6,2 y 5,5 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 13,6 y 15,3 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "14,7 y 19,6 km por litro (6,8 y 5,1 L/100 km)",
+  "f": "2023-10-16",
+  "l": "https://www.autoblog.com.uy/2023/10/contacto-peugeot-208-style-10-bvm5.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13130,12 +25742,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Peugeot 208 GT T200 MHEV 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "15,4 y 16,4 km por litro (6,5 y 6,1 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 13,0 y 13,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "14,5 y 17,2 km por litro (6,9 y 5,8 L/100 km)",
+  "f": "2024-10-10",
+  "l": "https://www.autoblog.com.uy/2024/10/contacto-peugeot-208-gt-10-turbo-200-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13380,12 +25992,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Kardian Evolution 1.0 TCe 120 EDC: precio de lista 0 km",
-  "v": "USD 25.800",
-  "f": "2025-09-01",
-  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+  "v": "USD 24.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "El precio es de setiembre de 2025. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13400,12 +26012,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Kardian Techno 1.0 TCe 120 EDC: precio de lista 0 km",
-  "v": "USD 27.500",
-  "f": "2025-09-01",
-  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+  "v": "USD 27.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "El precio es de setiembre de 2025. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13420,12 +26032,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Kardian Iconic 1.0 TCe 120 EDC: precio de lista 0 km",
-  "v": "USD 30.000",
-  "f": "2025-09-01",
-  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+  "v": "USD 28.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "El precio es de setiembre de 2025. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13440,12 +26052,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Duster Intens Plus 1.6 SCe M/T: precio de lista 0 km",
-  "v": "USD 25.800",
+  "v": "USD 24.500",
   "f": "2026-12",
-  "l": "https://www.todomotor.uy/marcas/renault",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "Hay listas con otro precio. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13460,12 +26072,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Duster Intens Plus 1.6 SCe CVT: precio de lista 0 km",
-  "v": "USD 26.800",
+  "v": "USD 24.990",
   "f": "2026-12",
-  "l": "https://www.todomotor.uy/marcas/renault",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "Hay listas con otro precio. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13510,12 +26122,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Duster Iconic Plus 1.3 TCe CVT: consumo en ciudad y en ruta",
-  "v": "13,3 y 17,5 km por litro (7,5 y 5,7 L/100 km)",
-  "f": "2026-12",
-  "l": "",
+  "v": "14,1 y 18,9 km por litro (7,1 y 5,3 L/100 km)",
+  "f": "2021-12-13",
+  "l": "https://www.autoblog.com.uy/2021/12/contacto-renault-duster-intens-vision.html",
   "t": "estimado",
   "d": true,
-  "o": "Usamos el del Duster 1.6 CVT."
+  "o": "Medido en otra versión: Renault Duster 1.3 CVT."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13560,82 +26172,82 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Cargo 1.6 SCe M/T: precio de lista 0 km",
-  "v": "USD 19.800",
+  "v": "USD 19.990",
   "f": "2026-12",
-  "l": "https://www.todomotor.uy/marcas/renault",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "Hay listas con otro precio. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Cargo 1.6 SCe M/T: consumo en ciudad y en ruta",
-  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
-  "f": "2026-12",
-  "l": "",
+  "v": "14,3 y 16,7 km por litro (7 y 6 L/100 km)",
+  "f": "2022-09-05",
+  "l": "https://www.autoblog.com.uy/2022/09/contacto-doble-renault-oroch-zen-16-sce.html",
   "t": "estimado",
   "d": true,
-  "o": "Usamos el del Duster 1.6 manual, con el mismo motor."
+  "o": "Medido en otra versión: Renault Oroch Zen 1.6."
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Zen 1.6 SCe M/T: precio de lista 0 km",
-  "v": "USD 23.000",
+  "v": "USD 21.900",
   "f": "2026-12",
-  "l": "https://www.todomotor.uy/marcas/renault",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "Hay listas con otro precio. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Zen 1.6 SCe M/T: consumo en ciudad y en ruta",
-  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
-  "f": "2026-12",
-  "l": "",
-  "t": "estimado",
-  "d": true,
-  "o": "Usamos el del Duster 1.6 manual, con el mismo motor."
+  "v": "14,3 y 16,7 km por litro (7 y 6 L/100 km)",
+  "f": "2022-09-05",
+  "l": "https://www.autoblog.com.uy/2022/09/contacto-doble-renault-oroch-zen-16-sce.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Intens Outsider 1.6 SCe M/T: precio de lista 0 km",
-  "v": "USD 24.600",
+  "v": "USD 24.490",
   "f": "2026-12",
-  "l": "https://www.todomotor.uy/marcas/renault",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "Hay listas con otro precio. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Intens Outsider 1.6 SCe M/T: consumo en ciudad y en ruta",
-  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
-  "f": "2026-12",
-  "l": "",
+  "v": "14,3 y 16,7 km por litro (7 y 6 L/100 km)",
+  "f": "2022-09-05",
+  "l": "https://www.autoblog.com.uy/2022/09/contacto-doble-renault-oroch-zen-16-sce.html",
   "t": "estimado",
   "d": true,
-  "o": "Usamos el del Duster 1.6 manual, con el mismo motor."
+  "o": "Medido en otra versión: Renault Oroch Zen 1.6."
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Intens 1.3 TCe CVT: precio de lista 0 km",
-  "v": "USD 26.000",
+  "v": "USD 25.990",
   "f": "2026-12",
-  "l": "https://www.todomotor.uy/marcas/renault",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "Hay listas con otro precio. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Intens 1.3 TCe CVT: consumo en ciudad y en ruta",
   "v": "13,3 y 17,5 km por litro (7,5 y 5,7 L/100 km)",
-  "f": "2026-12",
-  "l": "",
+  "f": "2023-01-05",
+  "l": "https://www.autoblog.com.uy/2023/01/contacto-renault-oroch-intens-outsider.html",
   "t": "estimado",
   "d": true,
-  "o": "Usamos el del Duster 1.6 CVT."
+  "o": "Medido en otra versión: Renault Oroch 1.3 CVT."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13930,12 +26542,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Polo Highline A/T: consumo en ciudad y en ruta",
-  "v": "14,7 y 17,9 km por litro (6,8 y 5,6 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 12,5 y 15,2 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "13,7 y 18,9 km por litro (7,3 y 5,3 L/100 km)",
+  "f": "2023-10-13",
+  "l": "https://www.autoblog.com.uy/2023/10/contacto-volkswagen-polo-highline-170.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13950,32 +26562,32 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Virtus Trendline 170 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "13,5 y 18,9 km por litro (7,4 y 5,3 L/100 km)",
+  "f": "2023-10-19",
+  "l": "https://www.autoblog.com.uy/2023/10/contacto-volkswagen-virtus-highline-170.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 12,2 y 14,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Volkswagen Virtus Highline 170 TSI."
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Virtus Comfortline 170 TSI 1.0 A/T: precio de lista 0 km",
-  "v": "USD 27.690",
-  "f": "2026-11",
-  "l": "https://revistamotortop.com/precios-0km-en-uruguay/",
+  "v": "USD 28.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "Hay listas con otro precio. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Virtus Comfortline 170 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "13,5 y 18,9 km por litro (7,4 y 5,3 L/100 km)",
+  "f": "2023-10-19",
+  "l": "https://www.autoblog.com.uy/2023/10/contacto-volkswagen-virtus-highline-170.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 12,2 y 14,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Volkswagen Virtus Highline 170 TSI."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -13990,19 +26602,19 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Virtus Highline 170 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 12,2 y 14,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "13,5 y 18,9 km por litro (7,4 y 5,3 L/100 km)",
+  "f": "2023-10-19",
+  "l": "https://www.autoblog.com.uy/2023/10/contacto-volkswagen-virtus-highline-170.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Tera Trend 1.0 MPI M/T: precio de lista 0 km",
-  "v": "USD 22.890",
-  "f": "2026-11",
-  "l": "https://revistamotortop.com/precios-0km-en-uruguay/",
+  "v": "USD 20.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -14020,9 +26632,9 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Tera Comfort 170 TSI 1.0 A/T: precio de lista 0 km",
-  "v": "USD 26.790",
-  "f": "2026-11",
-  "l": "https://revistamotortop.com/precios-0km-en-uruguay/",
+  "v": "USD 24.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -14040,9 +26652,9 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Tera Outfit 170 TSI 1.0 A/T: precio de lista 0 km",
-  "v": "USD 29.990",
-  "f": "2026-11",
-  "l": "https://revistamotortop.com/precios-0km-en-uruguay/",
+  "v": "USD 27.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -14070,12 +26682,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Nivus Comfortline 170 TSI 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "14,3 y 18,2 km por litro (7 y 5,5 L/100 km)",
-  "f": "2026-12",
-  "l": "",
+  "v": "13,9 y 18,2 km por litro (7,2 y 5,5 L/100 km)",
+  "f": "2025-04-28",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-volkswagen-nivus-comfortline.html",
   "t": "estimado",
   "d": true,
-  "o": "Usamos el del Nivus automático."
+  "o": "Medido en otra versión: Volkswagen Nivus Comfortline 200 TSI."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -14090,12 +26702,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Nivus Comfortline 200 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "14,3 y 18,2 km por litro (7 y 5,5 L/100 km)",
-  "f": "2021-06-25",
-  "l": "https://www.autoblog.com.uy/2021/06/prueba-comparativa-volkswagen-nivus.html",
-  "t": "estimado",
-  "d": true,
-  "o": "Medido por Autoblog en el Nivus Highline 200 TSI 2021 (mismo motor)."
+  "v": "13,9 y 18,2 km por litro (7,2 y 5,5 L/100 km)",
+  "f": "2025-04-28",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-volkswagen-nivus-comfortline.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -14110,12 +26722,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Nivus Highline 200 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "14,3 y 18,2 km por litro (7 y 5,5 L/100 km)",
-  "f": "2021-06-25",
-  "l": "https://www.autoblog.com.uy/2021/06/prueba-comparativa-volkswagen-nivus.html",
+  "v": "13,9 y 18,2 km por litro (7,2 y 5,5 L/100 km)",
+  "f": "2025-04-28",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-volkswagen-nivus-comfortline.html",
   "t": "estimado",
   "d": true,
-  "o": "Medido por Autoblog en el Nivus Highline 200 TSI 2021 (mismo motor)."
+  "o": "Medido en otra versión: Volkswagen Nivus Comfortline 200 TSI."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -14130,22 +26742,22 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen T-Cross Trendline 170 TSI 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "14,7 y 17,9 km por litro (6,8 y 5,6 L/100 km)",
-  "f": "2026-12",
-  "l": "",
-  "t": "estimado",
-  "d": true,
-  "o": "Usamos el del T-Cross automático."
+  "v": "14,5 y 16,9 km por litro (6,9 y 5,9 L/100 km)",
+  "f": "2024-10-09",
+  "l": "https://www.autoblog.com.uy/2024/10/contacto-volkswagen-t-cross-trendline.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen T-Cross Trendline 200 TSI 1.0 A/T: precio de lista 0 km",
-  "v": "USD 30.490",
-  "f": "2026-11",
-  "l": "https://revistamotortop.com/precios-0km-en-uruguay/",
+  "v": "USD 29.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
-  "d": true,
-  "o": "Hay listas con otro precio. Confirmalo."
+  "d": false,
+  "o": ""
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -14250,19 +26862,19 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Saveiro Cabina Simple 1.6 M/T: consumo en ciudad y en ruta",
-  "v": "13,2 y 15,2 km por litro (7,6 y 6,6 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "v": "11,2 y 16,1 km por litro (8,9 y 6,2 L/100 km)",
+  "f": "2024-10-25",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-volkswagen-saveiro-cabina-doble.html",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO, de Brasil, da 11,2 y 12,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "o": "Medido en otra versión: Volkswagen Saveiro Cabina Doble 1.6."
  },
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Saveiro Cabina Doble 1.6 M/T: precio de lista 0 km",
-  "v": "USD 19.290",
-  "f": "2026-11",
-  "l": "https://revistamotortop.com/precios-0km-en-uruguay/",
+  "v": "USD 17.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -14270,12 +26882,12 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Saveiro Cabina Doble 1.6 M/T: consumo en ciudad y en ruta",
-  "v": "13,3 y 14,7 km por litro (7,5 y 6,8 L/100 km)",
-  "f": "2026-02-27",
-  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
-  "t": "estimado",
-  "d": true,
-  "o": "INMETRO, de Brasil, da 11,3 y 12,4 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+  "v": "11,2 y 16,1 km por litro (8,9 y 6,2 L/100 km)",
+  "f": "2024-10-25",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-volkswagen-saveiro-cabina-doble.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
  },
  {
   "g": "Más autos a nafta e híbridos",
@@ -14436,6 +27048,9126 @@ const FUENTES = [
   "t": "estimado",
   "d": true,
   "o": "Medido en la generación anterior."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Arcfox T1 Extra Full: precio de lista 0 km",
+  "v": "USD 25.650",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Arcfox T1 Extra Full: consumo en ciudad y en ruta",
+  "v": "8,1 y 6,2 km por kWh (12,3 y 16,1 kWh/100 km)",
+  "f": "2026-12-23",
+  "l": "https://www.autoblog.com.uy/2026/12/prueba-arcfox-t1-extra-full-424-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Arcfox αS5 Air: precio de lista 0 km",
+  "v": "USD 39.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Arcfox αS5 Air: consumo en ciudad y en ruta",
+  "v": "8,2 y 6,5 km por kWh (12,2 y 15,3 kWh/100 km)",
+  "f": "2026-06-15",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-arcfox-s5.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (560 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback 35 TFSI 1.4: precio de lista 0 km",
+  "v": "USD 55.600",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback 35 TFSI 1.4: consumo en ciudad y en ruta",
+  "v": "14,5 y 19,6 km por litro (6,9 y 5,1 L/100 km)",
+  "f": "2025-04-04",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-audi-a3-sportback-s-line-35.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi A3 Sportback S line."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback Advanced 35 TFSI 1.4: precio de lista 0 km",
+  "v": "USD 60.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback Advanced 35 TFSI 1.4: consumo en ciudad y en ruta",
+  "v": "14,5 y 19,6 km por litro (6,9 y 5,1 L/100 km)",
+  "f": "2025-04-04",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-audi-a3-sportback-s-line-35.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi A3 Sportback S line."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback Advanced Plus 35 TFSI 1.4: precio de lista 0 km",
+  "v": "USD 65.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback Advanced Plus 35 TFSI 1.4: consumo en ciudad y en ruta",
+  "v": "14,5 y 19,6 km por litro (6,9 y 5,1 L/100 km)",
+  "f": "2025-04-04",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-audi-a3-sportback-s-line-35.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi A3 Sportback S line."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback S line 35 TFSI 1.4: precio de lista 0 km",
+  "v": "USD 68.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback S line 35 TFSI 1.4: consumo en ciudad y en ruta",
+  "v": "14,5 y 19,6 km por litro (6,9 y 5,1 L/100 km)",
+  "f": "2025-04-04",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-audi-a3-sportback-s-line-35.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback S line Plus 35 TFSI 1.4: precio de lista 0 km",
+  "v": "USD 71.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sportback S line Plus 35 TFSI 1.4: consumo en ciudad y en ruta",
+  "v": "14,5 y 19,6 km por litro (6,9 y 5,1 L/100 km)",
+  "f": "2025-04-04",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-audi-a3-sportback-s-line-35.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi A3 Sportback S line."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sedán 35 TFSI 1.4: precio de lista 0 km",
+  "v": "USD 58.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sedán 35 TFSI 1.4: consumo en ciudad y en ruta",
+  "v": "14,5 y 19,6 km por litro (6,9 y 5,1 L/100 km)",
+  "f": "2025-04-04",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-audi-a3-sportback-s-line-35.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi A3 Sportback S line."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sedán Advanced 35 TFSI 1.4: precio de lista 0 km",
+  "v": "USD 63.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sedán Advanced 35 TFSI 1.4: consumo en ciudad y en ruta",
+  "v": "14,5 y 19,6 km por litro (6,9 y 5,1 L/100 km)",
+  "f": "2025-04-04",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-audi-a3-sportback-s-line-35.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi A3 Sportback S line."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sedán S line 35 TFSI 1.4: precio de lista 0 km",
+  "v": "USD 69.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi A3 Sedán S line 35 TFSI 1.4: consumo en ciudad y en ruta",
+  "v": "14,5 y 19,6 km por litro (6,9 y 5,1 L/100 km)",
+  "f": "2025-04-04",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-audi-a3-sportback-s-line-35.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi A3 Sportback S line."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi RS 3 Sedán 2.5 TFSI quattro: precio de lista 0 km",
+  "v": "USD 161.100",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi RS 3 Sedán 2.5 TFSI quattro: consumo en ciudad y en ruta",
+  "v": "8,6 y 11,6 km por litro (11,6 y 8,6 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,3 y 9,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi A6 Sportback e-tron Performance: precio de lista 0 km",
+  "v": "USD 118.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi A6 Sportback e-tron Performance: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,5 km por kWh (16,3 y 22,3 kWh/100 km)",
+  "f": "2025-03-27",
+  "l": "https://www.autoblog.com.uy/2025/03/prueba-audi-q6-e-tron-quattro-s-line.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Audi Q6 e-tron quattro S line, con la misma batería."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi S e-tron GT quattro: precio de lista 0 km",
+  "v": "USD 175.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi S e-tron GT quattro: consumo en ciudad y en ruta",
+  "v": "5,3 y 4,4 km por kWh (18,9 y 22,6 kWh/100 km)",
+  "f": "2022-06-24",
+  "l": "https://www.autoblog.com.uy/2022/06/prueba-audi-rs-e-tron-gt-quattro-934-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Audi RS e-tron GT quattro, de la versión anterior."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi RS e-tron GT Performance quattro: precio de lista 0 km",
+  "v": "USD 224.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi RS e-tron GT Performance quattro: consumo en ciudad y en ruta",
+  "v": "5,3 y 4,4 km por kWh (18,9 y 22,6 kWh/100 km)",
+  "f": "2022-06-24",
+  "l": "https://www.autoblog.com.uy/2022/06/prueba-audi-rs-e-tron-gt-quattro-934-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Audi RS e-tron GT quattro, de la versión anterior."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q3 Advanced 1.4 TFSI: precio de lista 0 km",
+  "v": "USD 68.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q3 Advanced 1.4 TFSI: consumo en ciudad y en ruta",
+  "v": "14,5 y 18,5 km por litro (6,9 y 5,4 L/100 km)",
+  "f": "2019-12-06",
+  "l": "https://www.autoblog.com.uy/2019/12/prueba-audi-q3-advanced-14-tfsi-s-tronic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Audi Q3 Advanced 1.4 TFSI, de la generación anterior con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q3 Advanced Plus 1.4 TFSI: precio de lista 0 km",
+  "v": "USD 76.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q3 Advanced Plus 1.4 TFSI: consumo en ciudad y en ruta",
+  "v": "14,5 y 18,5 km por litro (6,9 y 5,4 L/100 km)",
+  "f": "2019-12-06",
+  "l": "https://www.autoblog.com.uy/2019/12/prueba-audi-q3-advanced-14-tfsi-s-tronic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Audi Q3 Advanced 1.4 TFSI, de la generación anterior con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q3 Sportback S line 1.4 TFSI: precio de lista 0 km",
+  "v": "USD 84.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q3 Sportback S line 1.4 TFSI: consumo en ciudad y en ruta",
+  "v": "14,5 y 18,5 km por litro (6,9 y 5,4 L/100 km)",
+  "f": "2019-12-06",
+  "l": "https://www.autoblog.com.uy/2019/12/prueba-audi-q3-advanced-14-tfsi-s-tronic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Audi Q3 Advanced 1.4 TFSI, de la generación anterior con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q5 2.0 TFSI: precio de lista 0 km",
+  "v": "USD 81.700",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q5 2.0 TFSI: consumo en ciudad y en ruta",
+  "v": "9,8 y 12,0 km por litro (10,2 y 8,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,3 y 10,2 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q5 Advanced 2.0 TFSI quattro: precio de lista 0 km",
+  "v": "USD 93.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q5 Advanced 2.0 TFSI quattro: consumo en ciudad y en ruta",
+  "v": "9,8 y 12,0 km por litro (10,2 y 8,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,3 y 10,2 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q5 S line 2.0 TFSI quattro: precio de lista 0 km",
+  "v": "USD 106.400",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q5 S line 2.0 TFSI quattro: consumo en ciudad y en ruta",
+  "v": "9,8 y 12,0 km por litro (10,2 y 8,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,3 y 10,2 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi SQ5 3.0 TFSI quattro: precio de lista 0 km",
+  "v": "USD 172.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi SQ5 3.0 TFSI quattro: consumo en ciudad y en ruta",
+  "v": "8,5 y 10,9 km por litro (11,8 y 9,2 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,2 y 9,2 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q5 Sportback S line 2.0 TFSI quattro: precio de lista 0 km",
+  "v": "USD 111.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q5 Sportback S line 2.0 TFSI quattro: consumo en ciudad y en ruta",
+  "v": "9,8 y 12,0 km por litro (10,2 y 8,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,3 y 10,2 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi SQ5 Sportback 3.0 TFSI quattro: precio de lista 0 km",
+  "v": "USD 178.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi SQ5 Sportback 3.0 TFSI quattro: consumo en ciudad y en ruta",
+  "v": "8,1 y 10,5 km por litro (12,3 y 9,5 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 6,9 y 8,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q7 45 TFSI 2.0 MHEV quattro: precio de lista 0 km",
+  "v": "USD 140.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q7 45 TFSI 2.0 MHEV quattro: consumo en ciudad y en ruta",
+  "v": "8,9 y 12,5 km por litro (11,2 y 8 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/audi/q7",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 20 y 26 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q7 55 TFSI 3.0 MHEV quattro: precio de lista 0 km",
+  "v": "USD 174.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q7 55 TFSI 3.0 MHEV quattro: consumo en ciudad y en ruta",
+  "v": "8,3 y 10,1 km por litro (12,1 y 9,9 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,0 y 8,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q7 55 TFSI 3.0 MHEV S line quattro: precio de lista 0 km",
+  "v": "USD 190.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q7 55 TFSI 3.0 MHEV S line quattro: consumo en ciudad y en ruta",
+  "v": "8,3 y 10,1 km por litro (12,1 y 9,9 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,0 y 8,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q8 55 TFSI 3.0 MHEV quattro: precio de lista 0 km",
+  "v": "USD 212.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Audi Q8 55 TFSI 3.0 MHEV quattro: consumo en ciudad y en ruta",
+  "v": "8,0 y 9,1 km por litro (12,5 y 11 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 6,8 y 7,7 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi Q6 e-tron Advanced: precio de lista 0 km",
+  "v": "USD 69.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi Q6 e-tron Advanced: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,5 km por kWh (16,3 y 22,3 kWh/100 km)",
+  "f": "2025-03-27",
+  "l": "https://www.autoblog.com.uy/2025/03/prueba-audi-q6-e-tron-quattro-s-line.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi Q6 e-tron quattro S line."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi Q6 e-tron quattro: precio de lista 0 km",
+  "v": "USD 94.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi Q6 e-tron quattro: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,5 km por kWh (16,3 y 22,3 kWh/100 km)",
+  "f": "2025-03-27",
+  "l": "https://www.autoblog.com.uy/2025/03/prueba-audi-q6-e-tron-quattro-s-line.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi Q6 e-tron quattro S line."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi Q6 Sportback e-tron performance: precio de lista 0 km",
+  "v": "USD 84.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi Q6 Sportback e-tron performance: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,5 km por kWh (16,3 y 22,3 kWh/100 km)",
+  "f": "2025-03-27",
+  "l": "https://www.autoblog.com.uy/2025/03/prueba-audi-q6-e-tron-quattro-s-line.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi Q6 e-tron quattro S line."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi Q6 Sportback e-tron quattro: precio de lista 0 km",
+  "v": "USD 99.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Audi Q6 Sportback e-tron quattro: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,5 km por kWh (16,3 y 22,3 kWh/100 km)",
+  "f": "2025-03-27",
+  "l": "https://www.autoblog.com.uy/2025/03/prueba-audi-q6-e-tron-quattro-s-line.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Audi Q6 e-tron quattro S line."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avantier EX Full: precio de lista 0 km",
+  "v": "USD 9.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avantier EX Full: consumo en ciudad y en ruta",
+  "v": "10,5 y 8,4 km por kWh (9,5 y 11,9 kWh/100 km)",
+  "f": "2026-05-13",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-avantier-ex.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (180 km CLTC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avantier EX Extra-Full: precio de lista 0 km",
+  "v": "USD 10.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avantier EX Extra-Full: consumo en ciudad y en ruta",
+  "v": "10,5 y 8,4 km por kWh (9,5 y 11,9 kWh/100 km)",
+  "f": "2026-05-13",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-avantier-ex.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (180 km CLTC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avatr 11 Long Range RWD: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avatr 11 Long Range RWD: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,8 km por kWh (16,4 y 20,7 kWh/100 km)",
+  "f": "2026-08-21",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (575 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avatr 11 Ultra Long Range 5 plazas AWD: precio de lista 0 km",
+  "v": "USD 78.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avatr 11 Ultra Long Range 5 plazas AWD: consumo en ciudad y en ruta",
+  "v": "5,1 y 4,1 km por kWh (19,5 y 24,5 kWh/100 km)",
+  "f": "2026-08-21",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (625 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avatr 11 Ultra Long Range 4 plazas AWD: precio de lista 0 km",
+  "v": "USD 79.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Avatr 11 Ultra Long Range 4 plazas AWD: consumo en ciudad y en ruta",
+  "v": "5,1 y 4,1 km por kWh (19,5 y 24,5 kWh/100 km)",
+  "f": "2026-08-21",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (625 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BAIC EU5: precio de lista 0 km",
+  "v": "USD 26.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BAIC EU5: consumo en ciudad y en ruta",
+  "v": "7,5 y 6,0 km por kWh (13,3 y 16,8 kWh/100 km)",
+  "f": "2023-02-24",
+  "l": "https://www.autoblog.com.uy/2023/02/lanzamiento-baic-eu5.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (381 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BAIC X55e 1.5 Comfort: precio de lista 0 km",
+  "v": "USD 27.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BAIC X55e 1.5 Comfort: consumo en ciudad y en ruta",
+  "v": "22,7 y 18,9 km por litro (4,4 y 5,3 L/100 km)",
+  "f": "2026-10-23",
+  "l": "https://www.autoblog.com.uy/2026/10/prueba-baic-x55e-15-luxury.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BAIC X55e 1.5 Luxury."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BAIC X55e 1.5 Luxury: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BAIC X55e 1.5 Luxury: consumo en ciudad y en ruta",
+  "v": "22,7 y 18,9 km por litro (4,4 y 5,3 L/100 km)",
+  "f": "2026-10-23",
+  "l": "https://www.autoblog.com.uy/2026/10/prueba-baic-x55e-15-luxury.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BAIC BJ30e 1.5T DHT 2WD: precio de lista 0 km",
+  "v": "USD 38.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BAIC BJ30e 1.5T DHT 2WD: consumo en ciudad y en ruta",
+  "v": "22,2 y 16,9 km por litro (4,5 y 5,9 L/100 km)",
+  "f": "2026-03-26",
+  "l": "https://www.autoblog.com.uy/2026/02/prueba-baic-bj30e-15t-dht-4wd.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BAIC BJ30e 1.5T DHT AWD."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BAIC BJ30e 1.5T DHT AWD: precio de lista 0 km",
+  "v": "USD 41.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BAIC BJ30e 1.5T DHT AWD: consumo en ciudad y en ruta",
+  "v": "22,2 y 16,9 km por litro (4,5 y 5,9 L/100 km)",
+  "f": "2026-03-26",
+  "l": "https://www.autoblog.com.uy/2026/02/prueba-baic-bj30e-15t-dht-4wd.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Bestune B70S 1.5 30TD Commander 7DCT: precio de lista 0 km",
+  "v": "USD 31.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Bestune B70S 1.5 30TD Commander 7DCT: consumo en ciudad y en ruta",
+  "v": "12,2 y 15,9 km por litro (8,2 y 6,3 L/100 km)",
+  "f": "2024-04-12",
+  "l": "https://www.autoblog.com.uy/2024/04/lanzamiento-bestune-b70s.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 6,7 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Bestune B70S 1.5 30TD Ares 7DCT: precio de lista 0 km",
+  "v": "USD 33.400",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Bestune B70S 1.5 30TD Ares 7DCT: consumo en ciudad y en ruta",
+  "v": "12,2 y 15,9 km por litro (8,2 y 6,3 L/100 km)",
+  "f": "2024-04-12",
+  "l": "https://www.autoblog.com.uy/2024/04/lanzamiento-bestune-b70s.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 6,7 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Bestune T90 1.5T Luxury 7DCT: precio de lista 0 km",
+  "v": "USD 26.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Bestune T90 1.5T Luxury 7DCT: consumo en ciudad y en ruta",
+  "v": "11,4 y 14,7 km por litro (8,8 y 6,8 L/100 km)",
+  "f": "2024-05-28",
+  "l": "https://www.autoblog.com.uy/2024/05/lanzamiento-bestune-t90.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,2 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Bestune T90 1.5T Premium 7DCT: precio de lista 0 km",
+  "v": "USD 30.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Bestune T90 1.5T Premium 7DCT: consumo en ciudad y en ruta",
+  "v": "11,4 y 14,7 km por litro (8,8 y 6,8 L/100 km)",
+  "f": "2024-05-28",
+  "l": "https://www.autoblog.com.uy/2024/05/lanzamiento-bestune-t90.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,2 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 118 Sport 1.5 T: precio de lista 0 km",
+  "v": "USD 59.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 118 Sport 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2025-10-17",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-bmw-118-m-sport-15-t-dkg.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW 118 M Sport 1.5 T."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 118 M Sport 1.5 T: precio de lista 0 km",
+  "v": "USD 62.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 118 M Sport 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2025-10-17",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-bmw-118-m-sport-15-t-dkg.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M135i xDrive Gran Coupé M Sport 2.0 T: precio de lista 0 km",
+  "v": "USD 117.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M135i xDrive Gran Coupé M Sport 2.0 T: consumo en ciudad y en ruta",
+  "v": "11,5 y 14,9 km por litro (8,7 y 6,7 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,7 y 12,7 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 218 Gran Coupé Sport 1.5 T: precio de lista 0 km",
+  "v": "USD 65.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 218 Gran Coupé Sport 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2025-10-17",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-bmw-118-m-sport-15-t-dkg.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del BMW 118 M Sport 1.5 T, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 218 Gran Coupé M Sport 1.5 T: precio de lista 0 km",
+  "v": "USD 72.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 218 Gran Coupé M Sport 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2025-10-17",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-bmw-118-m-sport-15-t-dkg.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del BMW 118 M Sport 1.5 T, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M235 xDrive Gran Coupé M Sport 2.0 T: precio de lista 0 km",
+  "v": "USD 127.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M235 xDrive Gran Coupé M Sport 2.0 T: consumo en ciudad y en ruta",
+  "v": "10,5 y 14,5 km por litro (9,5 y 6,9 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,9 y 12,3 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 220i Sport 2.0 T: precio de lista 0 km",
+  "v": "USD 85.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 220i Sport 2.0 T: consumo en ciudad y en ruta",
+  "v": "13,5 y 17,5 km por litro (7,4 y 5,7 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,4 y 14,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 220i M Sport 2.0 T: precio de lista 0 km",
+  "v": "USD 94.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 220i M Sport 2.0 T: consumo en ciudad y en ruta",
+  "v": "13,5 y 17,5 km por litro (7,4 y 5,7 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,4 y 14,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M240i xDrive 3.0 T: precio de lista 0 km",
+  "v": "USD 129.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M240i xDrive 3.0 T: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,7 km por litro (9,2 y 6,8 L/100 km)",
+  "f": "2022-10-21",
+  "l": "https://www.autoblog.com.uy/2022/10/prueba-bmw-m340i-xdrive-30-t-steptronic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del BMW M340i xDrive 3.0 T, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M2 3.0 T: precio de lista 0 km",
+  "v": "USD 199.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M2 3.0 T: consumo en ciudad y en ruta",
+  "v": "8,5 y 11,0 km por litro (11,8 y 9,1 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,2 y 9,3 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M340i xDrive 3.0 T: precio de lista 0 km",
+  "v": "USD 151.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M340i xDrive 3.0 T: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,7 km por litro (9,2 y 6,8 L/100 km)",
+  "f": "2022-10-21",
+  "l": "https://www.autoblog.com.uy/2022/10/prueba-bmw-m340i-xdrive-30-t-steptronic.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la versión de 2022."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M3 Competition M xDrive 3.0 T: precio de lista 0 km",
+  "v": "USD 233.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M3 Competition M xDrive 3.0 T: consumo en ciudad y en ruta",
+  "v": "8,3 y 11,0 km por litro (12,1 y 9,1 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,0 y 9,3 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M3 Competition Touring M xDrive 3.0 T: precio de lista 0 km",
+  "v": "USD 274.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M3 Competition Touring M xDrive 3.0 T: consumo en ciudad y en ruta",
+  "v": "8,3 y 11,0 km por litro (12,1 y 9,1 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,0 y 9,3 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M440i Coupé xDrive 3.0 T: precio de lista 0 km",
+  "v": "USD 161.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M440i Coupé xDrive 3.0 T: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,7 km por litro (9,2 y 6,8 L/100 km)",
+  "f": "2022-10-21",
+  "l": "https://www.autoblog.com.uy/2022/10/prueba-bmw-m340i-xdrive-30-t-steptronic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del BMW M340i xDrive 3.0 T, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 420i Cabrio Sport 2.0 T: precio de lista 0 km",
+  "v": "USD 109.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 420i Cabrio Sport 2.0 T: consumo en ciudad y en ruta",
+  "v": "11,6 y 14,7 km por litro (8,6 y 6,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,8 y 12,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 420i Cabrio M Sport 2.0 T: precio de lista 0 km",
+  "v": "USD 130.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW 420i Cabrio M Sport 2.0 T: consumo en ciudad y en ruta",
+  "v": "11,6 y 14,7 km por litro (8,6 y 6,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,8 y 12,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M440i Cabrio xDrive 3.0 T: precio de lista 0 km",
+  "v": "USD 170.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M440i Cabrio xDrive 3.0 T: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,7 km por litro (9,2 y 6,8 L/100 km)",
+  "f": "2022-10-21",
+  "l": "https://www.autoblog.com.uy/2022/10/prueba-bmw-m340i-xdrive-30-t-steptronic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del BMW M340i xDrive 3.0 T, con el mismo motor."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW i4 Gran Coupé eDrive40 M Sport Pro: precio de lista 0 km",
+  "v": "USD 119.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW i4 Gran Coupé eDrive40 M Sport Pro: consumo en ciudad y en ruta",
+  "v": "6,0 y 4,8 km por kWh (16,6 y 20,8 kWh/100 km)",
+  "f": "2025-06-17",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-bmw-i4-gran-coupe-lci.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (490 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M4 Competition Coupé M xDrive 3.0 T: precio de lista 0 km",
+  "v": "USD 246.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M4 Competition Coupé M xDrive 3.0 T: consumo en ciudad y en ruta",
+  "v": "8,3 y 11,0 km por litro (12,1 y 9,1 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,0 y 9,3 km por litro para el M3 Competition, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M4 Competition Cabrio M xDrive 3.0 T: precio de lista 0 km",
+  "v": "USD 256.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW M4 Competition Cabrio M xDrive 3.0 T: consumo en ciudad y en ruta",
+  "v": "8,3 y 11,0 km por litro (12,1 y 9,1 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,0 y 9,3 km por litro para el M3 Competition, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW i7 M70 xDrive: precio de lista 0 km",
+  "v": "USD 245.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW i7 M70 xDrive: consumo en ciudad y en ruta",
+  "v": "5,5 y 4,4 km por kWh (18,1 y 22,8 kWh/100 km)",
+  "f": "2026-12-17",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-bmw-i7-lci-neue-klasse.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (601 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X1 sDrive18i xLine Plus 1.5 T: precio de lista 0 km",
+  "v": "USD 80.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X1 sDrive18i xLine Plus 1.5 T: consumo en ciudad y en ruta",
+  "v": "13,9 y 20,0 km por litro (7,2 y 5 L/100 km)",
+  "f": "2022-12-01",
+  "l": "https://www.autoblog.com.uy/2022/12/prueba-bmw-x1-sdrive18i-xline-plus-15-t.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la versión de 2022."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X1 M35i xDrive 2.0 T: precio de lista 0 km",
+  "v": "USD 119.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X1 M35i xDrive 2.0 T: consumo en ciudad y en ruta",
+  "v": "10,5 y 13,7 km por litro (9,5 y 7,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,9 y 11,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX1 eDrive20 xLine: precio de lista 0 km",
+  "v": "USD 68.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX1 eDrive20 xLine: consumo en ciudad y en ruta",
+  "v": "7,3 y 6,1 km por kWh (13,7 y 16,3 kWh/100 km)",
+  "f": "2024-06-06",
+  "l": "https://www.autoblog.com.uy/2024/06/prueba-bmw-ix1-edrive20-xline-plus-647.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX1 eDrive20 xLine Plus."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX1 eDrive20 xLine Plus: precio de lista 0 km",
+  "v": "USD 76.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX1 eDrive20 xLine Plus: consumo en ciudad y en ruta",
+  "v": "7,3 y 6,1 km por kWh (13,7 y 16,3 kWh/100 km)",
+  "f": "2024-06-06",
+  "l": "https://www.autoblog.com.uy/2024/06/prueba-bmw-ix1-edrive20-xline-plus-647.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX1 eDrive20 M Sport: precio de lista 0 km",
+  "v": "USD 79.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX1 eDrive20 M Sport: consumo en ciudad y en ruta",
+  "v": "7,3 y 6,1 km por kWh (13,7 y 16,3 kWh/100 km)",
+  "f": "2024-06-06",
+  "l": "https://www.autoblog.com.uy/2024/06/prueba-bmw-ix1-edrive20-xline-plus-647.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX1 eDrive20 xLine Plus."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX1 xDrive30 xLine Plus: precio de lista 0 km",
+  "v": "USD 84.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX1 xDrive30 xLine Plus: consumo en ciudad y en ruta",
+  "v": "7,3 y 6,1 km por kWh (13,7 y 16,3 kWh/100 km)",
+  "f": "2024-06-06",
+  "l": "https://www.autoblog.com.uy/2024/06/prueba-bmw-ix1-edrive20-xline-plus-647.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX1 eDrive20 xLine Plus."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X2 xDrive20i 2.0 T City: precio de lista 0 km",
+  "v": "USD 77.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X2 xDrive20i 2.0 T City: consumo en ciudad y en ruta",
+  "v": "11,6 y 15,4 km por litro (8,6 y 6,5 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,9 y 13,1 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X2 xDrive20i 2.0 T M Sport: precio de lista 0 km",
+  "v": "USD 95.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X2 xDrive20i 2.0 T M Sport: consumo en ciudad y en ruta",
+  "v": "11,6 y 15,4 km por litro (8,6 y 6,5 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,9 y 13,1 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X2 M35i xDrive 2.0 T: precio de lista 0 km",
+  "v": "USD 131.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X2 M35i xDrive 2.0 T: consumo en ciudad y en ruta",
+  "v": "10,5 y 13,7 km por litro (9,5 y 7,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,9 y 11,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 eDrive20 M Sport: precio de lista 0 km",
+  "v": "USD 59.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 eDrive20 M Sport: consumo en ciudad y en ruta",
+  "v": "6,9 y 5,7 km por kWh (14,5 y 17,4 kWh/100 km)",
+  "f": "2024-05-03",
+  "l": "https://www.autoblog.com.uy/2024/05/prueba-bmw-ix2-xdrive30-m-sport-pro-648.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX2 xDrive30 M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 eDrive20 M Sport Plus: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 eDrive20 M Sport Plus: consumo en ciudad y en ruta",
+  "v": "6,9 y 5,7 km por kWh (14,5 y 17,4 kWh/100 km)",
+  "f": "2024-05-03",
+  "l": "https://www.autoblog.com.uy/2024/05/prueba-bmw-ix2-xdrive30-m-sport-pro-648.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX2 xDrive30 M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 xDrive30 City: precio de lista 0 km",
+  "v": "USD 78.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 xDrive30 City: consumo en ciudad y en ruta",
+  "v": "6,9 y 5,7 km por kWh (14,5 y 17,4 kWh/100 km)",
+  "f": "2024-05-03",
+  "l": "https://www.autoblog.com.uy/2024/05/prueba-bmw-ix2-xdrive30-m-sport-pro-648.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX2 xDrive30 M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 xDrive30 M Sport: precio de lista 0 km",
+  "v": "USD 89.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 xDrive30 M Sport: consumo en ciudad y en ruta",
+  "v": "6,9 y 5,7 km por kWh (14,5 y 17,4 kWh/100 km)",
+  "f": "2024-05-03",
+  "l": "https://www.autoblog.com.uy/2024/05/prueba-bmw-ix2-xdrive30-m-sport-pro-648.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX2 xDrive30 M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 xDrive30 M Sport Pro: precio de lista 0 km",
+  "v": "USD 99.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX2 xDrive30 M Sport Pro: consumo en ciudad y en ruta",
+  "v": "6,9 y 5,7 km por kWh (14,5 y 17,4 kWh/100 km)",
+  "f": "2024-05-03",
+  "l": "https://www.autoblog.com.uy/2024/05/prueba-bmw-ix2-xdrive30-m-sport-pro-648.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T Urban: precio de lista 0 km",
+  "v": "USD 79.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T Urban: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2025-05-09",
+  "l": "https://www.autoblog.com.uy/2025/05/prueba-doble-bmw-x3-20-xdrive-20-t.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T xLine: precio de lista 0 km",
+  "v": "USD 83.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T xLine: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2025-05-09",
+  "l": "https://www.autoblog.com.uy/2025/05/prueba-doble-bmw-x3-20-xdrive-20-t.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T xLine Plus: precio de lista 0 km",
+  "v": "USD 94.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T xLine Plus: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2025-05-09",
+  "l": "https://www.autoblog.com.uy/2025/05/prueba-doble-bmw-x3-20-xdrive-20-t.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T M Sport: precio de lista 0 km",
+  "v": "USD 100.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T M Sport: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2025-05-09",
+  "l": "https://www.autoblog.com.uy/2025/05/prueba-doble-bmw-x3-20-xdrive-20-t.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T M Sport Pro: precio de lista 0 km",
+  "v": "USD 104.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 20 2.0 T M Sport Pro: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2025-05-09",
+  "l": "https://www.autoblog.com.uy/2025/05/prueba-doble-bmw-x3-20-xdrive-20-t.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 M50 xDrive 3.0 T M Sport Pro: precio de lista 0 km",
+  "v": "USD 161.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X3 M50 xDrive 3.0 T M Sport Pro: consumo en ciudad y en ruta",
+  "v": "9,4 y 12,3 km por litro (10,6 y 8,1 L/100 km)",
+  "f": "2025-06-11",
+  "l": "https://www.autoblog.com.uy/2025/06/contacto-bmw-x3-m50-xdrive-30-t-m-sport.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive Urban: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive Urban: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,3 km por kWh (14,9 y 18,8 kWh/100 km)",
+  "f": "2026-08-07",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-bmw-ix3-50-xdrive-m-sport-pro.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX3 50 xDrive M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive Design: precio de lista 0 km",
+  "v": "USD 75.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive Design: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,3 km por kWh (14,9 y 18,8 kWh/100 km)",
+  "f": "2026-08-07",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-bmw-ix3-50-xdrive-m-sport-pro.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX3 50 xDrive M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive Design Plus: precio de lista 0 km",
+  "v": "USD 79.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive Design Plus: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,3 km por kWh (14,9 y 18,8 kWh/100 km)",
+  "f": "2026-08-07",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-bmw-ix3-50-xdrive-m-sport-pro.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX3 50 xDrive M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive Luxury: precio de lista 0 km",
+  "v": "USD 87.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive Luxury: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,3 km por kWh (14,9 y 18,8 kWh/100 km)",
+  "f": "2026-08-07",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-bmw-ix3-50-xdrive-m-sport-pro.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX3 50 xDrive M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive M Sport: precio de lista 0 km",
+  "v": "USD 94.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive M Sport: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,3 km por kWh (14,9 y 18,8 kWh/100 km)",
+  "f": "2026-08-07",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-bmw-ix3-50-xdrive-m-sport-pro.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX3 50 xDrive M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive M Sport Pro: precio de lista 0 km",
+  "v": "USD 99.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 40 sDrive M Sport Pro: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,3 km por kWh (14,9 y 18,8 kWh/100 km)",
+  "f": "2026-08-07",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-bmw-ix3-50-xdrive-m-sport-pro.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX3 50 xDrive M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 50 xDrive Luxury: precio de lista 0 km",
+  "v": "USD 105.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 50 xDrive Luxury: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,3 km por kWh (14,9 y 18,8 kWh/100 km)",
+  "f": "2026-08-07",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-bmw-ix3-50-xdrive-m-sport-pro.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX3 50 xDrive M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 50 xDrive M Sport: precio de lista 0 km",
+  "v": "USD 111.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 50 xDrive M Sport: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,3 km por kWh (14,9 y 18,8 kWh/100 km)",
+  "f": "2026-08-07",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-bmw-ix3-50-xdrive-m-sport-pro.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX3 50 xDrive M Sport Pro."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 50 xDrive M Sport Pro: precio de lista 0 km",
+  "v": "USD 116.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX3 50 xDrive M Sport Pro: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,3 km por kWh (14,9 y 18,8 kWh/100 km)",
+  "f": "2026-08-07",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-bmw-ix3-50-xdrive-m-sport-pro.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X4 xDrive20i xLine 2.0 T: precio de lista 0 km",
+  "v": "USD 110.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X4 xDrive20i xLine 2.0 T: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2025-05-09",
+  "l": "https://www.autoblog.com.uy/2025/05/prueba-doble-bmw-x3-20-xdrive-20-t.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban, de la generación siguiente."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X4 xDrive20i M Sport X 2.0 T: precio de lista 0 km",
+  "v": "USD 115.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X4 xDrive20i M Sport X 2.0 T: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2025-05-09",
+  "l": "https://www.autoblog.com.uy/2025/05/prueba-doble-bmw-x3-20-xdrive-20-t.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del BMW X3 20 xDrive 2.0 T xLine Plus y 20d xDrive 2.0 T Urban, de la generación siguiente."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X5 xDrive40i xLine Plus 3.0: precio de lista 0 km",
+  "v": "USD 172.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X5 xDrive40i xLine Plus 3.0: consumo en ciudad y en ruta",
+  "v": "10,3 y 13,9 km por litro (9,7 y 7,2 L/100 km)",
+  "f": "2022-01-07",
+  "l": "https://www.autoblog.com.uy/2022/01/prueba-bmw-x5-xdrive-40i-30-t-steptronic.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la versión de 2022."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X5 xDrive40i M Sport 3.0: precio de lista 0 km",
+  "v": "USD 180.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X5 xDrive40i M Sport 3.0: consumo en ciudad y en ruta",
+  "v": "10,3 y 13,9 km por litro (9,7 y 7,2 L/100 km)",
+  "f": "2022-01-07",
+  "l": "https://www.autoblog.com.uy/2022/01/prueba-bmw-x5-xdrive-40i-30-t-steptronic.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la versión de 2022."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X6 xDrive40i M Sport 3.0: precio de lista 0 km",
+  "v": "USD 192.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X6 xDrive40i M Sport 3.0: consumo en ciudad y en ruta",
+  "v": "10,3 y 13,9 km por litro (9,7 y 7,2 L/100 km)",
+  "f": "2022-01-07",
+  "l": "https://www.autoblog.com.uy/2022/01/prueba-bmw-x5-xdrive-40i-30-t-steptronic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del BMW X5 xDrive40i 3.0 T, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X7 xDrive40i Urban 3.0: precio de lista 0 km",
+  "v": "USD 197.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X7 xDrive40i Urban 3.0: consumo en ciudad y en ruta",
+  "v": "9,8 y 12,0 km por litro (10,2 y 8,3 L/100 km)",
+  "f": "2023-04-21",
+  "l": "https://www.autoblog.com.uy/2023/04/prueba-bmw-x7-xdrive40i-urban-30.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X7 xDrive40i Excellence 3.0: precio de lista 0 km",
+  "v": "USD 212.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X7 xDrive40i Excellence 3.0: consumo en ciudad y en ruta",
+  "v": "9,8 y 12,0 km por litro (10,2 y 8,3 L/100 km)",
+  "f": "2023-04-21",
+  "l": "https://www.autoblog.com.uy/2023/04/prueba-bmw-x7-xdrive40i-urban-30.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW X7 xDrive40i Urban 3.0."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X7 xDrive40i M Sport 3.0: precio de lista 0 km",
+  "v": "USD 223.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "BMW X7 xDrive40i M Sport 3.0: consumo en ciudad y en ruta",
+  "v": "9,8 y 12,0 km por litro (10,2 y 8,3 L/100 km)",
+  "f": "2023-04-21",
+  "l": "https://www.autoblog.com.uy/2023/04/prueba-bmw-x7-xdrive40i-urban-30.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW X7 xDrive40i Urban 3.0."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX xDrive45 Luxury: precio de lista 0 km",
+  "v": "USD 139.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX xDrive45 Luxury: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,6 km por kWh (16,5 y 21,6 kWh/100 km)",
+  "f": "2022-04-06",
+  "l": "https://www.autoblog.com.uy/2022/04/prueba-bmw-ix-xdrive40-luxury-766-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX xDrive40 Luxury."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX xDrive60 M Sport Pro: precio de lista 0 km",
+  "v": "USD 169.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BMW iX xDrive60 M Sport Pro: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,6 km por kWh (16,5 y 21,6 kWh/100 km)",
+  "f": "2022-04-06",
+  "l": "https://www.autoblog.com.uy/2022/04/prueba-bmw-ix-xdrive40-luxury-766-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BMW iX xDrive40 Luxury."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BYD Seal EV520 AWD: precio de lista 0 km",
+  "v": "USD 59.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BYD Seal EV520 AWD: consumo en ciudad y en ruta",
+  "v": "6,3 y 5,0 km por kWh (15,9 y 20,1 kWh/100 km)",
+  "f": "2023-12-22",
+  "l": "https://www.autoblog.com.uy/2023/12/prueba-byd-seal-ev520-awd-8256-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BYD Han EV700 GS FWD: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BYD Han EV700 GS FWD: consumo en ciudad y en ruta",
+  "v": "7,9 y 6,2 km por kWh (12,7 y 16 kWh/100 km)",
+  "f": "2023-04-05",
+  "l": "https://www.autoblog.com.uy/2023/04/lanzamiento-byd-han-ev-my2023.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (705 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BYD Han EV600 GS AWD: precio de lista 0 km",
+  "v": "USD 75.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "BYD Han EV600 GS AWD: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,8 km por kWh (16,4 y 20,7 kWh/100 km)",
+  "f": "2022-01-14",
+  "l": "https://www.autoblog.com.uy/2022/01/prueba-byd-han-ev500-lux-at-awd-769-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: BYD Han EV500 Lux."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chery M7 1.5T M/T: precio de lista 0 km",
+  "v": "USD 26.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chery M7 1.5T M/T: consumo en ciudad y en ruta",
+  "v": "11,2 y 14,5 km por litro (8,9 y 6,9 L/100 km)",
+  "f": "2025-08-26",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-chery-m7.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,3 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chery M7 1.5T DCT: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chery M7 1.5T DCT: consumo en ciudad y en ruta",
+  "v": "11,1 y 14,3 km por litro (9 y 7 L/100 km)",
+  "f": "2025-08-26",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-chery-m7.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,4 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Groove LT 1.5 M/T: precio de lista 0 km",
+  "v": "USD 23.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Groove LT 1.5 M/T: consumo en ciudad y en ruta",
+  "v": "14,1 y 18,9 km por litro (7,1 y 5,3 L/100 km)",
+  "f": "2026-03-27",
+  "l": "https://www.autoblog.com.uy/2026/03/prueba-chevrolet-groove-15-rs-mt.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Chevrolet Groove 1.5 RS."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Groove RS 1.5 M/T: precio de lista 0 km",
+  "v": "USD 25.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Groove RS 1.5 M/T: consumo en ciudad y en ruta",
+  "v": "14,1 y 18,9 km por litro (7,1 y 5,3 L/100 km)",
+  "f": "2026-03-27",
+  "l": "https://www.autoblog.com.uy/2026/03/prueba-chevrolet-groove-15-rs-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Sonic RS 1.0 Turbo A/T: precio de lista 0 km",
+  "v": "USD 27.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Sonic RS 1.0 Turbo A/T: consumo en ciudad y en ruta",
+  "v": "14,5 y 16,4 km por litro (6,9 y 6,1 L/100 km)",
+  "f": "2026-09-11",
+  "l": "https://www.autoblog.com.uy/2026/09/prueba-chevrolet-sonic-rs-10-turbo-at.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Tracker RS 1.2 Turbo A/T: precio de lista 0 km",
+  "v": "USD 33.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Tracker RS 1.2 Turbo A/T: consumo en ciudad y en ruta",
+  "v": "13,0 y 16,1 km por litro (7,7 y 6,2 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,0 y 13,7 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Equinox 1.5 T RS FWD A/T: precio de lista 0 km",
+  "v": "USD 45.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Equinox 1.5 T RS FWD A/T: consumo en ciudad y en ruta",
+  "v": "10,6 y 12,7 km por litro (9,4 y 7,9 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,0 y 10,7 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Equinox 1.5 T Premier AWD A/T: precio de lista 0 km",
+  "v": "USD 48.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Equinox 1.5 T Premier AWD A/T: consumo en ciudad y en ruta",
+  "v": "10,6 y 12,7 km por litro (9,4 y 7,9 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,0 y 10,7 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Chevrolet Equinox EV eAWD: precio de lista 0 km",
+  "v": "USD 63.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Chevrolet Equinox EV eAWD: consumo en ciudad y en ruta",
+  "v": "7,0 y 5,6 km por kWh (14,3 y 17,8 kWh/100 km)",
+  "f": "2025-12-12",
+  "l": "https://www.autoblog.com.uy/2025/12/prueba-chevrolet-equinox-ev-eawd-85-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Chevrolet Blazer EV RS: precio de lista 0 km",
+  "v": "USD 72.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Chevrolet Blazer EV RS: consumo en ciudad y en ruta",
+  "v": "5,8 y 4,7 km por kWh (17,2 y 21,3 kWh/100 km)",
+  "f": "2025-12-26",
+  "l": "https://www.autoblog.com.uy/2025/12/prueba-chevrolet-blazer-ev-rs-rwd-102.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Montana RS 1.2 Turbo A/T: precio de lista 0 km",
+  "v": "USD 27.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Montana RS 1.2 Turbo A/T: consumo en ciudad y en ruta",
+  "v": "13,7 y 18,9 km por litro (7,3 y 5,3 L/100 km)",
+  "f": "2023-03-29",
+  "l": "https://www.autoblog.com.uy/2023/03/prueba-chevrolet-montana-premier-12.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Chevrolet Montana Premier 1.2 Turbo, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Silverado LT Trail Boss Z71 5.3 V8 4x4 A/T: precio de lista 0 km",
+  "v": "USD 74.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Chevrolet Silverado LT Trail Boss Z71 5.3 V8 4x4 A/T: consumo en ciudad y en ruta",
+  "v": "7,1 y 8,5 km por litro (14,1 y 11,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 6,0 y 7,2 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Citroën Basalt 1.6 M/T Feel: precio de lista 0 km",
+  "v": "USD 18.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Citroën Basalt 1.6 M/T Feel: consumo en ciudad y en ruta",
+  "v": "13,9 y 15,2 km por litro (7,2 y 6,6 L/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del C3 Aircross 1.6 manual, con el mismo motor."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Deepal S5 BEV: precio de lista 0 km",
+  "v": "USD 34.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Deepal S5 BEV: consumo en ciudad y en ruta",
+  "v": "7,8 y 6,2 km por kWh (12,9 y 16,2 kWh/100 km)",
+  "f": "2025-08-04",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-deepal-s5.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (458 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Deepal S7 BEV: precio de lista 0 km",
+  "v": "USD 42.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Deepal S7 BEV: consumo en ciudad y en ruta",
+  "v": "5,9 y 5,5 km por kWh (17 y 18,3 kWh/100 km)",
+  "f": "2025-06-27",
+  "l": "https://www.autoblog.com.uy/2025/06/prueba-doble-deepal-s7-reev-317-kwh-y.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Dongfeng Huge HEV 1.5TD e-CVT: precio de lista 0 km",
+  "v": "USD 34.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Dongfeng Huge HEV 1.5TD e-CVT: consumo en ciudad y en ruta",
+  "v": "19,2 y 17,2 km por litro (5,2 y 5,8 L/100 km)",
+  "f": "2025-07-04",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-dongfeng-huge-hev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 5,8 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Fiat Pulse Abarth 1.3 Turbo 270 AT6: precio de lista 0 km",
+  "v": "USD 31.690",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Fiat Pulse Abarth 1.3 Turbo 270 AT6: consumo en ciudad y en ruta",
+  "v": "12,8 y 17,2 km por litro (7,8 y 5,8 L/100 km)",
+  "f": "2024-12-27",
+  "l": "https://www.autoblog.com.uy/2024/12/prueba-doble-pulse-y-fastback-abarth-13.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Pulse y Fastback Abarth 1.3 Turbo 270."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Fiat Fastback Abarth 1.3 Turbo 270 AT6: precio de lista 0 km",
+  "v": "USD 33.690",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Fiat Fastback Abarth 1.3 Turbo 270 AT6: consumo en ciudad y en ruta",
+  "v": "12,8 y 17,2 km por litro (7,8 y 5,8 L/100 km)",
+  "f": "2024-12-27",
+  "l": "https://www.autoblog.com.uy/2024/12/prueba-doble-pulse-y-fastback-abarth-13.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Pulse y Fastback Abarth 1.3 Turbo 270."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Fiat Strada Ultra Cabina Doble Turbo 200 1.0 CVT: precio de lista 0 km",
+  "v": "USD 22.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Fiat Strada Ultra Cabina Doble Turbo 200 1.0 CVT: consumo en ciudad y en ruta",
+  "v": "14,1 y 16,9 km por litro (7,1 y 5,9 L/100 km)",
+  "f": "2024-07-10",
+  "l": "https://www.autoblog.com.uy/2024/07/contacto-fiat-strada-ultra-cabina-doble.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Fiat Toro Ultra 1.3 T270 AT6 FWD: precio de lista 0 km",
+  "v": "USD 35.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Fiat Toro Ultra 1.3 T270 AT6 FWD: consumo en ciudad y en ruta",
+  "v": "12,8 y 15,4 km por litro (7,8 y 6,5 L/100 km)",
+  "f": "2023-07-31",
+  "l": "https://www.autoblog.com.uy/2023/07/contacto-fiat-toro-volcano-13-270-turbo.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Fiat Toro Volcano."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Mustang GT Performance 5.0 V8 AT10: precio de lista 0 km",
+  "v": "USD 155.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Mustang GT Performance 5.0 V8 AT10: consumo en ciudad y en ruta",
+  "v": "7,1 y 11,5 km por litro (14 y 8,7 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ford/mustang",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 16 y 24 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Territory Titanium Hybrid 1.5 T 2DHT: precio de lista 0 km",
+  "v": "USD 42.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Territory Titanium Hybrid 1.5 T 2DHT: consumo en ciudad y en ruta",
+  "v": "17,9 y 17,5 km por litro (5,6 y 5,7 L/100 km)",
+  "f": "2025-12-05",
+  "l": "https://www.autoblog.com.uy/2025/12/contacto-ford-territory-titanium-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Bronco Sport Big Bend 1.5 EcoBoost 4WD A/T: precio de lista 0 km",
+  "v": "USD 36.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Bronco Sport Big Bend 1.5 EcoBoost 4WD A/T: consumo en ciudad y en ruta",
+  "v": "11,1 y 16,9 km por litro (9 y 5,9 L/100 km)",
+  "f": "2021-10-03",
+  "l": "https://www.autoblog.com.uy/2021/10/prueba-ford-bronco-sport-big-bend-15.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Bronco Sport Wildtrak 2.0 EcoBoost 4WD A/T: precio de lista 0 km",
+  "v": "USD 46.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Bronco Sport Wildtrak 2.0 EcoBoost 4WD A/T: consumo en ciudad y en ruta",
+  "v": "9,3 y 13,0 km por litro (10,7 y 7,7 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ford/bronco-sport",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 21 y 27 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Everest Titanium 2.3 GTDi EcoBoost 4WD AT10: precio de lista 0 km",
+  "v": "USD 99.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Everest Titanium 2.3 GTDi EcoBoost 4WD AT10: consumo en ciudad y en ruta",
+  "v": "8,5 y 11,5 km por litro (11,8 y 8,7 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ford/ranger",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da, para la Ranger con el mismo motor, 19 y 24 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Explorer 2.3 EcoBoost Platinum 4WD: precio de lista 0 km",
+  "v": "USD 119.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Explorer 2.3 EcoBoost Platinum 4WD: consumo en ciudad y en ruta",
+  "v": "8,9 y 13,0 km por litro (11,2 y 7,7 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ford/explorer",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 20 y 27 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Bronco Badlands 2.7 EcoBoost 4WD AT10: precio de lista 0 km",
+  "v": "USD 159.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Bronco Badlands 2.7 EcoBoost 4WD AT10: consumo en ciudad y en ruta",
+  "v": "7,6 y 8,2 km por litro (13,2 y 12,2 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ford/bronco",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 17 y 17 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Maverick XLT 2.0 EcoBoost AWD AT8: precio de lista 0 km",
+  "v": "USD 44.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Maverick XLT 2.0 EcoBoost AWD AT8: consumo en ciudad y en ruta",
+  "v": "11,4 y 14,5 km por litro (8,8 y 6,9 L/100 km)",
+  "f": "2024-09-13",
+  "l": "https://www.autoblog.com.uy/2024/09/prueba-ford-maverick-lariat-fx4-20.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Ford Maverick Lariat FX4 2.0 EcoBoost AWD."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Maverick Lariat 2.0 EcoBoost AWD AT8: precio de lista 0 km",
+  "v": "USD 49.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Maverick Lariat 2.0 EcoBoost AWD AT8: consumo en ciudad y en ruta",
+  "v": "11,4 y 14,5 km por litro (8,8 y 6,9 L/100 km)",
+  "f": "2024-09-13",
+  "l": "https://www.autoblog.com.uy/2024/09/prueba-ford-maverick-lariat-fx4-20.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la Lariat FX4 de 2024."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Maverick Lariat 2.5 Hybrid AWD eCVT: precio de lista 0 km",
+  "v": "USD 53.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Maverick Lariat 2.5 Hybrid AWD eCVT: consumo en ciudad y en ruta",
+  "v": "17,2 y 16,7 km por litro (5,8 y 6 L/100 km)",
+  "f": "2025-08-01",
+  "l": "https://www.autoblog.com.uy/2025/08/contacto-ford-maverick-lariat-25-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Maverick Tremor 2.0 EcoBoost 4WD AT8: precio de lista 0 km",
+  "v": "USD 56.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Maverick Tremor 2.0 EcoBoost 4WD AT8: consumo en ciudad y en ruta",
+  "v": "11,4 y 14,5 km por litro (8,8 y 6,9 L/100 km)",
+  "f": "2024-09-13",
+  "l": "https://www.autoblog.com.uy/2024/09/prueba-ford-maverick-lariat-fx4-20.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Ford Maverick Lariat FX4 2.0 EcoBoost AWD."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Ranger Raptor V6 3.0 EcoBoost 4x4 AT10: precio de lista 0 km",
+  "v": "USD 99.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford Ranger Raptor V6 3.0 EcoBoost 4x4 AT10: consumo en ciudad y en ruta",
+  "v": "5,1 y 8,1 km por litro (19,7 y 12,3 L/100 km)",
+  "f": "2026-06-12",
+  "l": "https://www.autoblog.com.uy/2026/06/prueba-ford-ranger-raptor-v6-30.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford F-150 3.5 V6 EcoBoost Lariat: precio de lista 0 km",
+  "v": "USD 109.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford F-150 3.5 V6 EcoBoost Lariat: consumo en ciudad y en ruta",
+  "v": "7,6 y 11,0 km por litro (13,2 y 9,1 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ford/f-150",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 17 y 23 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford F-150 Raptor 3.5 V6 EcoBoost High-Output: precio de lista 0 km",
+  "v": "USD 159.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Ford F-150 Raptor 3.5 V6 EcoBoost High-Output: consumo en ciudad y en ruta",
+  "v": "6,2 y 8,6 km por litro (16 y 11,6 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ford/f-150",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 14 y 18 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Forthing T5 Evo HEV Luxury 1.5TD DHT: precio de lista 0 km",
+  "v": "USD 36.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Forthing T5 Evo HEV Luxury 1.5TD DHT: consumo en ciudad y en ruta",
+  "v": "20,8 y 18,9 km por litro (4,8 y 5,3 L/100 km)",
+  "f": "2025-06-26",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-t5-hev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 5,3 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Forthing T5 Evo HEV Exclusive 1.5TD DHT: precio de lista 0 km",
+  "v": "USD 39.590",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Forthing T5 Evo HEV Exclusive 1.5TD DHT: consumo en ciudad y en ruta",
+  "v": "20,8 y 18,9 km por litro (4,8 y 5,3 L/100 km)",
+  "f": "2025-06-26",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-t5-hev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 5,3 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Forthing S7 Luxury: precio de lista 0 km",
+  "v": "USD 34.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Forthing S7 Luxury: consumo en ciudad y en ruta",
+  "v": "7,6 y 6,1 km por kWh (13,1 y 16,4 kWh/100 km)",
+  "f": "2025-06-27",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-s7.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (540 km CLTC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Forthing S7 Exclusive: precio de lista 0 km",
+  "v": "USD 38.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Forthing S7 Exclusive: consumo en ciudad y en ruta",
+  "v": "7,6 y 6,1 km por kWh (13,1 y 16,4 kWh/100 km)",
+  "f": "2025-06-27",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-s7.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (540 km CLTC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GAC Emzoom 1.5 T GB+ A/T: precio de lista 0 km",
+  "v": "USD 29.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GAC Emzoom 1.5 T GB+ A/T: consumo en ciudad y en ruta",
+  "v": "12,0 y 16,1 km por litro (8,3 y 6,2 L/100 km)",
+  "f": "2025-02-14",
+  "l": "https://www.autoblog.com.uy/2025/02/prueba-gac-emzoom-15-t-r-style-at.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: GAC Emzoom 1.5 T R-Style."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GAC Emzoom 1.5 T GL+ A/T: precio de lista 0 km",
+  "v": "USD 32.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GAC Emzoom 1.5 T GL+ A/T: consumo en ciudad y en ruta",
+  "v": "12,0 y 16,1 km por litro (8,3 y 6,2 L/100 km)",
+  "f": "2025-02-14",
+  "l": "https://www.autoblog.com.uy/2025/02/prueba-gac-emzoom-15-t-r-style-at.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: GAC Emzoom 1.5 T R-Style."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GAC Emzoom 1.5 T R-Style A/T: precio de lista 0 km",
+  "v": "USD 34.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GAC Emzoom 1.5 T R-Style A/T: consumo en ciudad y en ruta",
+  "v": "12,0 y 16,1 km por litro (8,3 y 6,2 L/100 km)",
+  "f": "2025-02-14",
+  "l": "https://www.autoblog.com.uy/2025/02/prueba-gac-emzoom-15-t-r-style-at.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GAC GS4 Max HEV 2.0 DHT: precio de lista 0 km",
+  "v": "USD 31.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GAC GS4 Max HEV 2.0 DHT: consumo en ciudad y en ruta",
+  "v": "22,7 y 17,9 km por litro (4,4 y 5,6 L/100 km)",
+  "f": "2025-03-21",
+  "l": "https://www.autoblog.com.uy/2025/03/prueba-gac-emkoo-hev-20-t-ge-dht.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del GAC Emkoo HEV 2.0 GE DHT, con el mismo sistema híbrido."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "GAC Hyptec HT RWD: precio de lista 0 km",
+  "v": "USD 36.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "GAC Hyptec HT RWD: consumo en ciudad y en ruta",
+  "v": "6,3 y 5,4 km por kWh (15,9 y 18,6 kWh/100 km)",
+  "f": "2025-10-24",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-gac-hyptec-ht-rwd-727-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GWM Haval H6 HEV Deluxe 1.5 GDIT DHT: precio de lista 0 km",
+  "v": "USD 36.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "GWM Haval H6 HEV Deluxe 1.5 GDIT DHT: consumo en ciudad y en ruta",
+  "v": "21,3 y 19,2 km por litro (4,7 y 5,2 L/100 km)",
+  "f": "2025-10-09",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-gwm-haval-h6-hev-my2026.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 5,2 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda Civic Type R 2.0 T M/T: precio de lista 0 km",
+  "v": "USD 89.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda Civic Type R 2.0 T M/T: consumo en ciudad y en ruta",
+  "v": "9,6 y 14,1 km por litro (10,4 y 7,1 L/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido por Autoblog en abril de 2025."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda ZR-V e:HEV Touring 2.0 E-CVT 2WD: precio de lista 0 km",
+  "v": "USD 45.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda ZR-V e:HEV Touring 2.0 E-CVT 2WD: consumo en ciudad y en ruta",
+  "v": "24,4 y 18,5 km por litro (4,1 y 5,4 L/100 km)",
+  "f": "2026-10-21",
+  "l": "https://www.autoblog.com.uy/2026/10/contacto-honda-zr-v-ehev-touring-20-e.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda CR-V e:HEV 2.0 E-CVT AWD: precio de lista 0 km",
+  "v": "USD 66.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda CR-V e:HEV 2.0 E-CVT AWD: consumo en ciudad y en ruta",
+  "v": "23,8 y 18,9 km por litro (4,2 y 5,3 L/100 km)",
+  "f": "2025-11-21",
+  "l": "https://www.autoblog.com.uy/2025/11/contacto-honda-cr-v-ehev-20-e-cvt-awd.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda Pilot Elite 3.5 V6 AWD A/T: precio de lista 0 km",
+  "v": "USD 122.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda Pilot Elite 3.5 V6 AWD A/T: consumo en ciudad y en ruta",
+  "v": "7,9 y 9,9 km por litro (12,7 y 10,1 L/100 km)",
+  "f": "2023-09-01",
+  "l": "https://www.autoblog.com.uy/2023/09/prueba-honda-pilot-elite-35-v6-awd-at.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda Ridgeline RTL 3.5 V6 AWD A/T: precio de lista 0 km",
+  "v": "USD 69.198",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda Ridgeline RTL 3.5 V6 AWD A/T: consumo en ciudad y en ruta",
+  "v": "8,1 y 11,5 km por litro (12,4 y 8,7 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/honda/ridgeline",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 18 y 24 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda Ridgeline Sport 3.5 V6 AWD A/T: precio de lista 0 km",
+  "v": "USD 69.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Honda Ridgeline Sport 3.5 V6 AWD A/T: consumo en ciudad y en ruta",
+  "v": "8,1 y 11,5 km por litro (12,4 y 8,7 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/honda/ridgeline",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 18 y 24 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hongqi EHS5 2WD: precio de lista 0 km",
+  "v": "USD 43.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hongqi EHS5 2WD: consumo en ciudad y en ruta",
+  "v": "7,0 y 5,6 km por kWh (14,3 y 18 kWh/100 km)",
+  "f": "2026-11-10",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-hongqi-ehs5.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (426 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20 1.6 Unique M/T: precio de lista 0 km",
+  "v": "USD 25.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20 1.6 Unique M/T: consumo en ciudad y en ruta",
+  "v": "14,5 y 18,9 km por litro (6,9 y 5,3 L/100 km)",
+  "f": "2020-07-24",
+  "l": "https://www.autoblog.com.uy/2020/07/prueba-hyundai-hb20-16-unique-mt.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Hyundai HB20 1.6 Unique, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20 1.6 Unique A/T: precio de lista 0 km",
+  "v": "USD 27.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20 1.6 Unique A/T: consumo en ciudad y en ruta",
+  "v": "13,5 y 17,9 km por litro (7,4 y 5,6 L/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "El del 1.6 manual, con algo más por la caja automática."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20S 1.6 Premium A/T: precio de lista 0 km",
+  "v": "USD 25.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20S 1.6 Premium A/T: consumo en ciudad y en ruta",
+  "v": "13,5 y 17,9 km por litro (7,4 y 5,6 L/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "El del 1.6 manual, con algo más por la caja automática."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20S 1.6 Unique M/T: precio de lista 0 km",
+  "v": "USD 26.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20S 1.6 Unique M/T: consumo en ciudad y en ruta",
+  "v": "14,5 y 18,9 km por litro (6,9 y 5,3 L/100 km)",
+  "f": "2020-07-24",
+  "l": "https://www.autoblog.com.uy/2020/07/prueba-hyundai-hb20-16-unique-mt.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Hyundai HB20 1.6 Unique, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20S 1.6 Unique A/T: precio de lista 0 km",
+  "v": "USD 28.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai HB20S 1.6 Unique A/T: consumo en ciudad y en ruta",
+  "v": "13,5 y 17,9 km por litro (7,4 y 5,6 L/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "El del 1.6 manual, con algo más por la caja automática."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Kona Hybrid Limited 1.6 GDi DCT: precio de lista 0 km",
+  "v": "USD 43.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Kona Hybrid Limited 1.6 GDi DCT: consumo en ciudad y en ruta",
+  "v": "24,4 y 23,3 km por litro (4,1 y 4,3 L/100 km)",
+  "f": "2021-12-10",
+  "l": "https://www.autoblog.com.uy/2021/12/prueba-hyundai-kona-hybrid-limited-16.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Hyundai Kona Hybrid Limited 1.6 GDi."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Tucson Hybrid Safe 1.6 T-GDi 2WD A/T: precio de lista 0 km",
+  "v": "USD 49.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Tucson Hybrid Safe 1.6 T-GDi 2WD A/T: consumo en ciudad y en ruta",
+  "v": "20,0 y 15,9 km por litro (5 y 6,3 L/100 km)",
+  "f": "2024-07-01",
+  "l": "https://www.autoblog.com.uy/2024/07/contacto-hyundai-tucson-hybrid-limited.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Hyundai Tucson Hybrid 2WD."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Tucson Hybrid Limited 1.6 T-GDi 2WD A/T: precio de lista 0 km",
+  "v": "USD 59.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Tucson Hybrid Limited 1.6 T-GDi 2WD A/T: consumo en ciudad y en ruta",
+  "v": "20,0 y 15,9 km por litro (5 y 6,3 L/100 km)",
+  "f": "2024-07-01",
+  "l": "https://www.autoblog.com.uy/2024/07/contacto-hyundai-tucson-hybrid-limited.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Tucson Hybrid Limited 1.6 T-GDi AWD A/T: precio de lista 0 km",
+  "v": "USD 64.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Tucson Hybrid Limited 1.6 T-GDi AWD A/T: consumo en ciudad y en ruta",
+  "v": "20,0 y 15,9 km por litro (5 y 6,3 L/100 km)",
+  "f": "2024-07-01",
+  "l": "https://www.autoblog.com.uy/2024/07/contacto-hyundai-tucson-hybrid-limited.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Hyundai Tucson Hybrid 2WD."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Santa Fe Hybrid Limited 1.6 T-GDi A/T 2WD: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Santa Fe Hybrid Limited 1.6 T-GDi A/T 2WD: consumo en ciudad y en ruta",
+  "v": "21,3 y 19,6 km por litro (4,7 y 5,1 L/100 km)",
+  "f": "2026-01-09",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-hyundai-santa-fe-hybrid-limited.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Santa Fe Hybrid Calligraphy 1.6 T-GDi A/T AWD: precio de lista 0 km",
+  "v": "USD 78.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Santa Fe Hybrid Calligraphy 1.6 T-GDi A/T AWD: consumo en ciudad y en ruta",
+  "v": "18,9 y 17,9 km por litro (5,3 y 5,6 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/hyundai/santa-fe",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 35 y 34 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Elexio Limited Extended FWD: precio de lista 0 km",
+  "v": "USD 44.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Elexio Limited Extended FWD: consumo en ciudad y en ruta",
+  "v": "6,8 y 5,4 km por kWh (14,8 y 18,4 kWh/100 km)",
+  "f": "2026-12-18",
+  "l": "https://www.autoblog.com.uy/2026/12/prueba-hyundai-elexio-limited-fwd-62-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Hyundai Elexio Limited FWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Elexio Ultimate AWD: precio de lista 0 km",
+  "v": "USD 48.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Elexio Ultimate AWD: consumo en ciudad y en ruta",
+  "v": "6,8 y 5,4 km por kWh (14,8 y 18,4 kWh/100 km)",
+  "f": "2026-12-18",
+  "l": "https://www.autoblog.com.uy/2026/12/prueba-hyundai-elexio-limited-fwd-62-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Hyundai Elexio Limited FWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Ioniq 9 Ultimate RWD: precio de lista 0 km",
+  "v": "USD 79.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Ioniq 9 Ultimate RWD: consumo en ciudad y en ruta",
+  "v": "5,6 y 4,5 km por kWh (17,8 y 22,4 kWh/100 km)",
+  "f": "2026-07-21",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (600 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Ioniq 9 Calligraphy (siete pasajeros) AWD: precio de lista 0 km",
+  "v": "USD 89.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Ioniq 9 Calligraphy (siete pasajeros) AWD: consumo en ciudad y en ruta",
+  "v": "5,6 y 4,5 km por kWh (17,8 y 22,4 kWh/100 km)",
+  "f": "2026-07-21",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (600 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Ioniq 9 Calligraphy (seis pasajeros) AWD: precio de lista 0 km",
+  "v": "USD 94.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Hyundai Ioniq 9 Calligraphy (seis pasajeros) AWD: consumo en ciudad y en ruta",
+  "v": "5,6 y 4,5 km por kWh (17,8 y 22,4 kWh/100 km)",
+  "f": "2026-07-21",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (600 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Staria HEV Safe 1.6 T-GDi A/T: precio de lista 0 km",
+  "v": "USD 59.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Staria HEV Safe 1.6 T-GDi A/T: consumo en ciudad y en ruta",
+  "v": "14,7 y 13,2 km por litro (6,8 y 7,6 L/100 km)",
+  "f": "2026-08-13",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-staria-hev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,6 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Staria HEV Limited 1.6 T-GDi A/T: precio de lista 0 km",
+  "v": "USD 67.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Staria HEV Limited 1.6 T-GDi A/T: consumo en ciudad y en ruta",
+  "v": "14,7 y 13,2 km por litro (6,8 y 7,6 L/100 km)",
+  "f": "2026-08-13",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-staria-hev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,6 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Staria HEV Ultimate 1.6 T-GDi A/T: precio de lista 0 km",
+  "v": "USD 72.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Hyundai Staria HEV Ultimate 1.6 T-GDi A/T: consumo en ciudad y en ruta",
+  "v": "14,7 y 13,2 km por litro (6,8 y 7,6 L/100 km)",
+  "f": "2026-08-13",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-staria-hev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,6 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "iCAUR V23 4WD: precio de lista 0 km",
+  "v": "USD 35.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "iCAUR V23 4WD: consumo en ciudad y en ruta",
+  "v": "5,0 y 4,0 km por kWh (20 y 25,2 kWh/100 km)",
+  "f": "2026-11-25",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-icaur-v23.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (430 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Avenger Limited T200 Hybrid MHEV 1.0 CVT: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Avenger Limited T200 Hybrid MHEV 1.0 CVT: consumo en ciudad y en ruta",
+  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
+  "f": "2024-10-18",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-peugeot-2008-gt-10-turbo-200-cvt.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Peugeot 2008 GT 1.0 Turbo 200, que comparte motor y caja."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Compass Limited 1.3 T270 AT6 FWD: precio de lista 0 km",
+  "v": "USD 44.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Compass Limited 1.3 T270 AT6 FWD: consumo en ciudad y en ruta",
+  "v": "11,6 y 15,2 km por litro (8,6 y 6,6 L/100 km)",
+  "f": "2021-10-19",
+  "l": "https://www.autoblog.com.uy/2021/10/contacto-jeep-compass-limited-13-t270.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Compass Blackhawk 2.0 T400 GME AT9 AWD: precio de lista 0 km",
+  "v": "USD 61.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Compass Blackhawk 2.0 T400 GME AT9 AWD: consumo en ciudad y en ruta",
+  "v": "10,0 y 12,8 km por litro (10 y 7,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,5 y 10,8 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Commander Limited 1.3 T270 AT6 FWD: precio de lista 0 km",
+  "v": "USD 54.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Commander Limited 1.3 T270 AT6 FWD: consumo en ciudad y en ruta",
+  "v": "11,8 y 13,5 km por litro (8,5 y 7,4 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,0 y 11,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Commander Overland 1.3 T270 AT6 FWD: precio de lista 0 km",
+  "v": "USD 58.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Commander Overland 1.3 T270 AT6 FWD: consumo en ciudad y en ruta",
+  "v": "11,8 y 13,5 km por litro (8,5 y 7,4 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,0 y 11,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Commander Blackhawk 2.0 T400 GME AT9 AWD: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Commander Blackhawk 2.0 T400 GME AT9 AWD: consumo en ciudad y en ruta",
+  "v": "9,4 y 12,2 km por litro (10,6 y 8,2 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,0 y 10,3 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Grand Cherokee Limited 3.6 V6 AT8 4WD: precio de lista 0 km",
+  "v": "USD 136.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Grand Cherokee Limited 3.6 V6 AT8 4WD: consumo en ciudad y en ruta",
+  "v": "8,1 y 12,0 km por litro (12,4 y 8,3 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/jeep/grand-cherokee",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 18 y 25 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Grand Cherokee L Limited 3.6 V6 AT8 4WD: precio de lista 0 km",
+  "v": "USD 139.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Grand Cherokee L Limited 3.6 V6 AT8 4WD: consumo en ciudad y en ruta",
+  "v": "8,1 y 12,0 km por litro (12,4 y 8,3 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/jeep/grand-cherokee",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 18 y 25 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Grand Cherokee L Summit Reserve 3.6 V6 AT8 4WD: precio de lista 0 km",
+  "v": "USD 169.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Grand Cherokee L Summit Reserve 3.6 V6 AT8 4WD: consumo en ciudad y en ruta",
+  "v": "8,1 y 12,0 km por litro (12,4 y 8,3 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/jeep/grand-cherokee",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 18 y 25 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Wrangler Unlimited Rubicon 2.0 GME T4 AT8 4WD: precio de lista 0 km",
+  "v": "USD 129.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jeep Wrangler Unlimited Rubicon 2.0 GME T4 AT8 4WD: consumo en ciudad y en ruta",
+  "v": "8,5 y 8,8 km por litro (11,8 y 11,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,2 y 7,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X50 Comfort 1.5 M/T: precio de lista 0 km",
+  "v": "USD 19.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X50 Comfort 1.5 M/T: consumo en ciudad y en ruta",
+  "v": "11,5 y 14,9 km por litro (8,7 y 6,7 L/100 km)",
+  "f": "2026-07-31",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-jetour-x50-premium-15t-dct.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Jetour X50 Premium 1.5T, que tiene turbo y caja automática."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X50 Premium 1.5T DCT: precio de lista 0 km",
+  "v": "USD 23.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X50 Premium 1.5T DCT: consumo en ciudad y en ruta",
+  "v": "11,5 y 14,9 km por litro (8,7 y 6,7 L/100 km)",
+  "f": "2026-07-31",
+  "l": "https://www.autoblog.com.uy/2026/07/prueba-jetour-x50-premium-15t-dct.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X70 Comfort 1.5T M/T: precio de lista 0 km",
+  "v": "USD 21.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X70 Comfort 1.5T M/T: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,3 km por litro (9,2 y 7 L/100 km)",
+  "f": "2025-06-02",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-jetour-x70-comfort-15t-mt.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,5 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X70 Luxury 1.5T M/T: precio de lista 0 km",
+  "v": "USD 25.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X70 Luxury 1.5T M/T: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,3 km por litro (9,2 y 7 L/100 km)",
+  "f": "2025-06-02",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-jetour-x70-comfort-15t-mt.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,5 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X70 Luxury 1.5T DCT: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Jetour X70 Luxury 1.5T DCT: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,3 km por litro (9,2 y 7 L/100 km)",
+  "f": "2025-06-02",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-jetour-x70-comfort-15t-mt.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,5 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Tivoli DLX 1.5 T-GDI A/T: precio de lista 0 km",
+  "v": "USD 30.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Tivoli DLX 1.5 T-GDI A/T: consumo en ciudad y en ruta",
+  "v": "10,3 y 12,7 km por litro (9,7 y 7,9 L/100 km)",
+  "f": "2025-11-14",
+  "l": "https://www.autoblog.com.uy/2025/11/prueba-kgm-torres-limited-15-t-gdi-awd.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del KGM Torres Limited 1.5 T-GDI AWD, con el mismo motor, pero más grande."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Tivoli DLX Plus 1.5 T-GDI A/T: precio de lista 0 km",
+  "v": "USD 45.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Tivoli DLX Plus 1.5 T-GDI A/T: consumo en ciudad y en ruta",
+  "v": "10,3 y 12,7 km por litro (9,7 y 7,9 L/100 km)",
+  "f": "2025-11-14",
+  "l": "https://www.autoblog.com.uy/2025/11/prueba-kgm-torres-limited-15-t-gdi-awd.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del KGM Torres Limited 1.5 T-GDI AWD, con el mismo motor, pero más grande."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Torres Hybrid DLX 1.5 T-GDI 2WD e-DHT: precio de lista 0 km",
+  "v": "USD 44.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Torres Hybrid DLX 1.5 T-GDI 2WD e-DHT: consumo en ciudad y en ruta",
+  "v": "18,5 y 16,7 km por litro (5,4 y 6 L/100 km)",
+  "f": "2026-02-23",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-kgm-torres-hybrid.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 6,0 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Torres Hybrid High 1.5 T-GDI 2WD e-DHT: precio de lista 0 km",
+  "v": "USD 48.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Torres Hybrid High 1.5 T-GDI 2WD e-DHT: consumo en ciudad y en ruta",
+  "v": "18,5 y 16,7 km por litro (5,4 y 6 L/100 km)",
+  "f": "2026-02-23",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-kgm-torres-hybrid.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 6,0 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Torres Hybrid Limited 1.5 T-GDI 2WD e-DHT: precio de lista 0 km",
+  "v": "USD 53.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Torres Hybrid Limited 1.5 T-GDI 2WD e-DHT: consumo en ciudad y en ruta",
+  "v": "18,5 y 16,7 km por litro (5,4 y 6 L/100 km)",
+  "f": "2026-02-23",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-kgm-torres-hybrid.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 6,0 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "KGM Torres EVX 2WD: precio de lista 0 km",
+  "v": "USD 54.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "KGM Torres EVX 2WD: consumo en ciudad y en ruta",
+  "v": "6,5 y 5,2 km por kWh (15,4 y 19,3 kWh/100 km)",
+  "f": "2025-05-11",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-kgm-torres-evx.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (462 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Actyon Hybrid High 1.5 T-GDI 2WD e-DHT: precio de lista 0 km",
+  "v": "USD 53.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Actyon Hybrid High 1.5 T-GDI 2WD e-DHT: consumo en ciudad y en ruta",
+  "v": "16,1 y 15,9 km por litro (6,2 y 6,3 L/100 km)",
+  "f": "2026-04-10",
+  "l": "https://www.autoblog.com.uy/2026/04/prueba-kgm-actyon-hybrid-limited-15-t.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: KGM Actyon Hybrid Limited 1.5 T-GDI 2WD e-DHT."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Actyon Hybrid Limited 1.5 T-GDI 2WD e-DHT: precio de lista 0 km",
+  "v": "USD 57.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "KGM Actyon Hybrid Limited 1.5 T-GDI 2WD e-DHT: consumo en ciudad y en ruta",
+  "v": "16,1 y 15,9 km por litro (6,2 y 6,3 L/100 km)",
+  "f": "2026-04-10",
+  "l": "https://www.autoblog.com.uy/2026/04/prueba-kgm-actyon-hybrid-limited-15-t.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "KGM Musso EV High 2WD: precio de lista 0 km",
+  "v": "USD 52.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "KGM Musso EV High 2WD: consumo en ciudad y en ruta",
+  "v": "5,4 y 4,3 km por kWh (18,6 y 23,4 kWh/100 km)",
+  "f": "2026-11-02",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-kgm-musso-ev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (420 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "KGM Musso EV Limited 2WD: precio de lista 0 km",
+  "v": "USD 54.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "KGM Musso EV Limited 2WD: consumo en ciudad y en ruta",
+  "v": "5,4 y 4,3 km por kWh (18,6 y 23,4 kWh/100 km)",
+  "f": "2026-11-02",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-kgm-musso-ev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (420 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "KGM Musso EV Limited 4WD: precio de lista 0 km",
+  "v": "USD 57.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "KGM Musso EV Limited 4WD: consumo en ciudad y en ruta",
+  "v": "4,9 y 3,9 km por kWh (20,6 y 25,9 kWh/100 km)",
+  "f": "2026-11-02",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-kgm-musso-ev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (379 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia K3 Sedán GT-Line 1.4 A/T: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia K3 Sedán GT-Line 1.4 A/T: consumo en ciudad y en ruta",
+  "v": "14,7 y 16,9 km por litro (6,8 y 5,9 L/100 km)",
+  "f": "2024-05-10",
+  "l": "https://www.autoblog.com.uy/2024/05/prueba-doble-kia-k3-cross-y-sedan-gt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia K3 Cross GT-Line 1.4 A/T: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia K3 Cross GT-Line 1.4 A/T: consumo en ciudad y en ruta",
+  "v": "14,9 y 16,9 km por litro (6,7 y 5,9 L/100 km)",
+  "f": "2024-05-10",
+  "l": "https://www.autoblog.com.uy/2024/05/prueba-doble-kia-k3-cross-y-sedan-gt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T 2WD: precio de lista 0 km",
+  "v": "USD 59.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T 2WD: consumo en ciudad y en ruta",
+  "v": "23,3 y 21,3 km por litro (4,3 y 4,7 L/100 km)",
+  "f": "2026-04-22",
+  "l": "https://www.autoblog.com.uy/2026/04/contacto-kia-sportage-hev-x-line-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T AWD: precio de lista 0 km",
+  "v": "USD 64.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T AWD: consumo en ciudad y en ruta",
+  "v": "18,9 y 18,9 km por litro (5,3 y 5,3 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/kia/sportage",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 35 y 36 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Sorento HEV EX Plus 1.6 T-GDi A/T AWD: precio de lista 0 km",
+  "v": "USD 77.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Sorento HEV EX Plus 1.6 T-GDi A/T AWD: consumo en ciudad y en ruta",
+  "v": "16,9 y 15,6 km por litro (5,9 y 6,4 L/100 km)",
+  "f": "2026-07-03",
+  "l": "https://www.autoblog.com.uy/2026/06/prueba-kia-sorento-hev-ex-plus-16-t-gdi.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Kia EV5 Air 2WD Standard Range: precio de lista 0 km",
+  "v": "USD 49.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Kia EV5 Air 2WD Standard Range: consumo en ciudad y en ruta",
+  "v": "6,5 y 5,8 km por kWh (15,4 y 17,3 kWh/100 km)",
+  "f": "2025-05-16",
+  "l": "https://www.autoblog.com.uy/2025/05/prueba-kia-ev5-land-2wd-long-range-8816.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Kia EV5 Land 2WD Long Range."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Kia EV5 Land 2WD Long Range: precio de lista 0 km",
+  "v": "USD 55.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Kia EV5 Land 2WD Long Range: consumo en ciudad y en ruta",
+  "v": "6,5 y 5,8 km por kWh (15,4 y 17,3 kWh/100 km)",
+  "f": "2025-05-16",
+  "l": "https://www.autoblog.com.uy/2025/05/prueba-kia-ev5-land-2wd-long-range-8816.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Carnival HEV EX Plus 1.6 T-GDi A/T: precio de lista 0 km",
+  "v": "USD 89.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Carnival HEV EX Plus 1.6 T-GDi A/T: consumo en ciudad y en ruta",
+  "v": "17,2 y 16,1 km por litro (5,8 y 6,2 L/100 km)",
+  "f": "2025-10-31",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-kia-carnival-hev-ex-plus-16-t.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Carnival EX Plus 3.5 V6 A/T: precio de lista 0 km",
+  "v": "USD 114.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Kia Carnival EX Plus 3.5 V6 A/T: consumo en ciudad y en ruta",
+  "v": "8,1 y 12,5 km por litro (12,4 y 8 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/kia/carnival",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 18 y 26 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Land Rover Range Rover Evoque S AWD 2.0 MHEV P200 A/T: precio de lista 0 km",
+  "v": "USD 89.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Land Rover Range Rover Evoque S AWD 2.0 MHEV P200 A/T: consumo en ciudad y en ruta",
+  "v": "10,2 y 13,3 km por litro (9,8 y 7,5 L/100 km)",
+  "f": "2026-08-14",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-range-rover-evoque-se.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 8,0 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Land Rover Range Rover Evoque Dynamic SE AWD 2.0 MHEV P200 A/T: precio de lista 0 km",
+  "v": "USD 119.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Land Rover Range Rover Evoque Dynamic SE AWD 2.0 MHEV P200 A/T: consumo en ciudad y en ruta",
+  "v": "10,2 y 13,3 km por litro (9,8 y 7,5 L/100 km)",
+  "f": "2026-08-14",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-range-rover-evoque-se.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 8,0 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Land Rover Range Rover Evoque Dynamic SE AWD 2.0 MHEV P250 A/T: precio de lista 0 km",
+  "v": "USD 129.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Land Rover Range Rover Evoque Dynamic SE AWD 2.0 MHEV P250 A/T: consumo en ciudad y en ruta",
+  "v": "9,2 y 11,9 km por litro (10,9 y 8,4 L/100 km)",
+  "f": "2026-08-14",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-range-rover-evoque-se.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 8,9 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Leapmotor C16: precio de lista 0 km",
+  "v": "USD 43.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Leapmotor C16: consumo en ciudad y en ruta",
+  "v": "6,2 y 4,9 km por kWh (16,1 y 20,3 kWh/100 km)",
+  "f": "2025-04-16",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-leapmotor-c16.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (520 km CLTC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Lynk & Co 02 Halo EV: precio de lista 0 km",
+  "v": "USD 36.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Lynk & Co 02 Halo EV: consumo en ciudad y en ruta",
+  "v": "6,8 y 5,7 km por kWh (14,7 y 17,5 kWh/100 km)",
+  "f": "2025-07-17",
+  "l": "https://www.autoblog.com.uy/2025/07/prueba-lynk-co-02-halo-ev-66-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Maserati Grecale Folgore: precio de lista 0 km",
+  "v": "USD 134.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Maserati Grecale Folgore: consumo en ciudad y en ruta",
+  "v": "4,8 y 3,8 km por kWh (20,9 y 26,2 kWh/100 km)",
+  "f": "2024-04-17",
+  "l": "https://www.autoblog.com.uy/2024/04/lanzamiento-maserati-grecale-folgore.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (487 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Maxus eTerron 9 Luxury AWD: precio de lista 0 km",
+  "v": "USD 60.987",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Maxus eTerron 9 Luxury AWD: consumo en ciudad y en ruta",
+  "v": "4,4 y 3,5 km por kWh (22,9 y 28,9 kWh/100 km)",
+  "f": "2025-05-16",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-maxus-eterron-9.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (430 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Maxus eTerron 9 Premium AWD: precio de lista 0 km",
+  "v": "USD 77.977",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Maxus eTerron 9 Premium AWD: consumo en ciudad y en ruta",
+  "v": "4,4 y 3,5 km por kWh (22,9 y 28,9 kWh/100 km)",
+  "f": "2025-05-16",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-maxus-eterron-9.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (430 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda MX-5 Soft Top 2.0 SKYACTIV-G M/T: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda MX-5 Soft Top 2.0 SKYACTIV-G M/T: consumo en ciudad y en ruta",
+  "v": "11,6 y 16,4 km por litro (8,6 y 6,1 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/mazda/mx-5-miata",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 26 y 34 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD Core A/T: precio de lista 0 km",
+  "v": "USD 34.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD Core A/T: consumo en ciudad y en ruta",
+  "v": "13,7 y 18,2 km por litro (7,3 y 5,5 L/100 km)",
+  "f": "2024-10-01",
+  "l": "https://www.autoblog.com.uy/2024/10/contacto-mazda-cx-30-20-skyactiv-g-2wd.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mazda CX-30 2.0 High."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD Carbon Edition Core Plus A/T: precio de lista 0 km",
+  "v": "USD 40.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD Carbon Edition Core Plus A/T: consumo en ciudad y en ruta",
+  "v": "13,7 y 18,2 km por litro (7,3 y 5,5 L/100 km)",
+  "f": "2024-10-01",
+  "l": "https://www.autoblog.com.uy/2024/10/contacto-mazda-cx-30-20-skyactiv-g-2wd.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mazda CX-30 2.0 High."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD High Plus A/T: precio de lista 0 km",
+  "v": "USD 44.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD High Plus A/T: consumo en ciudad y en ruta",
+  "v": "13,7 y 18,2 km por litro (7,3 y 5,5 L/100 km)",
+  "f": "2024-10-01",
+  "l": "https://www.autoblog.com.uy/2024/10/contacto-mazda-cx-30-20-skyactiv-g-2wd.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mazda CX-30 2.0 High."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD Carbon Edition High Plus A/T: precio de lista 0 km",
+  "v": "USD 45.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD Carbon Edition High Plus A/T: consumo en ciudad y en ruta",
+  "v": "13,7 y 18,2 km por litro (7,3 y 5,5 L/100 km)",
+  "f": "2024-10-01",
+  "l": "https://www.autoblog.com.uy/2024/10/contacto-mazda-cx-30-20-skyactiv-g-2wd.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mazda CX-30 2.0 High."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.5 SKYACTIV-G AWD High A/T: precio de lista 0 km",
+  "v": "USD 49.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.5 SKYACTIV-G AWD High A/T: consumo en ciudad y en ruta",
+  "v": "11,4 y 14,9 km por litro (8,8 y 6,7 L/100 km)",
+  "f": "2021-03-26",
+  "l": "https://www.autoblog.com.uy/2021/03/prueba-mazda-cx-30-25-skyactiv-g-awd.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la versión de 2021."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.5 SKYACTIV-G AWD Carbon Edition High Plus A/T: precio de lista 0 km",
+  "v": "USD 50.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-30 2.5 SKYACTIV-G AWD Carbon Edition High Plus A/T: consumo en ciudad y en ruta",
+  "v": "11,4 y 14,9 km por litro (8,8 y 6,7 L/100 km)",
+  "f": "2021-03-26",
+  "l": "https://www.autoblog.com.uy/2021/03/prueba-mazda-cx-30-25-skyactiv-g-awd.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mazda CX-30 2.5 SKYACTIV-G AWD High."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV 2WD Active A/T: precio de lista 0 km",
+  "v": "USD 49.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV 2WD Active A/T: consumo en ciudad y en ruta",
+  "v": "11,8 y 15,2 km por litro (8,5 y 6,6 L/100 km)",
+  "f": "2026-10-22",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,0 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV 2WD Core A/T: precio de lista 0 km",
+  "v": "USD 53.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV 2WD Core A/T: consumo en ciudad y en ruta",
+  "v": "11,8 y 15,2 km por litro (8,5 y 6,6 L/100 km)",
+  "f": "2026-10-22",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,0 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV AWD High A/T: precio de lista 0 km",
+  "v": "USD 61.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV AWD High A/T: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,3 km por litro (9,2 y 7 L/100 km)",
+  "f": "2026-10-22",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,5 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV AWD High Plus A/T: precio de lista 0 km",
+  "v": "USD 66.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV AWD High Plus A/T: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,3 km por litro (9,2 y 7 L/100 km)",
+  "f": "2026-10-22",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,5 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz A 200 Progressive 7G-DCT: precio de lista 0 km",
+  "v": "USD 72.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz A 200 Progressive 7G-DCT: consumo en ciudad y en ruta",
+  "v": "14,7 y 22,2 km por litro (6,8 y 4,5 L/100 km)",
+  "f": "2018-11-30",
+  "l": "https://www.autoblog.com.uy/2018/11/prueba-mercedes-benz-200-progressive-7g.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Mercedes-Benz A 200 Progressive, de 2018."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz A 35 4MATIC: precio de lista 0 km",
+  "v": "USD 94.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz A 35 4MATIC: consumo en ciudad y en ruta",
+  "v": "12,0 y 14,5 km por litro (8,3 y 6,9 L/100 km)",
+  "f": "2024-05-02",
+  "l": "https://www.autoblog.com.uy/2024/05/prueba-mercedes-amg-cla-35-4matic-coupe.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Mercedes-AMG CLA 35 4MATIC Coupé, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz A 45 S 4MATIC+: precio de lista 0 km",
+  "v": "USD 162.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz A 45 S 4MATIC+: consumo en ciudad y en ruta",
+  "v": "9,8 y 12,7 km por litro (10,2 y 7,9 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,3 y 10,7 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz C 200 Avantgarde: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz C 200 Avantgarde: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,4 y 14,1 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz C 300 AMG Line: precio de lista 0 km",
+  "v": "USD 99.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz C 300 AMG Line: consumo en ciudad y en ruta",
+  "v": "12,8 y 15,9 km por litro (7,8 y 6,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,8 y 13,4 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz CLA 250+ AMG Line: precio de lista 0 km",
+  "v": "USD 84.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz CLA 250+ AMG Line: consumo en ciudad y en ruta",
+  "v": "9,6 y 7,6 km por kWh (10,4 y 13,1 kWh/100 km)",
+  "f": "2026-10-07",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mercedes-benz-cla-con.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (790 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 200 4MATIC Coupé Avantgarde: precio de lista 0 km",
+  "v": "USD 86.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 200 4MATIC Coupé Avantgarde: consumo en ciudad y en ruta",
+  "v": "12,8 y 15,9 km por litro (7,8 y 6,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,8 y 13,4 km por litro para el C 300, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 300 4MATIC Coupé Avantgarde: precio de lista 0 km",
+  "v": "USD 99.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 300 4MATIC Coupé Avantgarde: consumo en ciudad y en ruta",
+  "v": "12,8 y 15,9 km por litro (7,8 y 6,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,8 y 13,4 km por litro para el C 300, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 300 4MATIC Coupé AMG Line: precio de lista 0 km",
+  "v": "USD 129.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 300 4MATIC Coupé AMG Line: consumo en ciudad y en ruta",
+  "v": "12,8 y 15,9 km por litro (7,8 y 6,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,8 y 13,4 km por litro para el C 300, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 200 4MATIC Cabrio Avantgarde: precio de lista 0 km",
+  "v": "USD 99.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 200 4MATIC Cabrio Avantgarde: consumo en ciudad y en ruta",
+  "v": "12,8 y 15,9 km por litro (7,8 y 6,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,8 y 13,4 km por litro para el C 300, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 300 4MATIC Cabrio Avantgarde: precio de lista 0 km",
+  "v": "USD 112.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 300 4MATIC Cabrio Avantgarde: consumo en ciudad y en ruta",
+  "v": "12,8 y 15,9 km por litro (7,8 y 6,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,8 y 13,4 km por litro para el C 300, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 300 4MATIC Cabrio AMG Line: precio de lista 0 km",
+  "v": "USD 136.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz CLE 300 4MATIC Cabrio AMG Line: consumo en ciudad y en ruta",
+  "v": "12,8 y 15,9 km por litro (7,8 y 6,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,8 y 13,4 km por litro para el C 300, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz E 300 Avantgarde: precio de lista 0 km",
+  "v": "USD 107.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz E 300 Avantgarde: consumo en ciudad y en ruta",
+  "v": "11,6 y 14,9 km por litro (8,6 y 6,7 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,9 y 12,7 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz EQE 350+ Electric Art: precio de lista 0 km",
+  "v": "USD 129.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz EQE 350+ Electric Art: consumo en ciudad y en ruta",
+  "v": "6,5 y 5,2 km por kWh (15,5 y 19,4 kWh/100 km)",
+  "f": "2023-06-20",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-mercedes-benz-eqe.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (567 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz EQS 450+ Electric Art: precio de lista 0 km",
+  "v": "USD 189.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz EQS 450+ Electric Art: consumo en ciudad y en ruta",
+  "v": "7,5 y 6,0 km por kWh (13,4 y 16,8 kWh/100 km)",
+  "f": "2023-10-03",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-mercedes-benz-eqs.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (783 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLA 220 4MATIC Progressive 8G-DCT: precio de lista 0 km",
+  "v": "USD 68.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLA 220 4MATIC Progressive 8G-DCT: consumo en ciudad y en ruta",
+  "v": "12,3 y 15,4 km por litro (8,1 y 6,5 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,4 y 13,0 km por litro para el GLB 220, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLA 35 4MATIC: precio de lista 0 km",
+  "v": "USD 107.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLA 35 4MATIC: consumo en ciudad y en ruta",
+  "v": "10,4 y 12,8 km por litro (9,6 y 7,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 8,8 y 10,8 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLB 180 Progressive 8F-eDCT: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLB 180 Progressive 8F-eDCT: consumo en ciudad y en ruta",
+  "v": "13,5 y 19,2 km por litro (7,4 y 5,2 L/100 km)",
+  "f": "2020-07-10",
+  "l": "https://www.autoblog.com.uy/2020/07/prueba-mercedes-benz-glb-200.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Mercedes-Benz GLB 200 Progressive, de la generación anterior."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLB 200 Progressive 8F-eDCT: precio de lista 0 km",
+  "v": "USD 74.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLB 200 Progressive 8F-eDCT: consumo en ciudad y en ruta",
+  "v": "13,5 y 19,2 km por litro (7,4 y 5,2 L/100 km)",
+  "f": "2020-07-10",
+  "l": "https://www.autoblog.com.uy/2020/07/prueba-mercedes-benz-glb-200.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Mercedes-Benz GLB 200 Progressive, de la generación anterior."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz GLB 250+: precio de lista 0 km",
+  "v": "USD 89.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz GLB 250+: consumo en ciudad y en ruta",
+  "v": "7,7 y 6,1 km por kWh (13 y 16,4 kWh/100 km)",
+  "f": "2026-10-08",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mercedes-benz-glb-con.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (631 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 200 4MATIC Core: precio de lista 0 km",
+  "v": "USD 79.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 200 4MATIC Core: consumo en ciudad y en ruta",
+  "v": "14,9 y 17,5 km por litro (6,7 y 5,7 L/100 km)",
+  "f": "2023-08-11",
+  "l": "https://www.autoblog.com.uy/2023/08/prueba-mercedes-benz-glc-200-4matic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mercedes-Benz GLC 200 4MATIC Avantgarde EQ Boost."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 200 4MATIC Avantgarde: precio de lista 0 km",
+  "v": "USD 89.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 200 4MATIC Avantgarde: consumo en ciudad y en ruta",
+  "v": "14,9 y 17,5 km por litro (6,7 y 5,7 L/100 km)",
+  "f": "2023-08-11",
+  "l": "https://www.autoblog.com.uy/2023/08/prueba-mercedes-benz-glc-200-4matic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mercedes-Benz GLC 200 4MATIC Avantgarde EQ Boost."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 300 4MATIC Avantgarde: precio de lista 0 km",
+  "v": "USD 107.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 300 4MATIC Avantgarde: consumo en ciudad y en ruta",
+  "v": "11,2 y 13,9 km por litro (8,9 y 7,2 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,5 y 11,8 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 43 4MATIC: precio de lista 0 km",
+  "v": "USD 157.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 43 4MATIC: consumo en ciudad y en ruta",
+  "v": "8,0 y 10,3 km por litro (12,5 y 9,7 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 6,8 y 8,7 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC Coupé 200 4MATIC Core: precio de lista 0 km",
+  "v": "USD 88.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC Coupé 200 4MATIC Core: consumo en ciudad y en ruta",
+  "v": "14,9 y 17,5 km por litro (6,7 y 5,7 L/100 km)",
+  "f": "2023-08-11",
+  "l": "https://www.autoblog.com.uy/2023/08/prueba-mercedes-benz-glc-200-4matic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mercedes-Benz GLC 200 4MATIC Avantgarde EQ Boost."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC Coupé 200 4MATIC Avantgarde: precio de lista 0 km",
+  "v": "USD 99.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC Coupé 200 4MATIC Avantgarde: consumo en ciudad y en ruta",
+  "v": "14,9 y 17,5 km por litro (6,7 y 5,7 L/100 km)",
+  "f": "2023-08-11",
+  "l": "https://www.autoblog.com.uy/2023/08/prueba-mercedes-benz-glc-200-4matic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mercedes-Benz GLC 200 4MATIC Avantgarde EQ Boost."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC Coupé 300 4MATIC Avantgarde: precio de lista 0 km",
+  "v": "USD 122.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC Coupé 300 4MATIC Avantgarde: consumo en ciudad y en ruta",
+  "v": "11,2 y 13,9 km por litro (8,9 y 7,2 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,5 y 11,8 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 43 Coupé 4MATIC: precio de lista 0 km",
+  "v": "USD 162.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLC 43 Coupé 4MATIC: consumo en ciudad y en ruta",
+  "v": "8,0 y 10,3 km por litro (12,5 y 9,7 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 6,8 y 8,7 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 450 4MATIC: precio de lista 0 km",
+  "v": "USD 174.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 450 4MATIC: consumo en ciudad y en ruta",
+  "v": "8,8 y 10,6 km por litro (11,3 y 9,4 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,5 y 9,0 km por litro para el GLS 450, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 450 Plus 4MATIC: precio de lista 0 km",
+  "v": "USD 204.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 450 Plus 4MATIC: consumo en ciudad y en ruta",
+  "v": "8,8 y 10,6 km por litro (11,3 y 9,4 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,5 y 9,0 km por litro para el GLS 450, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 53 4MATIC+: precio de lista 0 km",
+  "v": "USD 239.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 53 4MATIC+: consumo en ciudad y en ruta",
+  "v": "9,3 y 12,7 km por litro (10,7 y 7,9 L/100 km)",
+  "f": "2024-01-12",
+  "l": "https://www.autoblog.com.uy/2024/01/prueba-mercedes-amg-gle-53-4matic-coupe.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mercedes-AMG GLE 53 4MATIC+ Coupé."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 450 4MATIC AMG Line Coupé: precio de lista 0 km",
+  "v": "USD 179.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 450 4MATIC AMG Line Coupé: consumo en ciudad y en ruta",
+  "v": "8,8 y 10,6 km por litro (11,3 y 9,4 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,5 y 9,0 km por litro para el GLS 450, con el mismo motor. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 53 4MATIC+ Coupé: precio de lista 0 km",
+  "v": "USD 239.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLE 53 4MATIC+ Coupé: consumo en ciudad y en ruta",
+  "v": "9,3 y 12,7 km por litro (10,7 y 7,9 L/100 km)",
+  "f": "2024-01-12",
+  "l": "https://www.autoblog.com.uy/2024/01/prueba-mercedes-amg-gle-53-4matic-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLS 450 4MATIC: precio de lista 0 km",
+  "v": "USD 249.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mercedes-Benz GLS 450 4MATIC: consumo en ciudad y en ruta",
+  "v": "8,8 y 10,6 km por litro (11,3 y 9,4 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,5 y 9,0 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz EQA 250+: precio de lista 0 km",
+  "v": "USD 62.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz EQA 250+: consumo en ciudad y en ruta",
+  "v": "5,8 y 5,3 km por kWh (17,2 y 18,8 kWh/100 km)",
+  "f": "2023-11-24",
+  "l": "https://www.autoblog.com.uy/2023/11/prueba-mercedes-benz-eqa-350-4matic-665.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Mercedes-Benz EQA 350 4MATIC."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz GLC 400 4MATIC Avantgarde: precio de lista 0 km",
+  "v": "USD 102.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz GLC 400 4MATIC Avantgarde: consumo en ciudad y en ruta",
+  "v": "7,8 y 6,2 km por kWh (12,8 y 16 kWh/100 km)",
+  "f": "2026-07-07",
+  "l": "https://www.autoblog.com.uy/5026/06/lanzamiento-mercedes-benz-glc-eq.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (713 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz GLC 400 4MATIC AMG Line: precio de lista 0 km",
+  "v": "USD 121.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz GLC 400 4MATIC AMG Line: consumo en ciudad y en ruta",
+  "v": "7,8 y 6,2 km por kWh (12,8 y 16 kWh/100 km)",
+  "f": "2026-07-07",
+  "l": "https://www.autoblog.com.uy/5026/06/lanzamiento-mercedes-benz-glc-eq.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (713 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz EQE SUV 350+ Electric Art: precio de lista 0 km",
+  "v": "USD 169.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz EQE SUV 350+ Electric Art: consumo en ciudad y en ruta",
+  "v": "6,5 y 5,1 km por kWh (15,5 y 19,5 kWh/100 km)",
+  "f": "2023-07-10",
+  "l": "https://www.autoblog.com.uy/2023/07/lanzamiento-mercedes-benz-eqe-suv.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (565 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz G 580 AMG Line: precio de lista 0 km",
+  "v": "USD 295.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Mercedes-Benz G 580 AMG Line: consumo en ciudad y en ruta",
+  "v": "3,9 y 3,1 km por kWh (25,9 y 32,5 kWh/100 km)",
+  "f": "2024-05-30",
+  "l": "https://www.autoblog.com.uy/2024/05/lanzamiento-mercedes-benz-g-580-con.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (434 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MG4 Deluxe Extended Range 2WD: precio de lista 0 km",
+  "v": "USD 34.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MG4 Deluxe Extended Range 2WD: consumo en ciudad y en ruta",
+  "v": "7,4 y 6,0 km por kWh (13,5 y 16,8 kWh/100 km)",
+  "f": "2024-03-19",
+  "l": "https://www.autoblog.com.uy/2024/03/contacto-mg4-deluxe-2wd-64-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MG4 Deluxe de 64 kWh."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MG Cyberster Deluxe AWD: precio de lista 0 km",
+  "v": "USD 85.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MG Cyberster Deluxe AWD: consumo en ciudad y en ruta",
+  "v": "5,5 y 4,8 km por kWh (18,3 y 20,9 kWh/100 km)",
+  "f": "2026-04-03",
+  "l": "https://www.autoblog.com.uy/2026/02/prueba-mg-cyberster-deluxe-awd-77-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MG ZS Standard 1.5 A/T 2WD: precio de lista 0 km",
+  "v": "USD 20.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MG ZS Standard 1.5 A/T 2WD: consumo en ciudad y en ruta",
+  "v": "11,4 y 16,9 km por litro (8,8 y 5,9 L/100 km)",
+  "f": "2025",
+  "l": "https://www.autocosmos.cl/catalogo/2025/mg/zs/15l-std-aut/179591",
+  "t": "estimado",
+  "d": true,
+  "o": "Es el homologado en Chile (11,3 y 17,0 km por litro). En la calle suele gastar más."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Cooper E Classic: precio de lista 0 km",
+  "v": "USD 42.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Cooper E Classic: consumo en ciudad y en ruta",
+  "v": "8,9 y 7,1 km por kWh (11,2 y 14 kWh/100 km)",
+  "f": "2024-12-20",
+  "l": "https://www.autoblog.com.uy/2024/12/prueba-mini-cooper-e-classic-407-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Cooper SE Favoured: precio de lista 0 km",
+  "v": "USD 50.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Cooper SE Favoured: consumo en ciudad y en ruta",
+  "v": "8,9 y 7,1 km por kWh (11,2 y 14 kWh/100 km)",
+  "f": "2024-12-20",
+  "l": "https://www.autoblog.com.uy/2024/12/prueba-mini-cooper-e-classic-407-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Cooper E Classic."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI John Cooper Works E: precio de lista 0 km",
+  "v": "USD 57.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI John Cooper Works E: consumo en ciudad y en ruta",
+  "v": "8,9 y 7,1 km por kWh (11,2 y 14 kWh/100 km)",
+  "f": "2024-12-20",
+  "l": "https://www.autoblog.com.uy/2024/12/prueba-mini-cooper-e-classic-407-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Cooper E Classic."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C Classic 1.5 T: precio de lista 0 km",
+  "v": "USD 58.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C Classic 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2024-10-11",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-mini-cooper-c-favoured-15-t-dkg.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Cooper C Favoured 1.5 T."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C Favoured 1.5 T: precio de lista 0 km",
+  "v": "USD 63.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C Favoured 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2024-10-11",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-mini-cooper-c-favoured-15-t-dkg.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C John Cooper Works 1.5 T: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C John Cooper Works 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2024-10-11",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-mini-cooper-c-favoured-15-t-dkg.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Cooper C Favoured 1.5 T."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper S Classic 2.0 T: precio de lista 0 km",
+  "v": "USD 65.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper S Classic 2.0 T: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,5 y 14,1 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper S Favoured 2.0 T: precio de lista 0 km",
+  "v": "USD 71.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper S Favoured 2.0 T: consumo en ciudad y en ruta",
+  "v": "13,5 y 16,7 km por litro (7,4 y 6 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,5 y 14,1 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI John Cooper Works 2.0 T: precio de lista 0 km",
+  "v": "USD 79.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI John Cooper Works 2.0 T: consumo en ciudad y en ruta",
+  "v": "12,8 y 16,4 km por litro (7,8 y 6,1 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,8 y 13,9 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C 5 Door Classic 1.5 T: precio de lista 0 km",
+  "v": "USD 60.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C 5 Door Classic 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2024-10-11",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-mini-cooper-c-favoured-15-t-dkg.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Cooper C Favoured 1.5 T."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C 5 Door Favoured 1.5 T: precio de lista 0 km",
+  "v": "USD 66.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C 5 Door Favoured 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2024-10-11",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-mini-cooper-c-favoured-15-t-dkg.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Cooper C Favoured 1.5 T."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C 5 Door John Cooper Works 1.5 T: precio de lista 0 km",
+  "v": "USD 80.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper C 5 Door John Cooper Works 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,7 y 17,5 km por litro (6,8 y 5,7 L/100 km)",
+  "f": "2024-10-11",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-mini-cooper-c-favoured-15-t-dkg.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Cooper C Favoured 1.5 T."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper Cabrio S Classic 2.0 T: precio de lista 0 km",
+  "v": "USD 77.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper Cabrio S Classic 2.0 T: consumo en ciudad y en ruta",
+  "v": "13,2 y 17,2 km por litro (7,6 y 5,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,2 y 14,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper Cabrio S John Cooper Works Trim 2.0 T: precio de lista 0 km",
+  "v": "USD 83.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Cooper Cabrio S John Cooper Works Trim 2.0 T: consumo en ciudad y en ruta",
+  "v": "13,2 y 17,2 km por litro (7,6 y 5,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,2 y 14,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI John Cooper Works Cabrio 2.0 T: precio de lista 0 km",
+  "v": "USD 94.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI John Cooper Works Cabrio 2.0 T: consumo en ciudad y en ruta",
+  "v": "11,9 y 15,2 km por litro (8,4 y 6,6 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,1 y 12,8 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Aceman E Classic: precio de lista 0 km",
+  "v": "USD 39.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Aceman E Classic: consumo en ciudad y en ruta",
+  "v": "7,4 y 6,4 km por kWh (13,5 y 15,6 kWh/100 km)",
+  "f": "2025-01-30",
+  "l": "https://www.autoblog.com.uy/2025/01/prueba-mini-aceman-e-classic-425-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Aceman SE Classic: precio de lista 0 km",
+  "v": "USD 47.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Aceman SE Classic: consumo en ciudad y en ruta",
+  "v": "7,0 y 6,6 km por kWh (14,3 y 15,1 kWh/100 km)",
+  "f": "2026-07-10",
+  "l": "https://www.autoblog.com.uy/2026/07/contacto-mini-aceman-se-favoured-542-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Aceman SE Favoured."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Aceman SE Favoured: precio de lista 0 km",
+  "v": "USD 47.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Aceman SE Favoured: consumo en ciudad y en ruta",
+  "v": "7,0 y 6,6 km por kWh (14,3 y 15,1 kWh/100 km)",
+  "f": "2026-07-10",
+  "l": "https://www.autoblog.com.uy/2026/07/contacto-mini-aceman-se-favoured-542-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI John Cooper Works Aceman E: precio de lista 0 km",
+  "v": "USD 54.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI John Cooper Works Aceman E: consumo en ciudad y en ruta",
+  "v": "7,0 y 6,3 km por kWh (14,3 y 15,8 kWh/100 km)",
+  "f": "2025-11-05",
+  "l": "https://www.autoblog.com.uy/2025/11/contacto-mini-john-cooper-works-aceman.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman C Classic 1.5 T: precio de lista 0 km",
+  "v": "USD 59.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman C Classic 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,1 y 17,9 km por litro (7,1 y 5,6 L/100 km)",
+  "f": "2025-05-22",
+  "l": "https://www.autoblog.com.uy/2025/05/contacto-mini-countryman-c-classic-plus.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Countryman C Classic Plus."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman C Classic Plus 1.5 T: precio de lista 0 km",
+  "v": "USD 63.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman C Classic Plus 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,1 y 17,9 km por litro (7,1 y 5,6 L/100 km)",
+  "f": "2025-05-22",
+  "l": "https://www.autoblog.com.uy/2025/05/contacto-mini-countryman-c-classic-plus.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman C Favoured 1.5 T: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman C Favoured 1.5 T: consumo en ciudad y en ruta",
+  "v": "14,1 y 17,9 km por litro (7,1 y 5,6 L/100 km)",
+  "f": "2025-05-22",
+  "l": "https://www.autoblog.com.uy/2025/05/contacto-mini-countryman-c-classic-plus.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Countryman C Classic Plus."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman S ALL4 Classic Plus 2.0 T: precio de lista 0 km",
+  "v": "USD 84.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman S ALL4 Classic Plus 2.0 T: consumo en ciudad y en ruta",
+  "v": "11,2 y 13,7 km por litro (8,9 y 7,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,5 y 11,6 km por litro para el John Cooper Works Countryman, que es más potente. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman S ALL4 Favoured 2.0 T: precio de lista 0 km",
+  "v": "USD 94.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI Countryman S ALL4 Favoured 2.0 T: consumo en ciudad y en ruta",
+  "v": "11,2 y 13,7 km por litro (8,9 y 7,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,5 y 11,6 km por litro para el John Cooper Works Countryman, que es más potente. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI John Cooper Works Countryman ALL4 Favoured 2.0 T: precio de lista 0 km",
+  "v": "USD 119.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "MINI John Cooper Works Countryman ALL4 Favoured 2.0 T: consumo en ciudad y en ruta",
+  "v": "11,2 y 13,7 km por litro (8,9 y 7,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 9,5 y 11,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Countryman E Classic Plus: precio de lista 0 km",
+  "v": "USD 61.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Countryman E Classic Plus: consumo en ciudad y en ruta",
+  "v": "7,2 y 6,1 km por kWh (13,9 y 16,4 kWh/100 km)",
+  "f": "2024-09-20",
+  "l": "https://www.autoblog.com.uy/2024/09/prueba-mini-countryman-e-favoured-646.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: MINI Countryman E Favoured."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Countryman E Favoured: precio de lista 0 km",
+  "v": "USD 71.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Countryman E Favoured: consumo en ciudad y en ruta",
+  "v": "7,2 y 6,1 km por kWh (13,9 y 16,4 kWh/100 km)",
+  "f": "2024-09-20",
+  "l": "https://www.autoblog.com.uy/2024/09/prueba-mini-countryman-e-favoured-646.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Countryman SE ALL4 Favoured: precio de lista 0 km",
+  "v": "USD 75.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "MINI Countryman SE ALL4 Favoured: consumo en ciudad y en ruta",
+  "v": "6,4 y 5,1 km por kWh (15,7 y 19,6 kWh/100 km)",
+  "f": "2025-08-08",
+  "l": "https://www.autoblog.com.uy/2025/08/contacto-mini-countryman-se-all4.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mitsubishi Eclipse Cross Black Edition 1.5 DIT 2WD CVT: precio de lista 0 km",
+  "v": "USD 36.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mitsubishi Eclipse Cross Black Edition 1.5 DIT 2WD CVT: consumo en ciudad y en ruta",
+  "v": "12,2 y 13,3 km por litro (8,2 y 7,5 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,3 y 11,3 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mitsubishi Outlander 2.5 GDI 4WD GLS Plus CVT: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Mitsubishi Outlander 2.5 GDI 4WD GLS Plus CVT: consumo en ciudad y en ruta",
+  "v": "11,0 y 14,9 km por litro (9,1 y 6,7 L/100 km)",
+  "f": "2023-02-10",
+  "l": "https://www.autoblog.com.uy/2023/02/prueba-mitsubishi-outlander-25-gdi-4wd.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Nevo Q05 Elite: precio de lista 0 km",
+  "v": "USD 28.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Nevo Q05 Elite: consumo en ciudad y en ruta",
+  "v": "7,9 y 6,8 km por kWh (12,6 y 14,8 kWh/100 km)",
+  "f": "2026-12-11",
+  "l": "https://www.autoblog.com.uy/2026/12/prueba-nevo-q05-elite-519-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Versa 1.6 Exclusive CVT: precio de lista 0 km",
+  "v": "USD 30.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Versa 1.6 Exclusive CVT: consumo en ciudad y en ruta",
+  "v": "14,3 y 18,5 km por litro (7 y 5,4 L/100 km)",
+  "f": "2026-11-27",
+  "l": "https://www.autoblog.com.uy/2026/11/prueba-nissan-versa-16-exclusive-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Sentra 2.0 Advance CVT: precio de lista 0 km",
+  "v": "USD 39.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Sentra 2.0 Advance CVT: consumo en ciudad y en ruta",
+  "v": "12,7 y 16,4 km por litro (7,9 y 6,1 L/100 km)",
+  "f": "2026-08-28",
+  "l": "https://www.autoblog.com.uy/2026/08/prueba-nissan-sentra-20-exclusive-cvt.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Nissan Sentra 2.0 SR Platinum."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Sentra 2.0 SR Platinum CVT: precio de lista 0 km",
+  "v": "USD 42.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Sentra 2.0 SR Platinum CVT: consumo en ciudad y en ruta",
+  "v": "12,7 y 16,4 km por litro (7,9 y 6,1 L/100 km)",
+  "f": "2026-08-28",
+  "l": "https://www.autoblog.com.uy/2026/08/prueba-nissan-sentra-20-exclusive-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Magnite 1.0 Turbo Dark Armour CVT: precio de lista 0 km",
+  "v": "USD 26.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Magnite 1.0 Turbo Dark Armour CVT: consumo en ciudad y en ruta",
+  "v": "15,4 y 17,2 km por litro (6,5 y 5,8 L/100 km)",
+  "f": "2026-01-08",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-nissan-magnite-10-turbo.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Nissan Magnite 1.0 Turbo Exclusive."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Magnite 1.0 Turbo Exclusive M/T: precio de lista 0 km",
+  "v": "USD 28.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Magnite 1.0 Turbo Exclusive M/T: consumo en ciudad y en ruta",
+  "v": "15,4 y 17,2 km por litro (6,5 y 5,8 L/100 km)",
+  "f": "2026-01-08",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-nissan-magnite-10-turbo.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Nissan Magnite 1.0 Turbo Exclusive."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Magnite 1.0 Turbo Exclusive CVT: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Magnite 1.0 Turbo Exclusive CVT: consumo en ciudad y en ruta",
+  "v": "15,4 y 17,2 km por litro (6,5 y 5,8 L/100 km)",
+  "f": "2026-01-08",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-nissan-magnite-10-turbo.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Qashqai 1.3 T Exclusive AWD CVT: precio de lista 0 km",
+  "v": "USD 46.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Qashqai 1.3 T Exclusive AWD CVT: consumo en ciudad y en ruta",
+  "v": "13,7 y 16,9 km por litro (7,3 y 5,9 L/100 km)",
+  "f": "2023-10-06",
+  "l": "https://www.autoblog.com.uy/2023/10/prueba-nissan-qashqai-13-t-exclusive.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan X-Trail 1.5 e-Power e-4ORCE Advance: precio de lista 0 km",
+  "v": "USD 49.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan X-Trail 1.5 e-Power e-4ORCE Advance: consumo en ciudad y en ruta",
+  "v": "20,8 y 15,9 km por litro (4,8 y 6,3 L/100 km)",
+  "f": "2023-04-27",
+  "l": "https://www.autoblog.com.uy/2023/04/prueba-nissan-x-trail-15-e-power-e.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan X-Trail 1.5 e-Power e-4ORCE Exclusive: precio de lista 0 km",
+  "v": "USD 54.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan X-Trail 1.5 e-Power e-4ORCE Exclusive: consumo en ciudad y en ruta",
+  "v": "20,8 y 15,9 km por litro (4,8 y 6,3 L/100 km)",
+  "f": "2023-04-27",
+  "l": "https://www.autoblog.com.uy/2023/04/prueba-nissan-x-trail-15-e-power-e.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Nissan X-Trail 1.5 e-Power e-4ORCE Advance."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/S S 4x2 2.5 M/T: precio de lista 0 km",
+  "v": "USD 32.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/S S 4x2 2.5 M/T: consumo en ciudad y en ruta",
+  "v": "9,5 y 12,3 km por litro (10,5 y 8,1 L/100 km)",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 8,6 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/D S 4x2 2.5 M/T: precio de lista 0 km",
+  "v": "USD 34.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/D S 4x2 2.5 M/T: consumo en ciudad y en ruta",
+  "v": "9,5 y 12,3 km por litro (10,5 y 8,1 L/100 km)",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 8,6 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/D SE 4x2 2.5 M/T: precio de lista 0 km",
+  "v": "USD 37.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/D SE 4x2 2.5 M/T: consumo en ciudad y en ruta",
+  "v": "9,5 y 12,3 km por litro (10,5 y 8,1 L/100 km)",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 8,6 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/D XE 4x2 2.5 A/T: precio de lista 0 km",
+  "v": "USD 38.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/D XE 4x2 2.5 A/T: consumo en ciudad y en ruta",
+  "v": "9,0 y 11,6 km por litro (11,1 y 8,6 L/100 km)",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 9,1 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/D PRO-4X 4x4 2.5 A/T: precio de lista 0 km",
+  "v": "USD 44.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Nissan Frontier C/D PRO-4X 4x4 2.5 A/T: consumo en ciudad y en ruta",
+  "v": "9,0 y 11,6 km por litro (11,1 y 8,6 L/100 km)",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 9,1 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Omoda 4 EV Luxury: precio de lista 0 km",
+  "v": "USD 27.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Omoda 4 EV Luxury: consumo en ciudad y en ruta",
+  "v": "7,8 y 6,2 km por kWh (12,8 y 16,1 kWh/100 km)",
+  "f": "2026-12-02",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-omoda-4-ev.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (550 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Omoda 5 SHS Luxury 1.5T DHT: precio de lista 0 km",
+  "v": "USD 27.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Omoda 5 SHS Luxury 1.5T DHT: consumo en ciudad y en ruta",
+  "v": "20,8 y 16,7 km por litro (4,8 y 6 L/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Chery Tiggo 4 CSH, que comparte el sistema híbrido."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Omoda 5 SHS Premium 1.5T DHT: precio de lista 0 km",
+  "v": "USD 31.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Omoda 5 SHS Premium 1.5T DHT: consumo en ciudad y en ruta",
+  "v": "20,8 y 16,7 km por litro (4,8 y 6 L/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Chery Tiggo 4 CSH, que comparte el sistema híbrido."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Omoda E5 Luxury Standard Range: precio de lista 0 km",
+  "v": "USD 27.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Omoda E5 Luxury Standard Range: consumo en ciudad y en ruta",
+  "v": "7,1 y 5,6 km por kWh (14,1 y 17,7 kWh/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el mismo cálculo que en el Omoda E5 Comfort."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Jaecoo 5 EV Luxury: precio de lista 0 km",
+  "v": "USD 30.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Jaecoo 5 EV Luxury: consumo en ciudad y en ruta",
+  "v": "7,5 y 5,9 km por kWh (13,4 y 16,9 kWh/100 km)",
+  "f": "2026-08-05",
+  "l": "https://www.autoblog.com.uy/5027/07/lanzamiento-jaecoo-5-ev-comfort.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (461 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 308 Hybrid 1.2 145 GT e-DCS6: precio de lista 0 km",
+  "v": "USD 39.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 308 Hybrid 1.2 145 GT e-DCS6: consumo en ciudad y en ruta",
+  "v": "18,5 y 19,2 km por litro (5,4 y 5,2 L/100 km)",
+  "f": "2026-05-29",
+  "l": "https://www.autoblog.com.uy/2026/05/contacto-peugeot-308-hybrid-12-145-gt-e.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 2008 Hybrid 1.2 145 GT e-DCS6: precio de lista 0 km",
+  "v": "USD 36.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 2008 Hybrid 1.2 145 GT e-DCS6: consumo en ciudad y en ruta",
+  "v": "21,7 y 19,2 km por litro (4,6 y 5,2 L/100 km)",
+  "f": "2025-06-05",
+  "l": "https://www.autoblog.com.uy/2025/06/prueba-peugeot-308-hybrid-12-145-allure.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Peugeot 308 Hybrid 1.2 145 Allure, con el mismo sistema híbrido."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 3008 Hybrid 1.2 145 Allure e-DCS6: precio de lista 0 km",
+  "v": "USD 43.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 3008 Hybrid 1.2 145 Allure e-DCS6: consumo en ciudad y en ruta",
+  "v": "17,9 y 15,9 km por litro (5,6 y 6,3 L/100 km)",
+  "f": "2025-08-22",
+  "l": "https://www.autoblog.com.uy/2025/08/prueba-peugeot-3008-hybrid-12-145-gt-e.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Peugeot 3008 Hybrid 1.2 145 GT."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 3008 Hybrid 1.2 145 GT e-DCS6: precio de lista 0 km",
+  "v": "USD 48.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 3008 Hybrid 1.2 145 GT e-DCS6: consumo en ciudad y en ruta",
+  "v": "17,9 y 15,9 km por litro (5,6 y 6,3 L/100 km)",
+  "f": "2025-08-22",
+  "l": "https://www.autoblog.com.uy/2025/08/prueba-peugeot-3008-hybrid-12-145-gt-e.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Peugeot E-3008 GT AWD Dual Motor: precio de lista 0 km",
+  "v": "USD 59.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Peugeot E-3008 GT AWD Dual Motor: consumo en ciudad y en ruta",
+  "v": "6,3 y 5,2 km por kWh (15,9 y 19,2 kWh/100 km)",
+  "f": "2026-08-19",
+  "l": "https://www.autoblog.com.uy/2026/08/contacto-peugeot-e-3008-gt-awd-dual.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 5008 Hybrid 1.2 145 GT e-DCS6: precio de lista 0 km",
+  "v": "USD 52.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Peugeot 5008 Hybrid 1.2 145 GT e-DCS6: consumo en ciudad y en ruta",
+  "v": "14,1 y 17,5 km por litro (7,1 y 5,7 L/100 km)",
+  "f": "2026-09-18",
+  "l": "https://www.autoblog.com.uy/2026/09/prueba-peugeot-5008-hybrid-12-145-gt-e.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan: precio de lista 0 km",
+  "v": "USD 183.200",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4: precio de lista 0 km",
+  "v": "USD 191.400",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan Black Edition: precio de lista 0 km",
+  "v": "USD 204.400",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan Black Edition: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4 Black Edition: precio de lista 0 km",
+  "v": "USD 214.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4 Black Edition: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4S: precio de lista 0 km",
+  "v": "USD 214.700",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4S: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4S Black Edition: precio de lista 0 km",
+  "v": "USD 226.700",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4S Black Edition: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan GTS: precio de lista 0 km",
+  "v": "USD 252.300",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan GTS: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan Turbo: precio de lista 0 km",
+  "v": "USD 266.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan Turbo: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4 Cross Turismo: precio de lista 0 km",
+  "v": "USD 202.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4 Cross Turismo: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4S Cross Turismo: precio de lista 0 km",
+  "v": "USD 223.700",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan 4S Cross Turismo: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan Turbo Cross Turismo: precio de lista 0 km",
+  "v": "USD 268.300",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Taycan Turbo Cross Turismo: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,8 km por kWh (16,6 y 17,3 kWh/100 km)",
+  "f": "2026-02-06",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-porsche-taycan-4s-89-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Taycan 4S."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan Electric: precio de lista 0 km",
+  "v": "USD 114.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan Electric: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,6 km por kWh (14,9 y 18 kWh/100 km)",
+  "f": "2026-04-30",
+  "l": "https://www.autoblog.com.uy/2026/04/prueba-porsche-macan-electric-100-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Macan Electric."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan 4 Electric: precio de lista 0 km",
+  "v": "USD 118.400",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan 4 Electric: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,6 km por kWh (14,9 y 18 kWh/100 km)",
+  "f": "2026-04-30",
+  "l": "https://www.autoblog.com.uy/2026/04/prueba-porsche-macan-electric-100-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Macan Electric."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan 4S Electric: precio de lista 0 km",
+  "v": "USD 130.600",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan 4S Electric: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,6 km por kWh (14,9 y 18 kWh/100 km)",
+  "f": "2026-04-30",
+  "l": "https://www.autoblog.com.uy/2026/04/prueba-porsche-macan-electric-100-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Macan Electric."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan GTS Electric: precio de lista 0 km",
+  "v": "USD 147.300",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan GTS Electric: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,6 km por kWh (14,9 y 18 kWh/100 km)",
+  "f": "2026-04-30",
+  "l": "https://www.autoblog.com.uy/2026/04/prueba-porsche-macan-electric-100-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Macan Electric."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan Turbo Electric: precio de lista 0 km",
+  "v": "USD 155.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Macan Turbo Electric: consumo en ciudad y en ruta",
+  "v": "6,7 y 5,6 km por kWh (14,9 y 18 kWh/100 km)",
+  "f": "2026-04-30",
+  "l": "https://www.autoblog.com.uy/2026/04/prueba-porsche-macan-electric-100-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Porsche Macan Electric."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Macan 2.0 turbo PDK: precio de lista 0 km",
+  "v": "USD 145.100",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Macan 2.0 turbo PDK: consumo en ciudad y en ruta",
+  "v": "8,6 y 10,0 km por litro (11,6 y 10 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,3 y 8,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Macan T 2.0 turbo PDK: precio de lista 0 km",
+  "v": "USD 155.300",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Macan T 2.0 turbo PDK: consumo en ciudad y en ruta",
+  "v": "8,6 y 10,0 km por litro (11,6 y 10 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,3 y 8,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Macan S 2.9 V6 bi-turbo PDK: precio de lista 0 km",
+  "v": "USD 210.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Macan S 2.9 V6 bi-turbo PDK: consumo en ciudad y en ruta",
+  "v": "8,3 y 9,9 km por litro (12,1 y 10,1 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,0 y 8,4 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Macan GTS 2.9 V6 bi-turbo PDK: precio de lista 0 km",
+  "v": "USD 237.100",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Macan GTS 2.9 V6 bi-turbo PDK: consumo en ciudad y en ruta",
+  "v": "8,3 y 9,9 km por litro (12,1 y 10,1 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 7,0 y 8,4 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne Electric: precio de lista 0 km",
+  "v": "USD 141.600",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne Electric: consumo en ciudad y en ruta",
+  "v": "6,3 y 5,0 km por kWh (15,8 y 19,9 kWh/100 km)",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (691 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne S Electric: precio de lista 0 km",
+  "v": "USD 155.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne S Electric: consumo en ciudad y en ruta",
+  "v": "6,3 y 5,0 km por kWh (15,8 y 19,9 kWh/100 km)",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (691 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne Turbo Electric: precio de lista 0 km",
+  "v": "USD 204.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne Turbo Electric: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,9 km por kWh (16,3 y 20,6 kWh/100 km)",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (669 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne Coupé Electric: precio de lista 0 km",
+  "v": "USD 143.700",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne Coupé Electric: consumo en ciudad y en ruta",
+  "v": "6,3 y 5,0 km por kWh (15,8 y 19,9 kWh/100 km)",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (691 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne S Coupé Electric: precio de lista 0 km",
+  "v": "USD 160.100",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne S Coupé Electric: consumo en ciudad y en ruta",
+  "v": "6,3 y 5,0 km por kWh (15,8 y 19,9 kWh/100 km)",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (691 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne Turbo Coupé Electric: precio de lista 0 km",
+  "v": "USD 208.100",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Porsche Cayenne Turbo Coupé Electric: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,9 km por kWh (16,3 y 20,6 kWh/100 km)",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (669 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne 3.0 V6 turbo Tiptronic S: precio de lista 0 km",
+  "v": "USD 212.200",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne 3.0 V6 turbo Tiptronic S: consumo en ciudad y en ruta",
+  "v": "8,1 y 10,0 km por litro (12,3 y 10 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 6,9 y 8,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne Black Edition 3.0 V6 turbo Tiptronic S: precio de lista 0 km",
+  "v": "USD 235.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne Black Edition 3.0 V6 turbo Tiptronic S: consumo en ciudad y en ruta",
+  "v": "8,1 y 10,0 km por litro (12,3 y 10 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 6,9 y 8,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne S 4.0 V8 bi-turbo Tiptronic S: precio de lista 0 km",
+  "v": "USD 285.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne S 4.0 V8 bi-turbo Tiptronic S: consumo en ciudad y en ruta",
+  "v": "6,9 y 9,7 km por litro (14,4 y 10,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 5,9 y 8,2 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne Coupé 3.0 V6 turbo Tiptronic S: precio de lista 0 km",
+  "v": "USD 215.600",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne Coupé 3.0 V6 turbo Tiptronic S: consumo en ciudad y en ruta",
+  "v": "8,1 y 10,0 km por litro (12,3 y 10 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 6,9 y 8,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne Coupé Black Edition 3.0 V6 turbo Tiptronic S: precio de lista 0 km",
+  "v": "USD 239.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne Coupé Black Edition 3.0 V6 turbo Tiptronic S: consumo en ciudad y en ruta",
+  "v": "8,1 y 10,0 km por litro (12,3 y 10 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 6,9 y 8,5 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne S Coupé 4.0 bi-turbo Tiptronic S: precio de lista 0 km",
+  "v": "USD 289.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Porsche Cayenne S Coupé 4.0 bi-turbo Tiptronic S: consumo en ciudad y en ruta",
+  "v": "6,9 y 9,7 km por litro (14,4 y 10,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 5,9 y 8,2 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM Rampage Rebel 2.0 GME T4 AT9 4x4: precio de lista 0 km",
+  "v": "USD 48.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM Rampage Rebel 2.0 GME T4 AT9 4x4: consumo en ciudad y en ruta",
+  "v": "10,3 y 13,3 km por litro (9,7 y 7,5 L/100 km)",
+  "f": "2025-03-25",
+  "l": "https://www.autoblog.com.uy/2025/03/contacto-ram-rampage-rebel-20-gme-t4.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM Rampage R/T 2.0 GME T4 AT9 4x4: precio de lista 0 km",
+  "v": "USD 58.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM Rampage R/T 2.0 GME T4 AT9 4x4: consumo en ciudad y en ruta",
+  "v": "10,3 y 13,3 km por litro (9,7 y 7,5 L/100 km)",
+  "f": "2025-03-25",
+  "l": "https://www.autoblog.com.uy/2025/03/contacto-ram-rampage-rebel-20-gme-t4.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: RAM Rampage Rebel."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM 1500 Black Express 3.6 V6 eTorque A/T 4x4: precio de lista 0 km",
+  "v": "USD 76.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM 1500 Black Express 3.6 V6 eTorque A/T 4x4: consumo en ciudad y en ruta",
+  "v": "8,5 y 11,5 km por litro (11,8 y 8,7 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ram/1500",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 19 y 24 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM 1500 Big Horn Black Edition 3.6 V6 eTorque A/T 4x4: precio de lista 0 km",
+  "v": "USD 92.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM 1500 Big Horn Black Edition 3.6 V6 eTorque A/T 4x4: consumo en ciudad y en ruta",
+  "v": "8,5 y 11,5 km por litro (11,8 y 8,7 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ram/1500",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 19 y 24 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM 1500 Laramie 3.0 Hurricane SST SO A/T 4x4: precio de lista 0 km",
+  "v": "USD 114.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM 1500 Laramie 3.0 Hurricane SST SO A/T 4x4: consumo en ciudad y en ruta",
+  "v": "6,7 y 10,1 km por litro (14,9 y 9,9 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ram/1500",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 15 y 21 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM 1500 RHO 3.0 Hurricane SST HO A/T 4x4: precio de lista 0 km",
+  "v": "USD 182.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "RAM 1500 RHO 3.0 Hurricane SST HO A/T 4x4: consumo en ciudad y en ruta",
+  "v": "6,2 y 7,7 km por litro (16 y 13 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/ram/1500",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 14 y 16 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Kardian Iconic (c/cuero) 1.0 TCe 120 EDC: precio de lista 0 km",
+  "v": "USD 29.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Kardian Iconic (c/cuero) 1.0 TCe 120 EDC: consumo en ciudad y en ruta",
+  "v": "16,4 y 19,6 km por litro (6,1 y 5,1 L/100 km)",
+  "f": "2024-08-30",
+  "l": "https://www.autoblog.com.uy/2024/08/prueba-renault-kardian-premiere-edition.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido por Autoblog en la Première Edition (mismo motor y caja)."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Arkana esprit Alpine E-Tech Hybrid 1.3 TCe EDC: precio de lista 0 km",
+  "v": "USD 39.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Arkana esprit Alpine E-Tech Hybrid 1.3 TCe EDC: consumo en ciudad y en ruta",
+  "v": "15,4 y 20,0 km por litro (6,5 y 5 L/100 km)",
+  "f": "2025-06-12",
+  "l": "https://www.autoblog.com.uy/2025/06/contacto-renault-arkana-esprit-alpine-e.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Koleos E-Tech Hybrid 1.5T 3-DHT 2WD: precio de lista 0 km",
+  "v": "USD 51.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Koleos E-Tech Hybrid 1.5T 3-DHT 2WD: consumo en ciudad y en ruta",
+  "v": "21,3 y 19,6 km por litro (4,7 y 5,1 L/100 km)",
+  "f": "2026-02-13",
+  "l": "https://www.autoblog.com.uy/2026/01/prueba-renault-koleos-e-tech-hybrid-15t.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Oroch Cargo Pro 1.6 SCe M/T 2WD: precio de lista 0 km",
+  "v": "USD 20.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Oroch Cargo Pro 1.6 SCe M/T 2WD: consumo en ciudad y en ruta",
+  "v": "14,3 y 16,7 km por litro (7 y 6 L/100 km)",
+  "f": "2022-09-05",
+  "l": "https://www.autoblog.com.uy/2022/09/contacto-doble-renault-oroch-zen-16-sce.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Renault Oroch Zen 1.6."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Oroch Intens Outsider 1.3 TCe CVT 2WD: precio de lista 0 km",
+  "v": "USD 27.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Oroch Intens Outsider 1.3 TCe CVT 2WD: consumo en ciudad y en ruta",
+  "v": "13,3 y 17,5 km por litro (7,5 y 5,7 L/100 km)",
+  "f": "2023-01-05",
+  "l": "https://www.autoblog.com.uy/2023/01/contacto-renault-oroch-intens-outsider.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Oroch Intens Outsider 1.3 TCe M/T 4WD: precio de lista 0 km",
+  "v": "USD 28.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Renault Oroch Intens Outsider 1.3 TCe M/T 4WD: consumo en ciudad y en ruta",
+  "v": "12,8 y 17,2 km por litro (7,8 y 5,8 L/100 km)",
+  "f": "2023-01-05",
+  "l": "https://www.autoblog.com.uy/2023/01/contacto-renault-oroch-intens-outsider.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara RD6 Eco RWD: precio de lista 0 km",
+  "v": "USD 32.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara RD6 Eco RWD: consumo en ciudad y en ruta",
+  "v": "5,6 y 4,5 km por kWh (17,7 y 22,3 kWh/100 km)",
+  "f": "2025-08-21",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-riddara-rd6-eco.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (373 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara RD6 Eco 4WD: precio de lista 0 km",
+  "v": "USD 36.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara RD6 Eco 4WD: consumo en ciudad y en ruta",
+  "v": "5,5 y 4,4 km por kWh (18,1 y 22,8 kWh/100 km)",
+  "f": "2025-08-21",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-riddara-rd6-eco.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (424 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara RD6 Luxury 550 RWD: precio de lista 0 km",
+  "v": "USD 49.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara RD6 Luxury 550 RWD: consumo en ciudad y en ruta",
+  "v": "6,5 y 5,1 km por kWh (15,3 y 19,8 kWh/100 km)",
+  "f": "2024-05-24",
+  "l": "https://www.autoblog.com.uy/2024/05/prueba-riddara-rd6-luxury-550-rwd-86-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara Horizon Pro 4WD: precio de lista 0 km",
+  "v": "USD 47.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara Horizon Pro 4WD: consumo en ciudad y en ruta",
+  "v": "5,5 y 4,4 km por kWh (18,1 y 22,8 kWh/100 km)",
+  "f": "2025-02-26",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-riddara-horizon.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (424 km NEDC), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara Horizon Ultra 4WD: precio de lista 0 km",
+  "v": "USD 52.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Riddara Horizon Ultra 4WD: consumo en ciudad y en ruta",
+  "v": "5,0 y 4,1 km por kWh (20 y 24,1 kWh/100 km)",
+  "f": "2025-06-25",
+  "l": "https://www.autoblog.com.uy/2025/06/contacto-riddara-horizon-ultra-4wd-86.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Seat León Style 1.4 TSI Tiptronic: precio de lista 0 km",
+  "v": "USD 43.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Seat León Style 1.4 TSI Tiptronic: consumo en ciudad y en ruta",
+  "v": "13,3 y 19,6 km por litro (7,5 y 5,1 L/100 km)",
+  "f": "2025-03-14",
+  "l": "https://www.autoblog.com.uy/2025/03/prueba-seat-leon-fr-14-tsi-tiptronic.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Seat León FR 1.4 TSI."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Seat León FR 1.4 TSI Tiptronic: precio de lista 0 km",
+  "v": "USD 49.950",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Seat León FR 1.4 TSI Tiptronic: consumo en ciudad y en ruta",
+  "v": "13,3 y 19,6 km por litro (7,5 y 5,1 L/100 km)",
+  "f": "2025-03-14",
+  "l": "https://www.autoblog.com.uy/2025/03/prueba-seat-leon-fr-14-tsi-tiptronic.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Seat Arona 1.0 TSI Style A/T: precio de lista 0 km",
+  "v": "USD 28.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Seat Arona 1.0 TSI Style A/T: consumo en ciudad y en ruta",
+  "v": "13,9 y 18,2 km por litro (7,2 y 5,5 L/100 km)",
+  "f": "2024-03-04",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-seat-arona-10-tsi-at.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 5,9 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #1 Pure RWD: precio de lista 0 km",
+  "v": "USD 34.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #1 Pure RWD: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,2 km por kWh (16,7 y 19,2 kWh/100 km)",
+  "f": "2025-08-29",
+  "l": "https://www.autoblog.com.uy/2025/08/prueba-doble-smart-1-pure-rwd-49-kwh-y.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #1 Pro+ RWD: precio de lista 0 km",
+  "v": "USD 41.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #1 Pro+ RWD: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,2 km por kWh (16,7 y 19,2 kWh/100 km)",
+  "f": "2025-08-29",
+  "l": "https://www.autoblog.com.uy/2025/08/prueba-doble-smart-1-pure-rwd-49-kwh-y.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: smart #1 Pure RWD y Brabus AWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #1 Brabus AWD: precio de lista 0 km",
+  "v": "USD 60.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #1 Brabus AWD: consumo en ciudad y en ruta",
+  "v": "6,0 y 5,0 km por kWh (16,8 y 20,1 kWh/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido por Autoblog en agosto de 2025."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #3 Pro RWD: precio de lista 0 km",
+  "v": "USD 39.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #3 Pro RWD: consumo en ciudad y en ruta",
+  "v": "6,1 y 5,5 km por kWh (16,3 y 18,1 kWh/100 km)",
+  "f": "2025-10-03",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-doble-smart-3-pro-rwd-y-brabus.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: smart #3 Pro+ RWD y Brabus AWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #3 Pro+ RWD: precio de lista 0 km",
+  "v": "USD 46.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #3 Pro+ RWD: consumo en ciudad y en ruta",
+  "v": "6,1 y 5,5 km por kWh (16,3 y 18,1 kWh/100 km)",
+  "f": "2025-10-03",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-doble-smart-3-pro-rwd-y-brabus.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #3 Brabus AWD: precio de lista 0 km",
+  "v": "USD 63.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #3 Brabus AWD: consumo en ciudad y en ruta",
+  "v": "6,1 y 5,5 km por kWh (16,3 y 18,1 kWh/100 km)",
+  "f": "2025-10-03",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-doble-smart-3-pro-rwd-y-brabus.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: smart #3 Pro+ RWD y Brabus AWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #5 Pro+ RWD: precio de lista 0 km",
+  "v": "USD 59.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #5 Pro+ RWD: consumo en ciudad y en ruta",
+  "v": "6,1 y 4,9 km por kWh (16,4 y 20,6 kWh/100 km)",
+  "f": "2026-09-04",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-smart-5.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (590 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #5 Brabus AWD: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "smart #5 Brabus AWD: consumo en ciudad y en ruta",
+  "v": "5,6 y 4,4 km por kWh (17,9 y 22,5 kWh/100 km)",
+  "f": "2026-09-04",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-smart-5.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (540 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Soueast S07 Luxury 1.5T 230T TCI M/T: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Soueast S07 Luxury 1.5T 230T TCI M/T: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,3 km por litro (9,2 y 7 L/100 km)",
+  "f": "2025-12-03",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-soueast-s07.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,5 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Soueast S07 Luxury 1.5T 230T TCI 6DCT: precio de lista 0 km",
+  "v": "USD 32.490",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Soueast S07 Luxury 1.5T 230T TCI 6DCT: consumo en ciudad y en ruta",
+  "v": "10,9 y 14,3 km por litro (9,2 y 7 L/100 km)",
+  "f": "2025-12-03",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-soueast-s07.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 7,5 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru WRX Sedán 2.4i High EyeSight M/T AWD (HF): precio de lista 0 km",
+  "v": "USD 80.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru WRX Sedán 2.4i High EyeSight M/T AWD (HF): consumo en ciudad y en ruta",
+  "v": "8,5 y 12,5 km por litro (11,8 y 8 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/subaru/wrx",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 19 y 26 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru WRX Sedán 2.4i tS EyeSight M/T AWD (RW): precio de lista 0 km",
+  "v": "USD 86.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru WRX Sedán 2.4i tS EyeSight M/T AWD (RW): consumo en ciudad y en ruta",
+  "v": "8,5 y 12,5 km por litro (11,8 y 8 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/subaru/wrx",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 19 y 26 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru WRX Sedán 2.4i tS EyeSight CVT AWD (QF): precio de lista 0 km",
+  "v": "USD 92.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru WRX Sedán 2.4i tS EyeSight CVT AWD (QF): consumo en ciudad y en ruta",
+  "v": "8,1 y 12,0 km por litro (12,4 y 8,3 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/subaru/wrx",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 18 y 25 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru WRX Wagon 2.4i EyeSight CVT AWD (QF): precio de lista 0 km",
+  "v": "USD 92.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru WRX Wagon 2.4i EyeSight CVT AWD (QF): consumo en ciudad y en ruta",
+  "v": "8,1 y 12,0 km por litro (12,4 y 8,3 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/subaru/wrx",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 18 y 25 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Crosstrek 2.0i-L e-Boxer CVT EyeSight (LB): precio de lista 0 km",
+  "v": "USD 45.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Crosstrek 2.0i-L e-Boxer CVT EyeSight (LB): consumo en ciudad y en ruta",
+  "v": "12,8 y 16,7 km por litro (7,8 y 6 L/100 km)",
+  "f": "2024-04-26",
+  "l": "https://www.autoblog.com.uy/2024/04/prueba-subaru-crosstrek-20i-s-e-boxer.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Subaru Crosstrek 2.0i-S e-Boxer."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Crosstrek 2.0i-S e-Boxer CVT EyeSight (JI): precio de lista 0 km",
+  "v": "USD 53.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Crosstrek 2.0i-S e-Boxer CVT EyeSight (JI): consumo en ciudad y en ruta",
+  "v": "12,8 y 16,7 km por litro (7,8 y 6 L/100 km)",
+  "f": "2024-04-26",
+  "l": "https://www.autoblog.com.uy/2024/04/prueba-subaru-crosstrek-20i-s-e-boxer.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Crosstrek 2.0i-L CVT EyeSight (WI): precio de lista 0 km",
+  "v": "USD 56.000",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Crosstrek 2.0i-L CVT EyeSight (WI): consumo en ciudad y en ruta",
+  "v": "12,8 y 16,7 km por litro (7,8 y 6 L/100 km)",
+  "f": "2024-04-26",
+  "l": "https://www.autoblog.com.uy/2024/04/prueba-subaru-crosstrek-20i-s-e-boxer.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Subaru Crosstrek 2.0i-S e-Boxer, que suma un motor eléctrico chico."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Crosstrek 2.0i-S CVT EyeSight (JI): precio de lista 0 km",
+  "v": "USD 58.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Crosstrek 2.0i-S CVT EyeSight (JI): consumo en ciudad y en ruta",
+  "v": "12,8 y 16,7 km por litro (7,8 y 6 L/100 km)",
+  "f": "2024-04-26",
+  "l": "https://www.autoblog.com.uy/2024/04/prueba-subaru-crosstrek-20i-s-e-boxer.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Subaru Crosstrek 2.0i-S e-Boxer, que suma un motor eléctrico chico."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Forester 2.5i-S ES e-Boxer SHEV CVT: precio de lista 0 km",
+  "v": "USD 66.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Forester 2.5i-S ES e-Boxer SHEV CVT: consumo en ciudad y en ruta",
+  "v": "14,3 y 17,9 km por litro (7 y 5,6 L/100 km)",
+  "f": "2026-08-20",
+  "l": "https://www.autoblog.com.uy/2026/08/prueba-subaru-forester-25i-s-es-e-boxer.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Forester 2.5i-L ES CVT: precio de lista 0 km",
+  "v": "USD 69.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Forester 2.5i-L ES CVT: consumo en ciudad y en ruta",
+  "v": "11,6 y 15,9 km por litro (8,6 y 6,3 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/subaru/forester",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 26 y 33 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Forester 2.5i-S ES CVT: precio de lista 0 km",
+  "v": "USD 73.800",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Subaru Forester 2.5i-S ES CVT: consumo en ciudad y en ruta",
+  "v": "11,6 y 15,9 km por litro (8,6 y 6,3 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/subaru/forester",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 26 y 33 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Swift Sport 1.4 Boosterjet M/T: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Swift Sport 1.4 Boosterjet M/T: consumo en ciudad y en ruta",
+  "v": "13,3 y 20,0 km por litro (7,5 y 5 L/100 km)",
+  "f": "2025",
+  "l": "https://www.autocosmos.cl/catalogo/2025/suzuki/swift-sport/14l/179941",
+  "t": "estimado",
+  "d": true,
+  "o": "Es el homologado en Chile (13,3 y 20,0 km por litro). En la calle suele gastar más."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Swift Sport 1.4 Boosterjet A/T: precio de lista 0 km",
+  "v": "USD 32.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Swift Sport 1.4 Boosterjet A/T: consumo en ciudad y en ruta",
+  "v": "12,8 y 20,8 km por litro (7,8 y 4,8 L/100 km)",
+  "f": "2025",
+  "l": "https://www.autocosmos.cl/catalogo/2025/suzuki/swift-sport/14l-aut/179963",
+  "t": "estimado",
+  "d": true,
+  "o": "Es el homologado en Chile (12,9 y 20,9 km por litro). En la calle suele gastar más."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Jimny 3 Puertas 1.5 GL M/T: precio de lista 0 km",
+  "v": "USD 27.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Jimny 3 Puertas 1.5 GL M/T: consumo en ciudad y en ruta",
+  "v": "11,4 y 12,7 km por litro (8,8 y 7,9 L/100 km)",
+  "f": "2019-02-22",
+  "l": "https://www.autoblog.com.uy/2019/02/prueba-suzuki-jimny-15-glx-at.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Suzuki Jimny 1.5 GLX."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Jimny 3 Puertas 1.5 GLX A/T: precio de lista 0 km",
+  "v": "USD 32.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Jimny 3 Puertas 1.5 GLX A/T: consumo en ciudad y en ruta",
+  "v": "11,4 y 12,7 km por litro (8,8 y 7,9 L/100 km)",
+  "f": "2019-02-22",
+  "l": "https://www.autoblog.com.uy/2019/02/prueba-suzuki-jimny-15-glx-at.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la versión de 2019."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Jimny 5 Puertas 1.5 GL M/T: precio de lista 0 km",
+  "v": "USD 31.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Jimny 5 Puertas 1.5 GL M/T: consumo en ciudad y en ruta",
+  "v": "11,4 y 12,7 km por litro (8,8 y 7,9 L/100 km)",
+  "f": "2019-02-22",
+  "l": "https://www.autoblog.com.uy/2019/02/prueba-suzuki-jimny-15-glx-at.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Suzuki Jimny 1.5 GLX."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Jimny 5 Puertas 1.5 GLX A/T: precio de lista 0 km",
+  "v": "USD 34.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Jimny 5 Puertas 1.5 GLX A/T: consumo en ciudad y en ruta",
+  "v": "11,4 y 12,7 km por litro (8,8 y 7,9 L/100 km)",
+  "f": "2019-02-22",
+  "l": "https://www.autoblog.com.uy/2019/02/prueba-suzuki-jimny-15-glx-at.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Suzuki Jimny 1.5 GLX."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Vitara Across Hybrid 1.5 Dualjet SHVS GLX A/T: precio de lista 0 km",
+  "v": "USD 29.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Suzuki Vitara Across Hybrid 1.5 Dualjet SHVS GLX A/T: consumo en ciudad y en ruta",
+  "v": "16,7 y 20,4 km por litro (6 y 4,9 L/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Suzuki Fronx 1.5, con el mismo motor y caja."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Suzuki e Vitara GLX FWD: precio de lista 0 km",
+  "v": "USD 37.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Suzuki e Vitara GLX FWD: consumo en ciudad y en ruta",
+  "v": "7,2 y 5,7 km por kWh (13,8 y 17,4 kWh/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el mismo cálculo que en la otra e Vitara."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Tesla Model 3 Standard Range RWD: precio de lista 0 km",
+  "v": "USD 34.890",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Tesla Model 3 Standard Range RWD: consumo en ciudad y en ruta",
+  "v": "8,7 y 7,6 km por kWh (11,5 y 13,2 kWh/100 km)",
+  "f": "2026-12",
+  "l": "",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el de la Model 3 Premium Long Range con llantas de 18 pulgadas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Tesla Model 3 Performance AWD: precio de lista 0 km",
+  "v": "USD 54.740",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Tesla Model 3 Performance AWD: consumo en ciudad y en ruta",
+  "v": "6,6 y 6,1 km por kWh (15,2 y 16,5 kWh/100 km)",
+  "f": "2026-11-13",
+  "l": "https://www.autoblog.com.uy/2026/10/prueba-tesla-model-3-performance-awd-85.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Tesla Model Y Premium Standard Range RWD: precio de lista 0 km",
+  "v": "USD 38.740",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Tesla Model Y Premium Standard Range RWD: consumo en ciudad y en ruta",
+  "v": "7,9 y 6,6 km por kWh (12,6 y 15,1 kWh/100 km)",
+  "f": "2026-10-30",
+  "l": "https://www.autoblog.com.uy/2026/10/prueba-tesla-model-y-premium-long-range.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Tesla Model Y Premium Long Range RWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Tesla Model Y Premium Long Range RWD: precio de lista 0 km",
+  "v": "USD 48.240",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Tesla Model Y Premium Long Range RWD: consumo en ciudad y en ruta",
+  "v": "7,9 y 6,6 km por kWh (12,6 y 15,1 kWh/100 km)",
+  "f": "2026-10-30",
+  "l": "https://www.autoblog.com.uy/2026/10/prueba-tesla-model-y-premium-long-range.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota Corolla XEI 2.0 CVT: precio de lista 0 km",
+  "v": "USD 40.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota Corolla XEI 2.0 CVT: consumo en ciudad y en ruta",
+  "v": "13,7 y 17,2 km por litro (7,3 y 5,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,6 y 14,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota Corolla SEG 2.0 CVT: precio de lista 0 km",
+  "v": "USD 44.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota Corolla SEG 2.0 CVT: consumo en ciudad y en ruta",
+  "v": "13,7 y 17,2 km por litro (7,3 y 5,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,6 y 14,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota Corolla GR-Sport 2.0 CVT: precio de lista 0 km",
+  "v": "USD 45.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota Corolla GR-Sport 2.0 CVT: consumo en ciudad y en ruta",
+  "v": "13,7 y 17,2 km por litro (7,3 y 5,8 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,6 y 14,6 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota GR Yaris 1.6 Turbo GR-Four M/T: precio de lista 0 km",
+  "v": "USD 72.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota GR Yaris 1.6 Turbo GR-Four M/T: consumo en ciudad y en ruta",
+  "v": "12,5 y 13,9 km por litro (8 y 7,2 L/100 km)",
+  "f": "2021-08-27",
+  "l": "https://www.autoblog.com.uy/2021/08/prueba-toyota-gr-yaris-16-turbo-gr-four.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Toyota GR Yaris 1.6 Turbo GR-Four."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota GR Yaris 1.6 Turbo GR-Four A/T: precio de lista 0 km",
+  "v": "USD 74.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota GR Yaris 1.6 Turbo GR-Four A/T: consumo en ciudad y en ruta",
+  "v": "12,5 y 13,9 km por litro (8 y 7,2 L/100 km)",
+  "f": "2021-08-27",
+  "l": "https://www.autoblog.com.uy/2021/08/prueba-toyota-gr-yaris-16-turbo-gr-four.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Toyota GR Yaris 1.6 Turbo GR-Four."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota Corolla Cross SEG 2.0 CVT: precio de lista 0 km",
+  "v": "USD 48.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota Corolla Cross SEG 2.0 CVT: consumo en ciudad y en ruta",
+  "v": "13,5 y 15,4 km por litro (7,4 y 6,5 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 11,5 y 13,1 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Toyota bZ4X Limited AWD-i: precio de lista 0 km",
+  "v": "USD 52.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Toyota bZ4X Limited AWD-i: consumo en ciudad y en ruta",
+  "v": "9,3 y 6,1 km por kWh (10,8 y 16,4 kWh/100 km)",
+  "f": "2026-06-25",
+  "l": "https://www.autoblog.com.uy/2026/06/prueba-toyota-bz4x-limited-2wd-7311-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Toyota bZ4X Limited 2WD."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota RAV4 Hybrid Adventure 2.5 e-CVT E-Four AWD: precio de lista 0 km",
+  "v": "USD 66.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota RAV4 Hybrid Adventure 2.5 e-CVT E-Four AWD: consumo en ciudad y en ruta",
+  "v": "23,3 y 19,2 km por litro (4,3 y 5,2 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/toyota/rav4",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 43 y 37 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota RAV4 Hybrid Limited 2.5 e-CVT 2WD: precio de lista 0 km",
+  "v": "USD 68.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota RAV4 Hybrid Limited 2.5 e-CVT 2WD: consumo en ciudad y en ruta",
+  "v": "25,6 y 20,8 km por litro (3,9 y 4,8 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/toyota/rav4",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 47 y 40 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota RAV4 Hybrid Limited 2.5 e-CVT E-Four AWD: precio de lista 0 km",
+  "v": "USD 71.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Toyota RAV4 Hybrid Limited 2.5 e-CVT E-Four AWD: consumo en ciudad y en ruta",
+  "v": "23,3 y 19,2 km por litro (4,3 y 5,2 L/100 km)",
+  "f": "2026-12",
+  "l": "https://www.carwhere.com/mpg/toyota/rav4",
+  "t": "estimado",
+  "d": true,
+  "o": "La medición oficial de Estados Unidos (EPA) da 43 y 37 millas por galón. La ajustamos por lo que difiere de las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Polo Track 1.6 MSI: precio de lista 0 km",
+  "v": "USD 19.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Polo Track 1.6 MSI: consumo en ciudad y en ruta",
+  "v": "13,9 y 17,5 km por litro (7,2 y 5,7 L/100 km)",
+  "f": "2024-10-17",
+  "l": "https://www.autoblog.com.uy/2024/10/contacto-volkswagen-polo-track-16-msi.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Virtus Exclusive 250 TSI 1.4 Automatic: precio de lista 0 km",
+  "v": "USD 35.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Virtus Exclusive 250 TSI 1.4 Automatic: consumo en ciudad y en ruta",
+  "v": "14,5 y 16,1 km por litro (6,9 y 6,2 L/100 km)",
+  "f": "2023-12-15",
+  "l": "https://www.autoblog.com.uy/2023/12/contacto-volkswagen-virtus-exclusive.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Vento Highline 250 TSI 1.4 A/T: precio de lista 0 km",
+  "v": "USD 49.790",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Vento Highline 250 TSI 1.4 A/T: consumo en ciudad y en ruta",
+  "v": "15,2 y 19,6 km por litro (6,6 y 5,1 L/100 km)",
+  "f": "2024-12-31",
+  "l": "https://www.autoblog.com.uy/2024/12/lanzamiento-volkswagen-vento-my2025.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 5,4 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Vento GLI 350 TSI 2.0 DSG: precio de lista 0 km",
+  "v": "USD 54.390",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Vento GLI 350 TSI 2.0 DSG: consumo en ciudad y en ruta",
+  "v": "12,2 y 15,9 km por litro (8,2 y 6,3 L/100 km)",
+  "f": "2026-02-27",
+  "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
+  "t": "estimado",
+  "d": true,
+  "o": "INMETRO, de Brasil, da 10,3 y 13,4 km por litro. Lo ajustamos por lo que mide de más frente a las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Nivus Outfit 200 TSI 1.0 A/T: precio de lista 0 km",
+  "v": "USD 33.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Nivus Outfit 200 TSI 1.0 A/T: consumo en ciudad y en ruta",
+  "v": "13,9 y 18,2 km por litro (7,2 y 5,5 L/100 km)",
+  "f": "2025-04-28",
+  "l": "https://www.autoblog.com.uy/2025/04/contacto-volkswagen-nivus-comfortline.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Volkswagen Nivus Comfortline 200 TSI."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Nivus GTS 250 TSI 1.4 A/T: precio de lista 0 km",
+  "v": "USD 35.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Nivus GTS 250 TSI 1.4 A/T: consumo en ciudad y en ruta",
+  "v": "13,0 y 18,9 km por litro (7,7 y 5,3 L/100 km)",
+  "f": "2026-08-05",
+  "l": "https://www.autoblog.com.uy/2026/08/contacto-volkswagen-nivus-gts-250-tsi.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen T-Cross Extreme 200 TSI 1.0 A/T: precio de lista 0 km",
+  "v": "USD 37.500",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen T-Cross Extreme 200 TSI 1.0 A/T: consumo en ciudad y en ruta",
+  "v": "14,3 y 18,2 km por litro (7 y 5,5 L/100 km)",
+  "f": "2020-12-18",
+  "l": "https://www.autoblog.com.uy/2020/12/prueba-volkswagen-nivus-highline-200.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Volkswagen Nivus Highline 200 TSI 1.0 Automatic, con el mismo motor."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic: precio de lista 0 km",
+  "v": "USD 45.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic: consumo en ciudad y en ruta",
+  "v": "13,3 y 16,9 km por litro (7,5 y 5,9 L/100 km)",
+  "f": "2025-10-10",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-volkswagen-tiguan-r-line-250-tsi.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Volkswagen Tiguan R-Line 250 TSI 1.4 Automatic."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic (c/techo solar): precio de lista 0 km",
+  "v": "USD 48.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic (c/techo solar): consumo en ciudad y en ruta",
+  "v": "13,3 y 16,9 km por litro (7,5 y 5,9 L/100 km)",
+  "f": "2025-10-10",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-volkswagen-tiguan-r-line-250-tsi.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Volkswagen Tiguan R-Line 250 TSI 1.4 Automatic."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Tiguan R-Line 250 TSI 1.4 Automatic: precio de lista 0 km",
+  "v": "USD 52.790",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Tiguan R-Line 250 TSI 1.4 Automatic: consumo en ciudad y en ruta",
+  "v": "13,3 y 16,9 km por litro (7,5 y 5,9 L/100 km)",
+  "f": "2025-10-10",
+  "l": "https://www.autoblog.com.uy/2025/10/prueba-volkswagen-tiguan-r-line-250-tsi.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Saveiro Cabina Doble Extreme 1.6: precio de lista 0 km",
+  "v": "USD 20.690",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Saveiro Cabina Doble Extreme 1.6: consumo en ciudad y en ruta",
+  "v": "11,2 y 16,1 km por litro (8,9 y 6,2 L/100 km)",
+  "f": "2024-10-25",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-volkswagen-saveiro-cabina-doble.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la Cabina Doble de 2024."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Saveiro Cabina Doble Extreme Plus 1.6: precio de lista 0 km",
+  "v": "USD 21.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volkswagen Saveiro Cabina Doble Extreme Plus 1.6: consumo en ciudad y en ruta",
+  "v": "11,2 y 16,1 km por litro (8,9 y 6,2 L/100 km)",
+  "f": "2024-10-25",
+  "l": "https://www.autoblog.com.uy/2024/10/prueba-volkswagen-saveiro-cabina-doble.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la Cabina Doble de 2024."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo EX30 Core Single Engine Extended Range (E60) RWD: precio de lista 0 km",
+  "v": "USD 39.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo EX30 Core Single Engine Extended Range (E60) RWD: consumo en ciudad y en ruta",
+  "v": "7,1 y 5,3 km por kWh (14,1 y 18,7 kWh/100 km)",
+  "f": "2024-07-26",
+  "l": "https://www.autoblog.com.uy/2024/07/prueba-volvo-ex30-plus-single-engine.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Volvo EX30 Plus Single Engine Extended Range RWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo EX30 Ultra Single Engine Extended Range (E60) RWD: precio de lista 0 km",
+  "v": "USD 54.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo EX30 Ultra Single Engine Extended Range (E60) RWD: consumo en ciudad y en ruta",
+  "v": "7,1 y 5,3 km por kWh (14,1 y 18,7 kWh/100 km)",
+  "f": "2024-07-26",
+  "l": "https://www.autoblog.com.uy/2024/07/prueba-volvo-ex30-plus-single-engine.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Volvo EX30 Plus Single Engine Extended Range RWD."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volvo XC40 B4 Plus Dark 2.0T 8AT: precio de lista 0 km",
+  "v": "USD 64.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volvo XC40 B4 Plus Dark 2.0T 8AT: consumo en ciudad y en ruta",
+  "v": "12,3 y 16,1 km por litro (8,1 y 6,2 L/100 km)",
+  "f": "2026-11-12",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-volvo-xc40-b4.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 6,6 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volvo XC40 B4 Ultra Dark 2.0T 8AT: precio de lista 0 km",
+  "v": "USD 69.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos a nafta e híbridos",
+  "n": "Volvo XC40 B4 Ultra Dark 2.0T 8AT: consumo en ciudad y en ruta",
+  "v": "12,3 y 16,1 km por litro (8,1 y 6,2 L/100 km)",
+  "f": "2026-11-12",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-volvo-xc40-b4.html",
+  "t": "estimado",
+  "d": true,
+  "o": "La marca declara 6,6 L cada 100 km de promedio. Lo repartimos entre ciudad y ruta como dan las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo XC40 Recharge P6 RWD: precio de lista 0 km",
+  "v": "USD 59.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo XC40 Recharge P6 RWD: consumo en ciudad y en ruta",
+  "v": "6,6 y 5,2 km por kWh (15,2 y 19,2 kWh/100 km)",
+  "f": "2023-07-25",
+  "l": "https://www.autoblog.com.uy/2023/07/lanzamiento-volvo-xc40-recharge-p6-rwd.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (438 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo XC40 Recharge P8 AWD: precio de lista 0 km",
+  "v": "USD 69.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo XC40 Recharge P8 AWD: consumo en ciudad y en ruta",
+  "v": "5,3 y 4,3 km por kWh (18,9 y 23,2 kWh/100 km)",
+  "f": "2023-01-13",
+  "l": "https://www.autoblog.com.uy/2023/01/prueba-volvo-c40-recharge-twin-awd-78.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Usamos el del Volvo C40 Recharge Twin AWD, que comparte todo lo mecánico."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo C40 Recharge P6 RWD: precio de lista 0 km",
+  "v": "USD 64.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo C40 Recharge P6 RWD: consumo en ciudad y en ruta",
+  "v": "7,5 y 4,8 km por kWh (13,4 y 20,9 kWh/100 km)",
+  "f": "2023-08-01",
+  "l": "https://www.autoblog.com.uy/2023/08/contacto-volvo-c40-recharge-p6-rwd-69.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo C40 Recharge Twin Ultimate AWD: precio de lista 0 km",
+  "v": "USD 74.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo C40 Recharge Twin Ultimate AWD: consumo en ciudad y en ruta",
+  "v": "5,3 y 4,3 km por kWh (18,9 y 23,2 kWh/100 km)",
+  "f": "2023-01-13",
+  "l": "https://www.autoblog.com.uy/2023/01/prueba-volvo-c40-recharge-twin-awd-78.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Volvo C40 Recharge Twin AWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo EX90 Plus Twin Motor AWD: precio de lista 0 km",
+  "v": "USD 144.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo EX90 Plus Twin Motor AWD: consumo en ciudad y en ruta",
+  "v": "5,3 y 4,2 km por kWh (18,8 y 23,7 kWh/100 km)",
+  "f": "2025-07-17",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volvo-ex90.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (570 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo EX90 Ultra Twin Motor Performance AWD: precio de lista 0 km",
+  "v": "USD 164.900",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Volvo EX90 Ultra Twin Motor Performance AWD: consumo en ciudad y en ruta",
+  "v": "5,3 y 4,2 km por kWh (18,8 y 23,7 kWh/100 km)",
+  "f": "2025-07-17",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volvo-ex90.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (570 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Xpeng G6 Air RWD: precio de lista 0 km",
+  "v": "USD 43.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Xpeng G6 Air RWD: consumo en ciudad y en ruta",
+  "v": "7,5 y 5,5 km por kWh (13,3 y 18,3 kWh/100 km)",
+  "f": "2026-11-20",
+  "l": "https://www.autoblog.com.uy/2026/11/prueba-xpeng-g6-performance-awd-8023-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Xpeng G6 Performance AWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Xpeng G6 Performance AWD: precio de lista 0 km",
+  "v": "USD 54.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Xpeng G6 Performance AWD: consumo en ciudad y en ruta",
+  "v": "7,5 y 5,5 km por kWh (13,3 y 18,3 kWh/100 km)",
+  "f": "2026-11-20",
+  "l": "https://www.autoblog.com.uy/2026/11/prueba-xpeng-g6-performance-awd-8023-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Xpeng G9 Performance AWD: precio de lista 0 km",
+  "v": "USD 71.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Xpeng G9 Performance AWD: consumo en ciudad y en ruta",
+  "v": "7,0 y 5,1 km por kWh (14,3 y 19,8 kWh/100 km)",
+  "f": "2026-12-04",
+  "l": "https://www.autoblog.com.uy/2026/12/prueba-xpeng-g9-performance-awd-98-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido por Autoblog."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr X Premium RWD: precio de lista 0 km",
+  "v": "USD 42.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr X Premium RWD: consumo en ciudad y en ruta",
+  "v": "6,3 y 5,2 km por kWh (15,8 y 19,4 kWh/100 km)",
+  "f": "2024-12-06",
+  "l": "https://www.autoblog.com.uy/2024/12/prueba-zeekr-x-flagship-awd-6905-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Zeekr X Flagship AWD."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr X Flagship AWD: precio de lista 0 km",
+  "v": "USD 49.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr X Flagship AWD: consumo en ciudad y en ruta",
+  "v": "6,3 y 5,2 km por kWh (15,8 y 19,4 kWh/100 km)",
+  "f": "2024-12-06",
+  "l": "https://www.autoblog.com.uy/2024/12/prueba-zeekr-x-flagship-awd-6905-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": "Medido en la versión de 2024."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr 7X Core RWD: precio de lista 0 km",
+  "v": "USD 57.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr 7X Core RWD: consumo en ciudad y en ruta",
+  "v": "6,6 y 5,3 km por kWh (15,1 y 19 kWh/100 km)",
+  "f": "2025-09-15",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-zeekr-7x.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (480 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr 7X Privilege AWD: precio de lista 0 km",
+  "v": "USD 69.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr 7X Privilege AWD: consumo en ciudad y en ruta",
+  "v": "5,6 y 4,5 km por kWh (17,8 y 22,4 kWh/100 km)",
+  "f": "2025-09-15",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-zeekr-7x.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Calculado con la autonomía publicada (543 km WLTP), ajustada a lo que miden las pruebas uruguayas."
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr 001 Flagship AWD: precio de lista 0 km",
+  "v": "USD 79.990",
+  "f": "2026-12",
+  "l": "https://www.autoblog.com.uy/p/precios-0km.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Más autos eléctricos",
+  "n": "Zeekr 001 Flagship AWD: consumo en ciudad y en ruta",
+  "v": "5,8 y 5,0 km por kWh (17,3 y 20,2 kWh/100 km)",
+  "f": "2025-01-09",
+  "l": "https://www.autoblog.com.uy/2025/01/prueba-zeekr-001-long-range-rwd-100-kwh.html",
+  "t": "estimado",
+  "d": true,
+  "o": "Medido en otra versión: Zeekr 001 Long Range RWD."
  },
  {
   "g": "Autos usados",
@@ -14676,6 +36408,26 @@ const FUENTES = [
   "t": "estimado",
   "d": true,
   "o": "Supuesto nuestro. Varios bancos financian hasta el 100%."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Avantier EX Full: autonomía que declara la marca",
+  "v": "180 km CLTC",
+  "f": "2026-05-13",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-avantier-ex.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Avantier EX Extra-Full: autonomía que declara la marca",
+  "v": "180 km CLTC",
+  "f": "2026-05-13",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-avantier-ex.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
  },
  {
   "g": "Equipamiento",
@@ -15319,6 +37071,16 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Arcfox T1 Extra Full: equipamiento y baúl",
+  "v": "6 airbags, baúl de 459 litros",
+  "f": "2026-05-26",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-arcfox-t1.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "BYD New E2 X GS: equipamiento y baúl",
   "v": "6 airbags, baúl de 250 a 345 litros",
   "f": "2026-05-19",
@@ -15359,6 +37121,46 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "MG4 Deluxe Extended Range 2WD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 363 litros",
+  "f": "2025-11-03",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-mg4-deluxe-extended-range.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "MG4 Deluxe Extended Range 2WD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI John Cooper Works E: equipamiento y baúl",
+  "v": "6 airbags, baúl de 210 litros",
+  "f": "2025-07-31",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-mini-john-cooper-works-e-j01.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MINI John Cooper Works E: autonomía que declara la marca",
+  "v": "371 km WLTP",
+  "f": "2025-07-31",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-mini-john-cooper-works-e-j01.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "GAC Aion ES: equipamiento y baúl",
   "v": "2 airbags, baúl de 450 litros",
   "f": "2024-11-13",
@@ -15373,6 +37175,106 @@ const FUENTES = [
   "v": "442 km NEDC",
   "f": "2024-11-13",
   "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-aion-es.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BAIC EU5: equipamiento y baúl",
+  "v": "6 airbags, baúl de 430 litros",
+  "f": "2026-03-17",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-baic-eu5-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BAIC EU5: autonomía que declara la marca",
+  "v": "381 km NEDC",
+  "f": "2026-03-17",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-baic-eu5-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Tesla Model 3 Standard Range RWD: equipamiento y baúl",
+  "v": "9 airbags, baúl de 594 litros",
+  "f": "2026-10-19",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-tesla-model-3-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Tesla Model 3 Standard Range RWD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/tesla/model+3/1110/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Forthing S7 Luxury: equipamiento y baúl",
+  "v": "2 airbags, baúl de 512 litros",
+  "f": "2025-06-27",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-s7.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Forthing S7 Luxury: autonomía que declara la marca",
+  "v": "540 km CLTC",
+  "f": "2025-06-27",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-s7.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Forthing S7 Exclusive: equipamiento y baúl",
+  "v": "6 airbags, baúl de 512 litros",
+  "f": "2025-06-27",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-s7.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Forthing S7 Exclusive: autonomía que declara la marca",
+  "v": "540 km CLTC",
+  "f": "2025-06-27",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-s7.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Arcfox αS5 Air: equipamiento y baúl",
+  "v": "6 airbags, baúl de 560 litros",
+  "f": "2026-06-15",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-arcfox-s5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Arcfox αS5 Air: autonomía que declara la marca",
+  "v": "560 km NEDC",
+  "f": "2026-06-15",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-arcfox-s5.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -15403,6 +37305,166 @@ const FUENTES = [
   "v": "750 km WLTP",
   "f": "2026-10-19",
   "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-tesla-model-3-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Tesla Model 3 Performance AWD: equipamiento y baúl",
+  "v": "9 airbags, baúl de 594 litros",
+  "f": "2026-10-19",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-tesla-model-3-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Tesla Model 3 Performance AWD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/tesla/model+3/1110/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Seal EV520 AWD: equipamiento y baúl",
+  "v": "8 airbags, baúl de 402 litros",
+  "f": "2023-06-12",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-byd-seal.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Han EV700 GS FWD: equipamiento y baúl",
+  "v": "8 airbags, baúl de 455 litros",
+  "f": "2023-04-05",
+  "l": "https://www.autoblog.com.uy/2023/04/lanzamiento-byd-han-ev-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BYD Han EV700 GS FWD: autonomía que declara la marca",
+  "v": "705 km NEDC",
+  "f": "2023-04-05",
+  "l": "https://www.autoblog.com.uy/2023/04/lanzamiento-byd-han-ev-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BYD Han EV600 GS AWD: equipamiento y baúl",
+  "v": "8 airbags, baúl de 410 litros",
+  "f": "2023-04-05",
+  "l": "https://www.autoblog.com.uy/2023/04/lanzamiento-byd-han-ev-my2023.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Zeekr 001 Flagship AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 539 litros",
+  "f": "2024-07-08",
+  "l": "https://www.autoblog.com.uy/2024/07/lanzamiento-zeekr-001.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Mercedes-Benz CLA 250+ AMG Line: autonomía que declara la marca",
+  "v": "790 km WLTP",
+  "f": "2026-10-07",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mercedes-benz-cla-con.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW i4 Gran Coupé eDrive40 M Sport Pro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 470 litros",
+  "f": "2025-06-17",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-bmw-i4-gran-coupe-lci.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW i4 Gran Coupé eDrive40 M Sport Pro: autonomía que declara la marca",
+  "v": "490 km WLTP",
+  "f": "2025-06-17",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-bmw-i4-gran-coupe-lci.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz EQE 350+ Electric Art: equipamiento y baúl",
+  "v": "7 airbags, baúl de 430 litros",
+  "f": "2023-06-20",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-mercedes-benz-eqe.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Mercedes-Benz EQE 350+ Electric Art: autonomía que declara la marca",
+  "v": "567 km WLTP",
+  "f": "2023-06-20",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-mercedes-benz-eqe.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz EQS 450+ Electric Art: equipamiento y baúl",
+  "v": "8 airbags, baúl de 610 litros",
+  "f": "2023-10-03",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-mercedes-benz-eqs.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Mercedes-Benz EQS 450+ Electric Art: autonomía que declara la marca",
+  "v": "783 km WLTP",
+  "f": "2023-10-03",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-mercedes-benz-eqs.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW i7 M70 xDrive: equipamiento y baúl",
+  "v": "9 airbags, baúl de 500 litros",
+  "f": "2026-12-17",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-bmw-i7-lci-neue-klasse.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW i7 M70 xDrive: autonomía que declara la marca",
+  "v": "601 km WLTP",
+  "f": "2026-12-17",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-bmw-i7-lci-neue-klasse.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -15549,6 +37611,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Omoda 4 EV Luxury: equipamiento y baúl",
+  "v": "6 airbags, baúl de 480 litros",
+  "f": "2026-12-02",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-omoda-4-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Omoda 4 EV Luxury: autonomía que declara la marca",
+  "v": "550 km NEDC",
+  "f": "2026-12-02",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-omoda-4-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Dongfeng Vigo E2+: equipamiento y baúl",
   "v": "6 airbags, baúl de 500 litros",
   "f": "2026-08-03",
@@ -15569,6 +37651,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Nevo Q05 Elite: equipamiento y baúl",
+  "v": "6 airbags, baúl de 540 litros",
+  "f": "2026-09-18",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-changan-nevo-q05.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nevo Q05 Elite: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/changan+nevo/q05/1261/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Fiat 600e: equipamiento y baúl",
   "v": "6 airbags, baúl de 360 litros",
   "f": "2026-01-26",
@@ -15583,6 +37685,16 @@ const FUENTES = [
   "v": "462 km NEDC, 420 km WLTP",
   "f": "2026-01-26",
   "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-fiat-600e.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "smart #1 Pure RWD: equipamiento y baúl",
+  "v": "8 airbags, baúl de 323 litros",
+  "f": "2025-06-06",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-smart-1.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -15613,6 +37725,166 @@ const FUENTES = [
   "v": "400 km WLTP",
   "f": "2025-05-19",
   "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-jeep-avenger.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volvo EX30 Core Single Engine Extended Range (E60) RWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 400 litros",
+  "f": "2024-11-18",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-volvo-ex30-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Volvo EX30 Core Single Engine Extended Range (E60) RWD: autonomía que declara la marca",
+  "v": "476 km WLTP",
+  "f": "2024-11-18",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-volvo-ex30-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Aceman E Classic: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2025-08-28",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-mini-aceman-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "smart #1 Pro+ RWD: equipamiento y baúl",
+  "v": "8 airbags, baúl de 323 litros",
+  "f": "2025-06-06",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-smart-1.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Zeekr X Premium RWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 404 litros",
+  "f": "2026-11-03",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-zeekr-x-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Aceman SE Classic: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2026-12-23",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-mini-aceman-se-classic-542.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MINI Aceman SE Classic: autonomía que declara la marca",
+  "v": "406 km WLTP",
+  "f": "2026-12-23",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-mini-aceman-se-classic-542.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Aceman SE Favoured: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2025-08-28",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-mini-aceman-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "MINI Aceman SE Favoured: autonomía que declara la marca",
+  "v": "406 km WLTP",
+  "f": "2025-08-28",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-mini-aceman-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Zeekr X Flagship AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 404 litros",
+  "f": "2026-11-03",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-zeekr-x-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volvo EX30 Ultra Single Engine Extended Range (E60) RWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 400 litros",
+  "f": "2024-11-18",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-volvo-ex30-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Volvo EX30 Ultra Single Engine Extended Range (E60) RWD: autonomía que declara la marca",
+  "v": "476 km WLTP",
+  "f": "2024-11-18",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-volvo-ex30-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI John Cooper Works Aceman E: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2025-08-07",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-mini-john-cooper-works.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "smart #1 Brabus AWD: equipamiento y baúl",
+  "v": "8 airbags, baúl de 313 litros",
+  "f": "2025-06-06",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-smart-1.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz EQA 250+: equipamiento y baúl",
+  "v": "7 airbags, baúl de 340 litros",
+  "f": "2026-02-27",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-mercedes-benz-eqa-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Mercedes-Benz EQA 250+: autonomía que declara la marca",
+  "v": "558 km WLTP",
+  "f": "2026-02-27",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-mercedes-benz-eqa-facelift.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -15909,6 +38181,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Omoda E5 Luxury Standard Range: equipamiento y baúl",
+  "v": "7 airbags, baúl de 370 litros",
+  "f": "2026-06-03",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Omoda E5 Luxury Standard Range: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.euroncap.com/press-media/final-year-release-with-14-cars-reflects-2022-as-new-protocol-upgrades-are-just-around-the-corner/",
+  "t": "mercado",
+  "d": false,
+  "o": "Es el resultado del Omoda 5."
+ },
+ {
+  "g": "Equipamiento",
   "n": "GAC Aion V Plus: equipamiento y baúl",
   "v": "7 airbags, baúl de 427 litros",
   "f": "2026-06-16",
@@ -16083,6 +38375,36 @@ const FUENTES = [
   "v": "505 km NEDC, 450 km WLTP",
   "f": "2026-06-03",
   "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jaecoo 5 EV Luxury: equipamiento y baúl",
+  "v": "6 airbags, baúl de 480 litros",
+  "f": "2025-10-01",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-jaecoo-5-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Jaecoo 5 EV Luxury: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/jaecoo/5/1279/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Jaecoo 5 EV Luxury: autonomía que declara la marca",
+  "v": "461 km NEDC",
+  "f": "2025-10-01",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-jaecoo-5-ev.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -16289,6 +38611,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Deepal S5 BEV: equipamiento y baúl",
+  "v": "6 airbags, baúl de 462 litros",
+  "f": "2025-08-04",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-deepal-s5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Deepal S5 BEV: autonomía que declara la marca",
+  "v": "458 km NEDC",
+  "f": "2025-08-04",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-deepal-s5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Geely EX5 Max: equipamiento y baúl",
   "v": "6 airbags, baúl de 461 litros",
   "f": "2025-06-02",
@@ -16379,6 +38721,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "iCAUR V23 4WD: equipamiento y baúl",
+  "v": "4 airbags, baúl de 234 litros",
+  "f": "2026-11-25",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-icaur-v23.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "iCAUR V23 4WD: autonomía que declara la marca",
+  "v": "430 km NEDC",
+  "f": "2026-11-25",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-icaur-v23.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "BYD Sealion Blue EV: equipamiento y baúl",
   "v": "9 airbags, baúl de 520 litros",
   "f": "2026-09-22",
@@ -16413,6 +38775,56 @@ const FUENTES = [
   "v": "450 km WLTP",
   "f": "2026-10-16",
   "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-elexio.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GAC Hyptec HT RWD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 670 litros",
+  "f": "2025-09-16",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-gac-hyptec-ht.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Lynk & Co 02 Halo EV: equipamiento y baúl",
+  "v": "7 airbags, baúl de 410 litros",
+  "f": "2025-04-22",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-lynk-co-02.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Lynk & Co 02 Halo EV: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/lynk-&-co/02/1166/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki e Vitara GLX FWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 310 litros",
+  "f": "2026-12-03",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-e-vitara.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Suzuki e Vitara GLX FWD: Euro NCAP",
+  "v": "4 de 5",
+  "f": "2025",
+  "l": "https://www.euroncap.com/assessments/suzuki/e+vitara/1160/",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -16479,6 +38891,76 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Deepal S7 BEV: equipamiento y baúl",
+  "v": "6 airbags, baúl de 435 litros",
+  "f": "2025-01-24",
+  "l": "https://www.autoblog.com.uy/2025/01/lanzamiento-deepal-s7.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hongqi EHS5 2WD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 450 litros",
+  "f": "2026-11-10",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-hongqi-ehs5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Hongqi EHS5 2WD: autonomía que declara la marca",
+  "v": "426 km WLTP",
+  "f": "2026-11-10",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-hongqi-ehs5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Leapmotor C16: equipamiento y baúl",
+  "v": "6 airbags, baúl de 182 litros",
+  "f": "2025-04-16",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-leapmotor-c16.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Leapmotor C16: autonomía que declara la marca",
+  "v": "520 km CLTC",
+  "f": "2025-04-16",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-leapmotor-c16.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Xpeng G6 Air RWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 571 litros",
+  "f": "2026-02-17",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-xpeng-g6-air-rwd-6802-kwh.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Elexio Limited Extended FWD: equipamiento y baúl",
+  "v": "9 airbags, baúl de 506 litros",
+  "f": "2026-10-16",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-elexio.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Kia EV3 Light+ Long Range: equipamiento y baúl",
   "v": "6 airbags, baúl de 460 litros",
   "f": "2025-10-13",
@@ -16539,6 +39021,16 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Hyundai Elexio Ultimate AWD: equipamiento y baúl",
+  "v": "9 airbags, baúl de 506 litros",
+  "f": "2026-10-16",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-elexio.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Toyota bZ4X: equipamiento y baúl",
   "v": "8 airbags, baúl de 452 litros",
   "f": "2026-04-24",
@@ -16569,6 +39061,1006 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Kia EV5 Air 2WD Standard Range: equipamiento y baúl",
+  "v": "6 airbags, baúl de 513 litros",
+  "f": "2025-10-16",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev5-air_02031941669.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Kia EV5 Air 2WD Standard Range: autonomía que declara la marca",
+  "v": "400 km WLTP",
+  "f": "2025-10-16",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-kia-ev5-air_02031941669.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota bZ4X Limited AWD-i: equipamiento y baúl",
+  "v": "8 airbags, baúl de 452 litros",
+  "f": "2026-04-24",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-toyota-bz4x.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota bZ4X Limited AWD-i: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://news.euroncap.com/find-a-car/toyota-bz4x---euro-ncap-2025-results---5-stars/s/20c03f60-1d43-4836-972d-62e1ceb2f187",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "KGM Torres EVX 2WD: autonomía que declara la marca",
+  "v": "462 km WLTP",
+  "f": "2025-05-11",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-kgm-torres-evx.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Xpeng G6 Performance AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 571 litros",
+  "f": "2025-04-14",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-xpeng-g6.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia EV5 Land 2WD Long Range: equipamiento y baúl",
+  "v": "6 airbags, baúl de 513 litros",
+  "f": "2025-03-28",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-kia-ev5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Zeekr 7X Core RWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 539 litros",
+  "f": "2025-09-15",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-zeekr-7x.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Zeekr 7X Core RWD: autonomía que declara la marca",
+  "v": "480 km WLTP",
+  "f": "2025-09-15",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-zeekr-7x.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volvo XC40 Recharge P6 RWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 419 litros",
+  "f": "2023-07-25",
+  "l": "https://www.autoblog.com.uy/2023/07/lanzamiento-volvo-xc40-recharge-p6-rwd.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Volvo XC40 Recharge P6 RWD: autonomía que declara la marca",
+  "v": "438 km WLTP",
+  "f": "2023-07-25",
+  "l": "https://www.autoblog.com.uy/2023/07/lanzamiento-volvo-xc40-recharge-p6-rwd.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX2 eDrive20 M Sport: equipamiento y baúl",
+  "v": "6 airbags, baúl de 525 litros",
+  "f": "2026-07-10",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix2-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX2 eDrive20 M Sport: autonomía que declara la marca",
+  "v": "515 km WLTP",
+  "f": "2026-07-10",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix2-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot E-3008 GT AWD Dual Motor: equipamiento y baúl",
+  "v": "6 airbags, baúl de 470 litros",
+  "f": "2026-05-27",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-peugeot-e-3008_01257935696.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Peugeot E-3008 GT AWD Dual Motor: autonomía que declara la marca",
+  "v": "497 km WLTP",
+  "f": "2026-05-27",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-peugeot-e-3008_01257935696.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "smart #5 Pro+ RWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 630 litros",
+  "f": "2026-09-04",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-smart-5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "smart #5 Pro+ RWD: autonomía que declara la marca",
+  "v": "590 km WLTP",
+  "f": "2026-09-04",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-smart-5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Equinox EV eAWD: equipamiento y baúl",
+  "v": "8 airbags, baúl de 441 litros",
+  "f": "2025-01-31",
+  "l": "https://www.autoblog.com.uy/2025/01/lanzamiento-chevrolet-equinox-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "smart #3 Brabus AWD: equipamiento y baúl",
+  "v": "8 airbags, baúl de 370 litros",
+  "f": "2025-06-06",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-smart-3.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volvo C40 Recharge P6 RWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 413 litros",
+  "f": "2023-07-26",
+  "l": "https://www.autoblog.com.uy/2023/07/lanzamiento-volvo-c40-recharge-p6-rwd.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Volvo C40 Recharge P6 RWD: autonomía que declara la marca",
+  "v": "415 km WLTP",
+  "f": "2023-07-26",
+  "l": "https://www.autoblog.com.uy/2023/07/lanzamiento-volvo-c40-recharge-p6-rwd.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX1 eDrive20 xLine: equipamiento y baúl",
+  "v": "6 airbags, baúl de 490 litros",
+  "f": "2023-12-21",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-bmw-ix1-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX1 eDrive20 xLine: autonomía que declara la marca",
+  "v": "474 km WLTP",
+  "f": "2023-12-21",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-bmw-ix1-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Avatr 11 Long Range RWD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 489 litros",
+  "f": "2026-08-21",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Avatr 11 Long Range RWD: autonomía que declara la marca",
+  "v": "575 km NEDC",
+  "f": "2026-08-21",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX2 eDrive20 M Sport Plus: equipamiento y baúl",
+  "v": "6 airbags, baúl de 525 litros",
+  "f": "2026-07-10",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix2-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX2 eDrive20 M Sport Plus: autonomía que declara la marca",
+  "v": "515 km WLTP",
+  "f": "2026-07-10",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix2-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX3 40 sDrive Urban: equipamiento y baúl",
+  "v": "7 airbags, baúl de 520 litros",
+  "f": "2026-09-15",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-bmw-ix3-40-sdrive-urban.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX3 40 sDrive Urban: autonomía que declara la marca",
+  "v": "637 km WLTP",
+  "f": "2026-09-15",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-bmw-ix3-40-sdrive-urban.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "smart #5 Brabus AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 630 litros",
+  "f": "2026-09-04",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-smart-5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "smart #5 Brabus AWD: autonomía que declara la marca",
+  "v": "540 km WLTP",
+  "f": "2026-09-04",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-smart-5.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Zeekr 7X Privilege AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 539 litros",
+  "f": "2025-09-15",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-zeekr-7x.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Zeekr 7X Privilege AWD: autonomía que declara la marca",
+  "v": "543 km WLTP",
+  "f": "2025-09-15",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-zeekr-7x.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Xpeng G9 Performance AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 660 litros",
+  "f": "2025-04-14",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-xpeng-g9.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Blazer EV RS: equipamiento y baúl",
+  "v": "8 airbags, baúl de 436 litros",
+  "f": "2025-01-20",
+  "l": "https://www.autoblog.com.uy/2025/01/lanzamiento-chevrolet-blazer-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volvo C40 Recharge Twin Ultimate AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 413 litros",
+  "f": "2022-02-11",
+  "l": "https://www.autoblog.com.uy/2022/02/lanzamiento-volvo-c40-p8-recharge-awd.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX3 40 sDrive Design: equipamiento y baúl",
+  "v": "7 airbags, baúl de 520 litros",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX3 40 sDrive Design: autonomía que declara la marca",
+  "v": "637 km WLTP",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX1 eDrive20 xLine Plus: equipamiento y baúl",
+  "v": "6 airbags, baúl de 490 litros",
+  "f": "2023-12-21",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-bmw-ix1-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX1 eDrive20 xLine Plus: autonomía que declara la marca",
+  "v": "474 km WLTP",
+  "f": "2023-12-21",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-bmw-ix1-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Avatr 11 Ultra Long Range 5 plazas AWD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 489 litros",
+  "f": "2026-08-21",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Avatr 11 Ultra Long Range 5 plazas AWD: autonomía que declara la marca",
+  "v": "625 km NEDC",
+  "f": "2026-08-21",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX2 xDrive30 City: equipamiento y baúl",
+  "v": "6 airbags, baúl de 525 litros",
+  "f": "2024-02-01",
+  "l": "https://www.autoblog.com.uy/2024/02/lanzamiento-bmw-ix2.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Avatr 11 Ultra Long Range 4 plazas AWD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 489 litros",
+  "f": "2026-08-21",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Avatr 11 Ultra Long Range 4 plazas AWD: autonomía que declara la marca",
+  "v": "625 km NEDC",
+  "f": "2026-08-21",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-avatr-11.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX1 eDrive20 M Sport: equipamiento y baúl",
+  "v": "6 airbags, baúl de 490 litros",
+  "f": "2023-12-21",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-bmw-ix1-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX1 eDrive20 M Sport: autonomía que declara la marca",
+  "v": "474 km WLTP",
+  "f": "2023-12-21",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-bmw-ix1-edrive20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX3 40 sDrive Design Plus: equipamiento y baúl",
+  "v": "7 airbags, baúl de 520 litros",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX3 40 sDrive Design Plus: autonomía que declara la marca",
+  "v": "637 km WLTP",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Ioniq 9 Ultimate RWD: equipamiento y baúl",
+  "v": "10 airbags, baúl de 338 litros",
+  "f": "2026-07-21",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Hyundai Ioniq 9 Ultimate RWD: autonomía que declara la marca",
+  "v": "600 km WLTP",
+  "f": "2026-07-21",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi Q6 Sportback e-tron performance: equipamiento y baúl",
+  "v": "6 airbags, baúl de 511 litros",
+  "f": "2025-08-05",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-audi-q6-sportback-e-tron.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX1 xDrive30 xLine Plus: equipamiento y baúl",
+  "v": "6 airbags, baúl de 490 litros",
+  "f": "2023-04-20",
+  "l": "https://www.autoblog.com.uy/2023/04/lanzamiento-bmw-ix1.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX3 40 sDrive Luxury: equipamiento y baúl",
+  "v": "7 airbags, baúl de 520 litros",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX3 40 sDrive Luxury: autonomía que declara la marca",
+  "v": "637 km WLTP",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX2 xDrive30 M Sport: equipamiento y baúl",
+  "v": "6 airbags, baúl de 525 litros",
+  "f": "2024-02-01",
+  "l": "https://www.autoblog.com.uy/2024/02/lanzamiento-bmw-ix2.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Ioniq 9 Calligraphy (siete pasajeros) AWD: equipamiento y baúl",
+  "v": "10 airbags, baúl de 338 litros",
+  "f": "2026-07-21",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Hyundai Ioniq 9 Calligraphy (siete pasajeros) AWD: autonomía que declara la marca",
+  "v": "600 km WLTP",
+  "f": "2026-07-21",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Mercedes-Benz GLB 250+: autonomía que declara la marca",
+  "v": "631 km WLTP",
+  "f": "2026-10-08",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mercedes-benz-glb-con.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi Q6 e-tron quattro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 526 litros",
+  "f": "2024-11-08",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-audi-q6-e-tron.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX3 40 sDrive M Sport: equipamiento y baúl",
+  "v": "7 airbags, baúl de 520 litros",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX3 40 sDrive M Sport: autonomía que declara la marca",
+  "v": "637 km WLTP",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Ioniq 9 Calligraphy (seis pasajeros) AWD: equipamiento y baúl",
+  "v": "10 airbags, baúl de 338 litros",
+  "f": "2026-07-21",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Hyundai Ioniq 9 Calligraphy (seis pasajeros) AWD: autonomía que declara la marca",
+  "v": "600 km WLTP",
+  "f": "2026-07-21",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamientos-hyundai-ioniq-9.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi Q6 Sportback e-tron quattro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 511 litros",
+  "f": "2025-08-05",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-audi-q6-sportback-e-tron.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX2 xDrive30 M Sport Pro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 525 litros",
+  "f": "2024-02-01",
+  "l": "https://www.autoblog.com.uy/2024/02/lanzamiento-bmw-ix2.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX3 40 sDrive M Sport Pro: equipamiento y baúl",
+  "v": "7 airbags, baúl de 520 litros",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX3 40 sDrive M Sport Pro: autonomía que declara la marca",
+  "v": "637 km WLTP",
+  "f": "2026-07-08",
+  "l": "https://www.autoblog.com.uy/5028/06/lanzamiento-bmw-ix3-40-sdrive.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLC 400 4MATIC Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 620 litros",
+  "f": "2022-06-16",
+  "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-mercedes-benz-glc.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Mercedes-Benz GLC 400 4MATIC Avantgarde: autonomía que declara la marca",
+  "v": "713 km WLTP",
+  "f": "2022-06-16",
+  "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-mercedes-benz-glc.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX3 50 xDrive Luxury: equipamiento y baúl",
+  "v": "7 airbags, baúl de 520 litros",
+  "f": "2026-06-05",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-bmw-ix3-na5_02085222826.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX3 50 xDrive Luxury: autonomía que declara la marca",
+  "v": "805 km WLTP",
+  "f": "2026-06-05",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-bmw-ix3-na5_02085222826.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX3 50 xDrive M Sport: equipamiento y baúl",
+  "v": "7 airbags, baúl de 520 litros",
+  "f": "2026-06-05",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-bmw-ix3-na5_02085222826.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX3 50 xDrive M Sport: autonomía que declara la marca",
+  "v": "805 km WLTP",
+  "f": "2026-06-05",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-bmw-ix3-na5_02085222826.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX3 50 xDrive M Sport Pro: equipamiento y baúl",
+  "v": "7 airbags, baúl de 520 litros",
+  "f": "2026-06-05",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-bmw-ix3-na5_02085222826.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "BMW iX3 50 xDrive M Sport Pro: autonomía que declara la marca",
+  "v": "805 km WLTP",
+  "f": "2026-06-05",
+  "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-bmw-ix3-na5_02085222826.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Mercedes-Benz GLC 400 4MATIC AMG Line: autonomía que declara la marca",
+  "v": "713 km WLTP",
+  "f": "2026-07-07",
+  "l": "https://www.autoblog.com.uy/5026/06/lanzamiento-mercedes-benz-glc-eq.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Macan 4S Electric: equipamiento y baúl",
+  "v": "6 airbags, baúl de 540 litros",
+  "f": "2026-03-02",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-porsche-macan-electric.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Maserati Grecale Folgore: autonomía que declara la marca",
+  "v": "487 km WLTP",
+  "f": "2024-04-17",
+  "l": "https://www.autoblog.com.uy/2024/04/lanzamiento-maserati-grecale-folgore.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX xDrive45 Luxury: equipamiento y baúl",
+  "v": "9 airbags, baúl de 500 litros",
+  "f": "2025-09-17",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-bmw-ix-lci-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Porsche Cayenne Electric: autonomía que declara la marca",
+  "v": "691 km WLTP",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Porsche Cayenne Coupé Electric: autonomía que declara la marca",
+  "v": "691 km WLTP",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volvo EX90 Plus Twin Motor AWD: equipamiento y baúl",
+  "v": "9 airbags, baúl de 324 litros",
+  "f": "2025-07-17",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volvo-ex90.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Volvo EX90 Plus Twin Motor AWD: autonomía que declara la marca",
+  "v": "570 km WLTP",
+  "f": "2025-07-17",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volvo-ex90.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Macan GTS Electric: equipamiento y baúl",
+  "v": "6 airbags, baúl de 540 litros",
+  "f": "2026-03-02",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-porsche-macan-electric.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Macan Turbo Electric: equipamiento y baúl",
+  "v": "6 airbags, baúl de 540 litros",
+  "f": "2026-03-02",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-porsche-macan-electric.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Cayenne S Electric: equipamiento y baúl",
+  "v": "6 airbags, baúl de 781 litros",
+  "f": "2026-03-18",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-porsche-cayenne-s-electric.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Porsche Cayenne S Electric: autonomía que declara la marca",
+  "v": "691 km WLTP",
+  "f": "2026-03-18",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-porsche-cayenne-s-electric.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Cayenne S Coupé Electric: equipamiento y baúl",
+  "v": "6 airbags, baúl de 534 litros",
+  "f": "2026-04-27",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-porsche-cayenne-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Porsche Cayenne S Coupé Electric: autonomía que declara la marca",
+  "v": "691 km WLTP",
+  "f": "2026-04-27",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-porsche-cayenne-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volvo EX90 Ultra Twin Motor Performance AWD: equipamiento y baúl",
+  "v": "9 airbags, baúl de 324 litros",
+  "f": "2025-07-17",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volvo-ex90.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Volvo EX90 Ultra Twin Motor Performance AWD: autonomía que declara la marca",
+  "v": "570 km WLTP",
+  "f": "2025-07-17",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volvo-ex90.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW iX xDrive60 M Sport Pro: equipamiento y baúl",
+  "v": "9 airbags, baúl de 500 litros",
+  "f": "2025-09-17",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-bmw-ix-lci-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz EQE SUV 350+ Electric Art: equipamiento y baúl",
+  "v": "9 airbags, baúl de 570 litros",
+  "f": "2023-07-10",
+  "l": "https://www.autoblog.com.uy/2023/07/lanzamiento-mercedes-benz-eqe-suv.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Mercedes-Benz EQE SUV 350+ Electric Art: autonomía que declara la marca",
+  "v": "565 km WLTP",
+  "f": "2023-07-10",
+  "l": "https://www.autoblog.com.uy/2023/07/lanzamiento-mercedes-benz-eqe-suv.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Cayenne Turbo Electric: equipamiento y baúl",
+  "v": "6 airbags, baúl de 781 litros",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Porsche Cayenne Turbo Electric: autonomía que declara la marca",
+  "v": "669 km WLTP",
+  "f": "2025-11-25",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-porsche-cayenne-electric.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Cayenne Turbo Coupé Electric: equipamiento y baúl",
+  "v": "6 airbags, baúl de 534 litros",
+  "f": "2026-04-27",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-porsche-cayenne-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Porsche Cayenne Turbo Coupé Electric: autonomía que declara la marca",
+  "v": "669 km WLTP",
+  "f": "2026-04-27",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-porsche-cayenne-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Mercedes-Benz G 580 AMG Line: autonomía que declara la marca",
+  "v": "434 km WLTP",
+  "f": "2024-05-30",
+  "l": "https://www.autoblog.com.uy/2024/05/lanzamiento-mercedes-benz-g-580-con.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Riddara RD6 Eco 55 (pickup): equipamiento y baúl",
   "v": "4 airbags",
   "f": "2026-12-02",
@@ -16586,6 +40078,186 @@ const FUENTES = [
   "t": "mercado",
   "d": false,
   "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Riddara RD6 Eco RWD: autonomía que declara la marca",
+  "v": "373 km NEDC",
+  "f": "2025-08-21",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-riddara-rd6-eco.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Riddara RD6 Eco 4WD: equipamiento y baúl",
+  "v": "4 airbags",
+  "f": "2025-08-21",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-riddara-rd6-eco.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Riddara RD6 Eco 4WD: autonomía que declara la marca",
+  "v": "424 km NEDC",
+  "f": "2025-08-21",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-riddara-rd6-eco.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Riddara Horizon Pro 4WD: autonomía que declara la marca",
+  "v": "424 km NEDC",
+  "f": "2025-02-26",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-riddara-horizon.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Riddara RD6 Luxury 550 RWD: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-02-27",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-riddara-rd6-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Riddara RD6 Luxury 550 RWD: autonomía que declara la marca",
+  "v": "503 km NEDC",
+  "f": "2025-02-27",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-riddara-rd6-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "KGM Musso EV High 2WD: equipamiento y baúl",
+  "v": "7 airbags",
+  "f": "2026-11-02",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-kgm-musso-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "KGM Musso EV High 2WD: autonomía que declara la marca",
+  "v": "420 km WLTP",
+  "f": "2026-11-02",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-kgm-musso-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Riddara Horizon Ultra 4WD: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-02-26",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-riddara-horizon.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Riddara Horizon Ultra 4WD: autonomía que declara la marca",
+  "v": "455 km NEDC",
+  "f": "2025-02-26",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-riddara-horizon.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "KGM Musso EV Limited 2WD: autonomía que declara la marca",
+  "v": "420 km WLTP",
+  "f": "2026-11-02",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-kgm-musso-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "KGM Musso EV Limited 4WD: autonomía que declara la marca",
+  "v": "379 km WLTP",
+  "f": "2026-11-02",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-kgm-musso-ev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Maxus eTerron 9 Luxury AWD: equipamiento y baúl",
+  "v": "7 airbags",
+  "f": "2025-12-23",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-maxus-eterron-9-luxury-102.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Maxus eTerron 9 Luxury AWD: autonomía que declara la marca",
+  "v": "430 km WLTP",
+  "f": "2025-12-23",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-maxus-eterron-9-luxury-102.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Maxus eTerron 9 Premium AWD: equipamiento y baúl",
+  "v": "7 airbags",
+  "f": "2025-05-16",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-maxus-eterron-9.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Autonomía declarada",
+  "n": "Maxus eTerron 9 Premium AWD: autonomía que declara la marca",
+  "v": "430 km WLTP",
+  "f": "2025-05-16",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-maxus-eterron-9.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MG Cyberster Deluxe AWD: equipamiento y baúl",
+  "v": "4 airbags, baúl de 249 litros",
+  "f": "2025-04-30",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-mg-cyberster.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi RS e-tron GT Performance quattro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 350 litros",
+  "f": "2021-12-06",
+  "l": "https://www.autoblog.com.uy/2021/12/lanzamiento-audi-rs-e-tron-gt.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2021. El equipamiento pudo cambiar."
  },
  {
   "g": "Equipamiento",
@@ -17369,6 +41041,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Hyundai HB20 1.6 Unique M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2023-03-10",
+  "l": "https://www.autoblog.com.uy/2023/03/lanzamiento-hyundai-hb20-my2023-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20 1.6 Unique M/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Renault Clio V Intens 1.0 TCe M/T: equipamiento y baúl",
   "v": "6 airbags, baúl de 391 litros",
   "f": "2023-02-03",
@@ -17433,6 +41125,136 @@ const FUENTES = [
   "v": "2 de 5",
   "f": "2025",
   "l": "https://www.latinncap.com/es/resultado/toyota-yaris-sedan-hatchback-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai HB20 1.6 Unique A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2023-03-10",
+  "l": "https://www.autoblog.com.uy/2023/03/lanzamiento-hyundai-hb20-my2023-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20 1.6 Unique A/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia K3 Cross GT-Line 1.4 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 308 Hybrid 1.2 145 GT e-DCS6: equipamiento y baúl",
+  "v": "6 airbags, baúl de 412 litros",
+  "f": "2026-02-13",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-peugeot-308-hybrid-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Seat León Style 1.4 TSI Tiptronic: equipamiento y baúl",
+  "v": "6 airbags, baúl de 380 litros",
+  "f": "2024-07-17",
+  "l": "https://www.autoblog.com.uy/2024/07/lanzamiento-seat-leon.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Seat León FR 1.4 TSI Tiptronic: equipamiento y baúl",
+  "v": "6 airbags, baúl de 380 litros",
+  "f": "2024-07-17",
+  "l": "https://www.autoblog.com.uy/2024/07/lanzamiento-seat-leon.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi A3 Sportback 35 TFSI 1.4: equipamiento y baúl",
+  "v": "6 airbags, baúl de 380 litros",
+  "f": "2022-08-08",
+  "l": "https://www.autoblog.com.uy/2022/08/lanzamiento-audi-a3-sportback.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Cooper C Classic 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 210 litros",
+  "f": "2024-08-28",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-mini-cooper-c-classic.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Cooper C 5 Door Classic 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 275 litros",
+  "f": "2025-10-09",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-mini-cooper-c-5-door-f65_02007007697.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Cooper C Favoured 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 210 litros",
+  "f": "2024-07-11",
+  "l": "https://www.autoblog.com.uy/2024/07/lanzamiento-mini-cooper-c-f66.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Cooper C 5 Door Favoured 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 275 litros",
+  "f": "2025-10-09",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-mini-cooper-c-5-door-f65_02007007697.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Cooper C John Cooper Works 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 210 litros",
+  "f": "2024-07-11",
+  "l": "https://www.autoblog.com.uy/2024/07/lanzamiento-mini-cooper-c-f66.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Cooper C 5 Door John Cooper Works 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 275 litros",
+  "f": "2025-10-09",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-mini-cooper-c-5-door-f65_02007007697.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -17668,6 +41490,16 @@ const FUENTES = [
   "o": ""
  },
  {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20S 1.6 Premium A/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
   "g": "Equipamiento",
   "n": "Nissan Versa 1.6 Sense CVT: equipamiento y baúl",
   "v": "6 airbags, baúl de 466 litros",
@@ -17698,6 +41530,26 @@ const FUENTES = [
   "o": ""
  },
  {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20S 1.6 Unique M/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Versa Advance 1.6 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 482 litros",
+  "f": "2026-07-27",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
   "g": "Equipamiento",
   "n": "Volkswagen Virtus Comfortline 170 TSI 1.0 A/T: equipamiento y baúl",
   "v": "6 airbags, baúl de 521 litros",
@@ -17718,11 +41570,41 @@ const FUENTES = [
   "o": ""
  },
  {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai HB20S 1.6 Unique A/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-nuevo-hb20-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia K3 Sedán GT-Line 1.4 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/kia-k3-k3-sedan-k3-hatchback-k3-cross",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
   "g": "Equipamiento",
-  "n": "Nissan Versa Advance 1.6 CVT: equipamiento y baúl",
+  "n": "Nissan Versa 1.6 Exclusive CVT: equipamiento y baúl",
   "v": "6 airbags, baúl de 482 litros",
   "f": "2026-07-27",
   "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-versa-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Bestune B70S 1.5 30TD Commander 7DCT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 440 litros",
+  "f": "2024-04-12",
+  "l": "https://www.autoblog.com.uy/2024/04/lanzamiento-bestune-b70s.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -17749,6 +41631,16 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Bestune B70S 1.5 30TD Ares 7DCT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 440 litros",
+  "f": "2024-04-12",
+  "l": "https://www.autoblog.com.uy/2024/04/lanzamiento-bestune-b70s.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Toyota Corolla Hybrid XEI 1.8 e-CVT: equipamiento y baúl",
   "v": "7 airbags, baúl de 471 litros",
   "f": "2025-06-10",
@@ -17763,6 +41655,26 @@ const FUENTES = [
   "v": "4 de 5",
   "f": "2024",
   "l": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Virtus Exclusive 250 TSI 1.4 Automatic: equipamiento y baúl",
+  "v": "6 airbags, baúl de 521 litros",
+  "f": "2023-10-20",
+  "l": "https://www.autoblog.com.uy/2023/10/lanzamiento-volkswagen-virtus-exclusive.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Virtus Exclusive 250 TSI 1.4 Automatic: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -17786,6 +41698,136 @@ const FUENTES = [
   "t": "mercado",
   "d": false,
   "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Corolla XEI 2.0 CVT: Latin NCAP",
+  "v": "4 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Sentra 2.0 SR Platinum CVT: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-07-09",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-sentra.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Corolla SEG 2.0 CVT: Latin NCAP",
+  "v": "4 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota Corolla GR-Sport 2.0 CVT: Latin NCAP",
+  "v": "4 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Vento Highline 250 TSI 1.4 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 510 litros",
+  "f": "2024-12-31",
+  "l": "https://www.autoblog.com.uy/2024/12/lanzamiento-volkswagen-vento-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Vento Highline 250 TSI 1.4 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-jetta-vento-6-airbags-para-uruguay-y-argentina-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Vento GLI 350 TSI 2.0 DSG: equipamiento y baúl",
+  "v": "6 airbags, baúl de 510 litros",
+  "f": "2024-12-31",
+  "l": "https://www.autoblog.com.uy/2024/12/lanzamiento-volkswagen-vento-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Vento GLI 350 TSI 2.0 DSG: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-jetta-vento-6-airbags-para-uruguay-y-argentina-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi A3 Sedán 35 TFSI 1.4: equipamiento y baúl",
+  "v": "6 airbags, baúl de 425 litros",
+  "f": "2022-08-09",
+  "l": "https://www.autoblog.com.uy/2022/08/lanzamiento-audi-a3-sedan.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi A3 Sedán Advanced 35 TFSI 1.4: equipamiento y baúl",
+  "v": "6 airbags, baúl de 425 litros",
+  "f": "2022-08-09",
+  "l": "https://www.autoblog.com.uy/2022/08/lanzamiento-audi-a3-sedan.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi A3 Sedán S line 35 TFSI 1.4: equipamiento y baúl",
+  "v": "6 airbags, baúl de 425 litros",
+  "f": "2022-08-09",
+  "l": "https://www.autoblog.com.uy/2022/08/lanzamiento-audi-a3-sedan.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz C 200 Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 455 litros",
+  "f": "2025-03-24",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-mercedes-benz-c-200.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW M340i xDrive 3.0 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 375 litros",
+  "f": "2022-12-15",
+  "l": "https://www.autoblog.com.uy/2022/12/lanzamiento-bmw-m340i-xdrive-lci.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
  },
  {
   "g": "Equipamiento",
@@ -17859,6 +41901,36 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Citroën Basalt 1.6 M/T Feel: equipamiento y baúl",
+  "v": "4 airbags, baúl de 490 litros",
+  "f": "2025-05-21",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-citroen-basalt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Citroën Basalt 1.6 M/T Feel: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/citroen-basalt-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jetour X50 Comfort 1.5 M/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 398 litros",
+  "f": "2026-03-12",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-jetour-x50-comfort-15-mt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Citroën Basalt 1.0 Turbo 200 CVT Shine: equipamiento y baúl",
   "v": "4 airbags, baúl de 490 litros",
   "f": "2025-05-21",
@@ -17888,16 +41960,6 @@ const FUENTES = [
   "o": ""
  },
  {
-  "g": "Estrellas de seguridad",
-  "n": "Chery Tiggo 2 Pro 1.5 CVT: Latin NCAP",
-  "v": "0 de 5",
-  "f": "2026",
-  "l": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags",
-  "t": "mercado",
-  "d": false,
-  "o": ""
- },
- {
   "g": "Equipamiento",
   "n": "Volkswagen Tera Trend 1.0 MPI M/T: equipamiento y baúl",
   "v": "6 airbags, baúl de 350 litros",
@@ -17913,6 +41975,16 @@ const FUENTES = [
   "v": "5 de 5",
   "f": "2025",
   "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chery Tiggo 2 Pro 1.5 CVT: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2026",
+  "l": "https://www.latinncap.com/es/resultado/chery-chirey-tiggo-2-tiggo-2-pro-tiggo-2-pro-max-4-airbags",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -17943,6 +42015,56 @@ const FUENTES = [
   "v": "2 de 5",
   "f": "2023",
   "l": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Groove LT 1.5 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 436 litros",
+  "f": "2026-03-11",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-chevrolet-groove.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Groove LT 1.5 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-groove-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jetour X50 Premium 1.5T DCT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 398 litros",
+  "f": "2025-10-16",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-jetour-x50.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Kardian Evolution 1.0 TCe 120 EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 358 litros",
+  "f": "2025-09-01",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Kardian Evolution 1.0 TCe 120 EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -17989,6 +42111,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Volkswagen Tera Comfort 170 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 350 litros",
+  "f": "2025-07-21",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Tera Comfort 170 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Volkswagen Nivus Comfortline 170 TSI 1.0 M/T: equipamiento y baúl",
   "v": "6 airbags, baúl de 415 litros",
   "f": "2025-03-13",
@@ -18003,26 +42145,6 @@ const FUENTES = [
   "v": "5 de 5",
   "f": "2022",
   "l": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags",
-  "t": "mercado",
-  "d": false,
-  "o": ""
- },
- {
-  "g": "Equipamiento",
-  "n": "Renault Kardian Evolution 1.0 TCe 120 EDC: equipamiento y baúl",
-  "v": "6 airbags, baúl de 358 litros",
-  "f": "2025-09-01",
-  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
-  "t": "mercado",
-  "d": false,
-  "o": ""
- },
- {
-  "g": "Estrellas de seguridad",
-  "n": "Renault Kardian Evolution 1.0 TCe 120 EDC: Latin NCAP",
-  "v": "5 de 5",
-  "f": "2025",
-  "l": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18059,6 +42181,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Chevrolet Groove RS 1.5 M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 436 litros",
+  "f": "2026-03-11",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-chevrolet-groove.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Groove RS 1.5 M/T: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-groove-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Nissan Magnite Advance 1.0 Turbo CVT: equipamiento y baúl",
   "v": "6 airbags, baúl de 336 litros",
   "f": "2025-07-16",
@@ -18069,7 +42211,7 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
-  "n": "Volkswagen Tera Comfort 170 TSI 1.0 A/T: equipamiento y baúl",
+  "n": "Volkswagen Tera High 170 TSI 1.0 A/T: equipamiento y baúl",
   "v": "6 airbags, baúl de 350 litros",
   "f": "2025-07-21",
   "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
@@ -18079,7 +42221,7 @@ const FUENTES = [
  },
  {
   "g": "Estrellas de seguridad",
-  "n": "Volkswagen Tera Comfort 170 TSI 1.0 A/T: Latin NCAP",
+  "n": "Volkswagen Tera High 170 TSI 1.0 A/T: Latin NCAP",
   "v": "5 de 5",
   "f": "2025",
   "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
@@ -18093,6 +42235,16 @@ const FUENTES = [
   "v": "6 airbags, baúl de 392 litros",
   "f": "2026-05-08",
   "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-chevrolet-sonic.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Magnite 1.0 Turbo Dark Armour CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 336 litros",
+  "f": "2026-03-12",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-nissan-magnite-dark-armour.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18159,6 +42311,56 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Volkswagen Tera Outfit 170 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 350 litros",
+  "f": "2025-07-21",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Tera Outfit 170 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Sonic RS 1.0 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 392 litros",
+  "f": "2026-05-08",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-chevrolet-sonic.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Kardian Iconic 1.0 TCe 120 EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 358 litros",
+  "f": "2025-09-01",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Renault Kardian Iconic 1.0 TCe 120 EDC: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Volkswagen T-Cross Trendline 170 TSI 1.0 M/T: equipamiento y baúl",
   "v": "6 airbags, baúl de 373 litros",
   "f": "2024-08-15",
@@ -18173,26 +42375,6 @@ const FUENTES = [
   "v": "5 de 5",
   "f": "2024",
   "l": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024",
-  "t": "mercado",
-  "d": false,
-  "o": ""
- },
- {
-  "g": "Equipamiento",
-  "n": "Volkswagen Tera High 170 TSI 1.0 A/T: equipamiento y baúl",
-  "v": "6 airbags, baúl de 350 litros",
-  "f": "2025-07-21",
-  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
-  "t": "mercado",
-  "d": false,
-  "o": ""
- },
- {
-  "g": "Estrellas de seguridad",
-  "n": "Volkswagen Tera High 170 TSI 1.0 A/T: Latin NCAP",
-  "v": "5 de 5",
-  "f": "2025",
-  "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18239,27 +42421,37 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
-  "n": "Volkswagen Tera Outfit 170 TSI 1.0 A/T: equipamiento y baúl",
-  "v": "6 airbags, baúl de 350 litros",
-  "f": "2025-07-21",
-  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tera.html",
-  "t": "mercado",
-  "d": false,
-  "o": ""
- },
- {
-  "g": "Estrellas de seguridad",
-  "n": "Volkswagen Tera Outfit 170 TSI 1.0 A/T: Latin NCAP",
-  "v": "5 de 5",
-  "f": "2025",
-  "l": "https://www.latinncap.com/es/resultado/volkswagen-tera-6-airbags",
+  "n": "Nissan Magnite 1.0 Turbo Exclusive M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 336 litros",
+  "f": "2025-07-16",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
   "t": "mercado",
   "d": false,
   "o": ""
  },
  {
   "g": "Equipamiento",
-  "n": "Renault Kardian Iconic 1.0 TCe 120 EDC: equipamiento y baúl",
+  "n": "Seat Arona 1.0 TSI Style A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 400 litros",
+  "f": "2024-03-04",
+  "l": "https://www.autoblog.com.uy/2024/03/lanzamiento-seat-arona-10-tsi-at.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Seat Arona 1.0 TSI Style A/T: Latin NCAP",
+  "v": "5 de 5 adultos y 5 de 5 niños",
+  "f": "2018",
+  "l": "https://www.latinncap.com/es/resultado/seat-arona-6-airbags-desde-01-09-2018-vin-vsszzzkjzkr021211",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Kardian Iconic (c/cuero) 1.0 TCe 120 EDC: equipamiento y baúl",
   "v": "6 airbags, baúl de 358 litros",
   "f": "2025-09-01",
   "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-kardian-my2026.html",
@@ -18269,7 +42461,7 @@ const FUENTES = [
  },
  {
   "g": "Estrellas de seguridad",
-  "n": "Renault Kardian Iconic 1.0 TCe 120 EDC: Latin NCAP",
+  "n": "Renault Kardian Iconic (c/cuero) 1.0 TCe 120 EDC: Latin NCAP",
   "v": "5 de 5",
   "f": "2025",
   "l": "https://www.latinncap.com/es/resultado/renault-kardian-6-airbags-2025",
@@ -18299,6 +42491,56 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Jeep Avenger Limited T200 Hybrid MHEV 1.0 CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 321 litros",
+  "f": "2026-08-25",
+  "l": "https://www.autoblog.com.uy/5027/08/lanzamiento-jeep-avenger-hybrid-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Jeep Avenger Limited T200 Hybrid MHEV 1.0 CVT: Euro NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.euroncap.com/press-media/stellar-safety-ratings-but-not-for-stellantis/",
+  "t": "mercado",
+  "d": false,
+  "o": "Probaron el Avenger eléctrico."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Magnite 1.0 Turbo Exclusive CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 336 litros",
+  "f": "2025-07-16",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-nissan-magnite.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "KGM Tivoli DLX 1.5 T-GDI A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 427 litros",
+  "f": "2025-05-10",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-kgm-tivoli.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Pulse Abarth 1.3 Turbo 270 AT6: Latin NCAP",
+  "v": "2 de 5",
+  "f": "2023",
+  "l": "https://www.latinncap.com/es/resultado/fiat-pulse-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Chevrolet Tracker LTZ 1.2 Turbo A/T: equipamiento y baúl",
   "v": "6 airbags, baúl de 393 litros",
   "f": "2025-09-08",
@@ -18306,6 +42548,16 @@ const FUENTES = [
   "t": "mercado",
   "d": false,
   "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Jimny 5 Puertas 1.5 GL M/T: equipamiento y baúl",
+  "v": "2 airbags, baúl de 208 litros",
+  "f": "2023-11-02",
+  "l": "https://www.autoblog.com.uy/2023/11/lanzamiento-suzuki-jimny-5-puertas.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
  },
  {
   "g": "Equipamiento",
@@ -18379,6 +42631,46 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Chevrolet Tracker RS 1.2 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 393 litros",
+  "f": "2025-09-08",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-chevrolet-tracker-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Nivus Outfit 200 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 415 litros",
+  "f": "2025-03-13",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-volkswagen-nivus-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Nivus Outfit 200 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Jimny 5 Puertas 1.5 GLX A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 208 litros",
+  "f": "2023-11-02",
+  "l": "https://www.autoblog.com.uy/2023/11/lanzamiento-suzuki-jimny-5-puertas.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
   "n": "Toyota Yaris Cross Hybrid SEG 1.5 e-CVT: equipamiento y baúl",
   "v": "6 airbags, baúl de 391 litros",
   "f": "2025-12-05",
@@ -18393,6 +42685,26 @@ const FUENTES = [
   "v": "2 de 5",
   "f": "2025",
   "l": "https://www.latinncap.com/es/resultado/toyota-yaris-cross-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Nivus GTS 250 TSI 1.4 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 415 litros",
+  "f": "2026-07-28",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-volkswagen-nivus-gts.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Nivus GTS 250 TSI 1.4 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nivus-6-airbags",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18419,6 +42731,56 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Volkswagen T-Cross Extreme 200 TSI 1.0 A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 414 litros",
+  "f": "2025-09-19",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-volkswagen-t-cross-extreme.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen T-Cross Extreme 200 TSI 1.0 A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-t-cross-6-airbags-2024",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "KGM Tivoli DLX Plus 1.5 T-GDI A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 427 litros",
+  "f": "2025-05-10",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-kgm-tivoli.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLA 220 4MATIC Progressive 8G-DCT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 425 litros",
+  "f": "2026-10-06",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mercedes-benz-gla-220.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLA 35 4MATIC: equipamiento y baúl",
+  "v": "7 airbags, baúl de 435 litros",
+  "f": "2023-06-23",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-mercedes-benz-gla-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
   "n": "GWM Haval Jolion Elite 1.5T M/T: equipamiento y baúl",
   "v": "4 airbags, baúl de 430 litros",
   "f": "2024-10-21",
@@ -18433,6 +42795,16 @@ const FUENTES = [
   "v": "6 airbags, baúl de 430 litros",
   "f": "2024-10-21",
   "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-haval-jolion-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jetour X70 Comfort 1.5T M/T: equipamiento y baúl",
+  "v": "4 airbags",
+  "f": "2025-06-02",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-jetour-x70-comfort-15t-mt.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18479,6 +42851,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Jetour X70 Luxury 1.5T M/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-02-25",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-jetour-x70-my2025-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Bestune T90 1.5T Luxury 7DCT: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2024-05-28",
+  "l": "https://www.autoblog.com.uy/2024/05/lanzamiento-bestune-t90.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Fiat Fastback Audace T200 1.0 CVT: equipamiento y baúl",
   "v": "4 airbags, baúl de 600 litros",
   "f": "2024-02-02",
@@ -18493,6 +42885,16 @@ const FUENTES = [
   "v": "0 de 5",
   "f": "2026",
   "l": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chery M7 1.5T M/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 193 litros",
+  "f": "2025-08-26",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-chery-m7.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18549,6 +42951,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "BAIC X55e 1.5 Comfort: equipamiento y baúl",
+  "v": "6 airbags, baúl de 350 litros",
+  "f": "2026-08-24",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-baic-x55-rehev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Omoda 5 SHS Luxury 1.5T DHT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 442 litros",
+  "f": "2025-08-04",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-omoda-5-shs.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Fiat Fastback Impetus T200 1.0 CVT: equipamiento y baúl",
   "v": "4 airbags, baúl de 600 litros",
   "f": "2024-02-02",
@@ -18563,6 +42985,16 @@ const FUENTES = [
   "v": "0 de 5",
   "f": "2026",
   "l": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GAC Emzoom 1.5 T GB+ A/T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 341 litros",
+  "f": "2024-11-13",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-emzoom.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18639,6 +43071,56 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "BAIC X55e 1.5 Luxury: equipamiento y baúl",
+  "v": "6 airbags, baúl de 350 litros",
+  "f": "2026-08-24",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-baic-x55-rehev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chery M7 1.5T DCT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 193 litros",
+  "f": "2025-08-26",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-chery-m7.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jetour X70 Luxury 1.5T DCT: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-02-25",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-jetour-x70-my2025-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Soueast S07 Luxury 1.5T 230T TCI M/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-12-03",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-soueast-s07.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Suzuki Vitara Across Hybrid 1.5 Dualjet SHVS GLX A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 333 litros",
+  "f": "2026-12-04",
+  "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-vitara-across-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Renault Duster Iconic Plus 1.6 SCe CVT: equipamiento y baúl",
   "v": "6 airbags, baúl de 475 litros",
   "f": "2024-03-20",
@@ -18653,6 +43135,16 @@ const FUENTES = [
   "v": "0 de 5",
   "f": "2021",
   "l": "https://www.latinncap.com/es/resultado/renault-duster-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Bestune T90 1.5T Premium 7DCT: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2024-05-28",
+  "l": "https://www.autoblog.com.uy/2024/05/lanzamiento-bestune-t90.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18739,10 +43231,70 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "GAC GS4 Max HEV 2.0 DHT: equipamiento y baúl",
+  "v": "8 airbags, baúl de 638 litros",
+  "f": "2026-09-17",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-gac-gs4-max.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Omoda 5 SHS Premium 1.5T DHT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 442 litros",
+  "f": "2025-08-04",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-omoda-5-shs.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Soueast S07 Luxury 1.5T 230T TCI 6DCT: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-12-03",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-soueast-s07.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Hyundai Creta Limited 1.0 T-GDi A/T: equipamiento y baúl",
   "v": "6 airbags, baúl de 422 litros",
   "f": "2025-04-02",
   "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-hyundai-creta-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GAC Emzoom 1.5 T GL+ A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 341 litros",
+  "f": "2024-11-13",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-emzoom.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Fastback Abarth 1.3 Turbo 270 AT6: equipamiento y baúl",
+  "v": "4 airbags, baúl de 600 litros",
+  "f": "2024-02-02",
+  "l": "https://www.autoblog.com.uy/2024/02/lanzamiento-fiat-fastback-my2024.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Fastback Abarth 1.3 Turbo 270 AT6: Latin NCAP",
+  "v": "0 de 5",
+  "f": "2026",
+  "l": "https://www.latinncap.com/es/resultado/fiat-fastback-4-airbags",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18799,6 +43351,26 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Dongfeng Huge HEV 1.5TD e-CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 375 litros",
+  "f": "2025-07-04",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-dongfeng-huge-hev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GAC Emzoom 1.5 T R-Style A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 341 litros",
+  "f": "2024-11-13",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-gac-emzoom.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Renault Boreal Evolution 1.3 TCe EDC: equipamiento y baúl",
   "v": "6 airbags, baúl de 586 litros",
   "f": "2026-04-23",
@@ -18839,10 +43411,90 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Forthing T5 Evo HEV Luxury 1.5TD DHT: equipamiento y baúl",
+  "v": "4 airbags, baúl de 300 litros",
+  "f": "2025-06-26",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-t5-hev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "GWM Haval H6 HEV Deluxe 1.5 GDIT DHT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 407 litros",
+  "f": "2025-10-09",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-gwm-haval-h6-hev-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mitsubishi Eclipse Cross Black Edition 1.5 DIT 2WD CVT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 378 litros",
+  "f": "2025-08-27",
+  "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-mitsubishi-eclipse-cross.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Mitsubishi Eclipse Cross Black Edition 1.5 DIT 2WD CVT: Latin NCAP",
+  "v": "4 de 5 adultos y 3 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/mitsubishi-eclipse-cross-3-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 2008 Hybrid 1.2 145 GT e-DCS6: equipamiento y baúl",
+  "v": "6 airbags, baúl de 434 litros",
+  "f": "2025-05-23",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-peugeot-2008-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Peugeot 2008 Hybrid 1.2 145 GT e-DCS6: Latin NCAP",
+  "v": "1 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/peugeot-2008-4-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BAIC BJ30e 1.5T DHT 2WD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 560 litros",
+  "f": "2026-03-17",
+  "l": "https://www.autoblog.com.uy/5026/11/lanzamiento-baic-bj30e.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Toyota Corolla Cross Hybrid XEI 1.8 e-CVT: equipamiento y baúl",
   "v": "7 airbags, baúl de 440 litros",
   "f": "2025-08-19",
   "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Forthing T5 Evo HEV Exclusive 1.5TD DHT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 300 litros",
+  "f": "2025-06-26",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-forthing-t5-hev.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18863,6 +43515,26 @@ const FUENTES = [
   "v": "4 de 5",
   "f": "2023",
   "l": "https://news.euroncap.com/images-and-videos/all/hyundai-kona---euro-ncap-2023-results---4-stars/s/8f489793-0cc1-4801-a788-d97aa89a5c1c",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Arkana esprit Alpine E-Tech Hybrid 1.3 TCe EDC: equipamiento y baúl",
+  "v": "6 airbags, baúl de 480 litros",
+  "f": "2025-03-10",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-renault-arkana-e-tech.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD Carbon Edition Core Plus A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 430 litros",
+  "f": "2024-10-07",
+  "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-mazda-cx-30-carbon-edition.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18909,10 +43581,30 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "BAIC BJ30e 1.5T DHT AWD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 560 litros",
+  "f": "2026-03-17",
+  "l": "https://www.autoblog.com.uy/5026/11/lanzamiento-baic-bj30e.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Toyota Corolla Cross Hybrid SEG 1.8 e-CVT: equipamiento y baúl",
   "v": "7 airbags, baúl de 440 litros",
   "f": "2025-08-19",
   "l": "https://www.autoblog.com.uy/2025/08/lanzamiento-toyota-corolla-cross-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Territory Titanium Hybrid 1.5 T 2DHT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 448 litros",
+  "f": "2025-11-24",
+  "l": "https://www.autoblog.com.uy/2025/11/lanzamiento-ford-territory-hybrid.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -18939,6 +43631,336 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Hyundai Kona Hybrid Limited 1.6 GDi DCT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 466 litros",
+  "f": "2026-11-30",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-hyundai-kona-hybrid-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai Kona Hybrid Limited 1.6 GDi DCT: Euro NCAP",
+  "v": "4 de 5",
+  "f": "2023",
+  "l": "https://news.euroncap.com/images-and-videos/all/hyundai-kona---euro-ncap-2023-results---4-stars/s/8f489793-0cc1-4801-a788-d97aa89a5c1c",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "KGM Torres Hybrid DLX 1.5 T-GDI 2WD e-DHT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 599 litros",
+  "f": "2026-02-23",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-kgm-torres-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Compass Limited 1.3 T270 AT6 FWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 390 litros",
+  "f": "2025-02-26",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-jeep-compass-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru Crosstrek 2.0i-L e-Boxer CVT EyeSight (LB): equipamiento y baúl",
+  "v": "9 airbags",
+  "f": "2023-06-26",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-subaru-crosstrek.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda ZR-V e:HEV Touring 2.0 E-CVT 2WD: equipamiento y baúl",
+  "v": "8 airbags, baúl de 380 litros",
+  "f": "2026-07-13",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-honda-zr-v-ehev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mazda CX-30 2.0 SKYACTIV-G 2WD Carbon Edition High Plus A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 430 litros",
+  "f": "2024-10-07",
+  "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-mazda-cx-30-carbon-edition.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic: equipamiento y baúl",
+  "v": "6 airbags, baúl de 652 litros",
+  "f": "2025-07-29",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tiguan.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-tiguan-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Qashqai 1.3 T Exclusive AWD CVT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 504 litros",
+  "f": "2025-03-17",
+  "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-nissan-qashqai-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nissan Qashqai 1.3 T Exclusive AWD CVT: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/nissan-qashqai-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 3008 Hybrid 1.2 145 GT e-DCS6: equipamiento y baúl",
+  "v": "6 airbags, baúl de 520 litros",
+  "f": "2025-05-23",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-peugeot-3008-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "KGM Torres Hybrid High 1.5 T-GDI 2WD e-DHT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 599 litros",
+  "f": "2026-02-23",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-kgm-torres-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic (c/techo solar): equipamiento y baúl",
+  "v": "6 airbags, baúl de 652 litros",
+  "f": "2025-07-29",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tiguan.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Tiguan Life 250 TSI 1.4 Automatic (c/techo solar): Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-tiguan-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Tucson Hybrid Safe 1.6 T-GDi 2WD A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 582 litros",
+  "f": "2026-08-18",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-hyundai-tucson-hybrid-safe.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai Tucson Hybrid Safe 1.6 T-GDi 2WD A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-tucson-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV 2WD Active A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 583 litros",
+  "f": "2026-10-22",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan X-Trail 1.5 e-Power e-4ORCE Advance: equipamiento y baúl",
+  "v": "6 airbags, baúl de 575 litros",
+  "f": "2026-07-14",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-x-trail-e-power.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mazda CX-30 2.5 SKYACTIV-G AWD Carbon Edition High Plus A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 430 litros",
+  "f": "2024-10-07",
+  "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-mazda-cx-30-carbon-edition.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Koleos E-Tech Hybrid 1.5T 3-DHT 2WD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 633 litros",
+  "f": "2025-09-12",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-renault-koleos-e-tech-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volkswagen Tiguan R-Line 250 TSI 1.4 Automatic: equipamiento y baúl",
+  "v": "6 airbags, baúl de 652 litros",
+  "f": "2025-07-29",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-volkswagen-tiguan.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Volkswagen Tiguan R-Line 250 TSI 1.4 Automatic: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-tiguan-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Peugeot 5008 Hybrid 1.2 145 GT e-DCS6: equipamiento y baúl",
+  "v": "6 airbags, baúl de 259 litros",
+  "f": "2025-05-23",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-peugeot-5008-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru Crosstrek 2.0i-S e-Boxer CVT EyeSight (JI): equipamiento y baúl",
+  "v": "9 airbags",
+  "f": "2023-06-26",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-subaru-crosstrek.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "KGM Torres Hybrid Limited 1.5 T-GDI 2WD e-DHT: equipamiento y baúl",
+  "v": "6 airbags, baúl de 599 litros",
+  "f": "2026-02-23",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-kgm-torres-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "KGM Actyon Hybrid High 1.5 T-GDI 2WD e-DHT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 668 litros",
+  "f": "2026-03-06",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-kgm-actyon-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV 2WD Core A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 583 litros",
+  "f": "2026-10-22",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Commander Limited 1.3 T270 AT6 FWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 233 litros",
+  "f": "2023-11-08",
+  "l": "https://www.autoblog.com.uy/2023/11/lanzamiento-jeep-commander-limited-13.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan X-Trail 1.5 e-Power e-4ORCE Exclusive: equipamiento y baúl",
+  "v": "6 airbags, baúl de 575 litros",
+  "f": "2026-07-14",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-nissan-x-trail-e-power.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru Crosstrek 2.0i-L CVT EyeSight (WI): equipamiento y baúl",
+  "v": "9 airbags",
+  "f": "2023-06-26",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-subaru-crosstrek.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "KGM Actyon Hybrid Limited 1.5 T-GDI 2WD e-DHT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 668 litros",
+  "f": "2026-03-06",
+  "l": "https://www.autoblog.com.uy/2026/03/lanzamiento-kgm-actyon-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru Crosstrek 2.0i-S CVT EyeSight (JI): equipamiento y baúl",
+  "v": "9 airbags",
+  "f": "2023-06-26",
+  "l": "https://www.autoblog.com.uy/2023/06/lanzamiento-subaru-crosstrek.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
   "n": "Toyota RAV4 Hybrid S Plus 2.5 e-CVT 2WD: equipamiento y baúl",
   "v": "7 airbags, baúl de 514 litros",
   "f": "2026-05-20",
@@ -18953,6 +43975,736 @@ const FUENTES = [
   "v": "5 de 5",
   "f": "2026",
   "l": "https://www.euroncap.com/assessments/toyota/rav4/1260/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Commander Overland 1.3 T270 AT6 FWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 233 litros",
+  "f": "2022-06-23",
+  "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-jeep-commander.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Tucson Hybrid Limited 1.6 T-GDi 2WD A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 582 litros",
+  "f": "2024-10-14",
+  "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-hyundai-tucson-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai Tucson Hybrid Limited 1.6 T-GDi 2WD A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-tucson-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T 2WD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 586 litros",
+  "f": "2025-12-09",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-kia-sportage-hev-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T 2WD: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/kia-sportage-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Countryman C Classic 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 450 litros",
+  "f": "2024-06-25",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-mini-countryman-c.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Compass Blackhawk 2.0 T400 GME AT9 AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 390 litros",
+  "f": "2025-05-28",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-jeep-compass-blackhawk-20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV AWD High A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 583 litros",
+  "f": "2026-10-22",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Countryman C Classic Plus 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 450 litros",
+  "f": "2024-06-25",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-mini-countryman-c.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volvo XC40 B4 Plus Dark 2.0T 8AT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 443 litros",
+  "f": "2026-11-12",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-volvo-xc40-b4.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Tucson Hybrid Limited 1.6 T-GDi AWD A/T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 582 litros",
+  "f": "2025-12-17",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-hyundai-tucson-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Hyundai Tucson Hybrid Limited 1.6 T-GDi AWD A/T: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/hyundai-tucson-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T AWD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 586 litros",
+  "f": "2026-02-10",
+  "l": "https://www.autoblog.com.uy/2026/02/lanzamiento-kia-sportage-hev-x-line.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Kia Sportage HEV X-Line Plus 1.6 T-GDi A/T AWD: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2025",
+  "l": "https://www.latinncap.com/es/resultado/kia-sportage-6-airbags-2025",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru Forester 2.5i-S ES e-Boxer SHEV CVT: equipamiento y baúl",
+  "v": "8 airbags",
+  "f": "2025-12-10",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-subaru-forester.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda CR-V e:HEV 2.0 E-CVT AWD: equipamiento y baúl",
+  "v": "10 airbags, baúl de 581 litros",
+  "f": "2024-10-03",
+  "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-honda-cr-v-ehev-awd.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mazda CX-5 2.5 e-Skyactiv G MHEV AWD High Plus A/T: equipamiento y baúl",
+  "v": "7 airbags, baúl de 583 litros",
+  "f": "2026-10-22",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-mazda-cx-5-mhev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota RAV4 Hybrid Adventure 2.5 e-CVT E-Four AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 514 litros",
+  "f": "2026-05-20",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-toyota-rav4-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota RAV4 Hybrid Adventure 2.5 e-CVT E-Four AWD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/toyota/rav4/1260/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota RAV4 Hybrid Limited 2.5 e-CVT 2WD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 514 litros",
+  "f": "2026-05-20",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-toyota-rav4-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota RAV4 Hybrid Limited 2.5 e-CVT 2WD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/toyota/rav4/1260/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru Forester 2.5i-L ES CVT: equipamiento y baúl",
+  "v": "8 airbags",
+  "f": "2026-07-29",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-subaru-forester-25i-l-es-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Volvo XC40 B4 Ultra Dark 2.0T 8AT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 443 litros",
+  "f": "2026-11-12",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-volvo-xc40-b4.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Santa Fe Hybrid Limited 1.6 T-GDi A/T 2WD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 413 litros",
+  "f": "2024-12-19",
+  "l": "https://www.autoblog.com.uy/2024/12/lanzamiento-hyundai-santa-fe-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Commander Blackhawk 2.0 T400 GME AT9 AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 233 litros",
+  "f": "2026-07-30",
+  "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-jeep-commander-blackhawk.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLB 180 Progressive 8F-eDCT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 145 litros",
+  "f": "2026-08-10",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-mercedes-benz-glb.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Countryman C Favoured 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 450 litros",
+  "f": "2024-06-25",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-mini-countryman-c.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mitsubishi Outlander 2.5 GDI 4WD GLS Plus CVT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 478 litros",
+  "f": "2024-08-13",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-mitsubishi-outlander-25-gdi.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Mitsubishi Outlander 2.5 GDI 4WD GLS Plus CVT: Latin NCAP",
+  "v": "5 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/mitsubishi-outlander-7-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Toyota RAV4 Hybrid Limited 2.5 e-CVT E-Four AWD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 514 litros",
+  "f": "2026-05-20",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-toyota-rav4-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Toyota RAV4 Hybrid Limited 2.5 e-CVT E-Four AWD: Euro NCAP",
+  "v": "5 de 5",
+  "f": "2026",
+  "l": "https://www.euroncap.com/assessments/toyota/rav4/1260/",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru Forester 2.5i-S ES CVT: equipamiento y baúl",
+  "v": "8 airbags",
+  "f": "2025-12-10",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-subaru-forester.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLB 200 Progressive 8F-eDCT: equipamiento y baúl",
+  "v": "7 airbags, baúl de 145 litros",
+  "f": "2026-08-10",
+  "l": "https://www.autoblog.com.uy/2026/08/lanzamiento-mercedes-benz-glb.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia Sorento HEV EX Plus 1.6 T-GDi A/T AWD: equipamiento y baúl",
+  "v": "8 airbags",
+  "f": "2026-04-29",
+  "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-kia-sorento-hev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Santa Fe Hybrid Calligraphy 1.6 T-GDi A/T AWD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 413 litros",
+  "f": "2024-12-19",
+  "l": "https://www.autoblog.com.uy/2024/12/lanzamiento-hyundai-santa-fe-hybrid.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X3 20 2.0 T Urban: equipamiento y baúl",
+  "v": "6 airbags, baúl de 570 litros",
+  "f": "2025-05-28",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X1 sDrive18i xLine Plus 1.5 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 540 litros",
+  "f": "2022-10-07",
+  "l": "https://www.autoblog.com.uy/2022/10/lanzamiento-bmw-x1.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X3 20 2.0 T xLine: equipamiento y baúl",
+  "v": "6 airbags, baúl de 570 litros",
+  "f": "2025-05-28",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLC 200 4MATIC Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 620 litros",
+  "f": "2022-06-16",
+  "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-mercedes-benz-glc.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X3 20 2.0 T xLine Plus: equipamiento y baúl",
+  "v": "6 airbags, baúl de 570 litros",
+  "f": "2025-05-28",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLC Coupé 200 4MATIC Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 545 litros",
+  "f": "2023-04-26",
+  "l": "https://www.autoblog.com.uy/2023/04/lanzamiento-mercedes-benz-glc-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Everest Titanium 2.3 GTDi EcoBoost 4WD AT10: equipamiento y baúl",
+  "v": "6 airbags, baúl de 259 litros",
+  "f": "2025-12-30",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-ford-everest.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X3 20 2.0 T M Sport: equipamiento y baúl",
+  "v": "6 airbags, baúl de 570 litros",
+  "f": "2025-05-28",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X3 20 2.0 T M Sport Pro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 570 litros",
+  "f": "2025-05-28",
+  "l": "https://www.autoblog.com.uy/2025/05/lanzamiento-bmw-x3-20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLC 300 4MATIC Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 620 litros",
+  "f": "2022-06-16",
+  "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-mercedes-benz-glc.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi Q5 Sportback S line 2.0 TFSI quattro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 510 litros",
+  "f": "2021-09-16",
+  "l": "https://www.autoblog.com.uy/2021/09/lanzamiento-audi-q5-sportback.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2021. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Explorer 2.3 EcoBoost Platinum 4WD: equipamiento y baúl",
+  "v": "9 airbags, baúl de 515 litros",
+  "f": "2025-07-03",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-ford-explorer-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda Pilot Elite 3.5 V6 AWD A/T: equipamiento y baúl",
+  "v": "8 airbags",
+  "f": "2026-07-24",
+  "l": "https://www.autoblog.com.uy/5027/05/lanzamiento-honda-pilot-my2026-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLC Coupé 300 4MATIC Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 545 litros",
+  "f": "2023-04-26",
+  "l": "https://www.autoblog.com.uy/2023/04/lanzamiento-mercedes-benz-glc-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Wrangler Unlimited Rubicon 2.0 GME T4 AT8 4WD: equipamiento y baúl",
+  "v": "6 airbags, baúl de 870 litros",
+  "f": "2023-12-08",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-jeep-wrangler-unlimited-jl.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Grand Cherokee Limited 3.6 V6 AT8 4WD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 487 litros",
+  "f": "2023-12-14",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-jeep-grand-cherokee.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Grand Cherokee L Limited 3.6 V6 AT8 4WD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 487 litros",
+  "f": "2023-12-14",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-jeep-grand-cherokee.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi Q7 45 TFSI 2.0 MHEV quattro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 295 litros",
+  "f": "2024-06-12",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-audi-q7-my2025-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Macan T 2.0 turbo PDK: equipamiento y baúl",
+  "v": "6 airbags, baúl de 488 litros",
+  "f": "2025-04-16",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-porsche-macan-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Bronco Badlands 2.7 EcoBoost 4WD AT10: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-01-14",
+  "l": "https://www.autoblog.com.uy/2026/01/lanzamiento-ford-bronco.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X3 M50 xDrive 3.0 T M Sport Pro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 570 litros",
+  "f": "2025-01-10",
+  "l": "https://www.autoblog.com.uy/2025/01/lanzamiento-bmw-x3.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Jeep Grand Cherokee L Summit Reserve 3.6 V6 AT8 4WD: equipamiento y baúl",
+  "v": "7 airbags, baúl de 487 litros",
+  "f": "2024-05-07",
+  "l": "https://www.autoblog.com.uy/2024/05/lanzamiento-jeep-grand-cherokee-l.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi Q7 55 TFSI 3.0 MHEV quattro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 295 litros",
+  "f": "2024-06-12",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-audi-q7-my2025-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLE 450 4MATIC AMG Line Coupé: equipamiento y baúl",
+  "v": "9 airbags, baúl de 655 litros",
+  "f": "2022-08-26",
+  "l": "https://www.autoblog.com.uy/2022/08/lanzamiento-mercedes-benz-gle-450.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi Q7 55 TFSI 3.0 MHEV S line quattro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 295 litros",
+  "f": "2024-06-12",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-audi-q7-my2025-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X7 xDrive40i Urban 3.0: equipamiento y baúl",
+  "v": "6 airbags, baúl de 326 litros",
+  "f": "2022-12-26",
+  "l": "https://www.autoblog.com.uy/2022/12/lanzamiento-bmw-x7-lci-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLE 450 Plus 4MATIC: equipamiento y baúl",
+  "v": "9 airbags, baúl de 630 litros",
+  "f": "2022-04-26",
+  "l": "https://www.autoblog.com.uy/2022/04/lanzamiento-mercedes-benz-gle-450.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Macan S 2.9 V6 bi-turbo PDK: equipamiento y baúl",
+  "v": "6 airbags, baúl de 488 litros",
+  "f": "2025-04-16",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-porsche-macan-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi Q8 55 TFSI 3.0 MHEV quattro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 605 litros",
+  "f": "2024-08-27",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-audi-q8-my2025-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X7 xDrive40i Excellence 3.0: equipamiento y baúl",
+  "v": "6 airbags, baúl de 326 litros",
+  "f": "2022-12-26",
+  "l": "https://www.autoblog.com.uy/2022/12/lanzamiento-bmw-x7-lci-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW X7 xDrive40i M Sport 3.0: equipamiento y baúl",
+  "v": "6 airbags, baúl de 326 litros",
+  "f": "2022-12-26",
+  "l": "https://www.autoblog.com.uy/2022/12/lanzamiento-bmw-x7-lci-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Porsche Macan GTS 2.9 V6 bi-turbo PDK: equipamiento y baúl",
+  "v": "6 airbags, baúl de 488 litros",
+  "f": "2025-04-16",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-porsche-macan-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz GLS 450 4MATIC: equipamiento y baúl",
+  "v": "9 airbags, baúl de 355 litros",
+  "f": "2025-04-09",
+  "l": "https://www.autoblog.com.uy/2025/04/lanzamiento-mercedes-benz-gls-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Staria HEV Safe 1.6 T-GDi A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-08-13",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-staria-hev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Staria HEV Limited 1.6 T-GDi A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-08-13",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-staria-hev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Hyundai Staria HEV Ultimate 1.6 T-GDi A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-08-13",
+  "l": "https://www.autoblog.com.uy/5027/06/lanzamiento-hyundai-staria-hev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia Carnival HEV EX Plus 1.6 T-GDi A/T: equipamiento y baúl",
+  "v": "8 airbags",
+  "f": "2025-09-18",
+  "l": "https://www.autoblog.com.uy/2025/09/lanzamiento-kia-carnival-hev.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Kia Carnival EX Plus 3.5 V6 A/T: equipamiento y baúl",
+  "v": "8 airbags",
+  "f": "2024-12-23",
+  "l": "https://www.autoblog.com.uy/2024/12/lanzamiento-kia-carnival-restyling.html",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -19049,6 +44801,16 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Renault Oroch Cargo Pro 1.6 SCe M/T 2WD: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2026-09-09",
+  "l": "https://www.autoblog.com.uy/2026/09/lanzamiento-renault-oroch-cargo-pro.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
   "n": "Fiat Strada Volcano Cabina Doble 1.3 CVT: equipamiento y baúl",
   "v": "4 airbags",
   "f": "2023-10-20",
@@ -19073,6 +44835,26 @@ const FUENTES = [
   "v": "2 airbags",
   "f": "2022-06-06",
   "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Strada Ultra Cabina Doble Turbo 200 1.0 CVT: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2024-04-08",
+  "l": "https://www.autoblog.com.uy/2024/04/lanzamiento-fiat-strada-turbo-200-10-cvt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Strada Ultra Cabina Doble Turbo 200 1.0 CVT: Latin NCAP",
+  "v": "1 de 5",
+  "f": "2022",
+  "l": "https://www.latinncap.com/es/resultado/fiat-strada-cabina-simple-2-airbags",
   "t": "mercado",
   "d": false,
   "o": ""
@@ -19139,6 +44921,36 @@ const FUENTES = [
  },
  {
   "g": "Equipamiento",
+  "n": "Chevrolet Montana RS 1.2 Turbo A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-11-10",
+  "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chevrolet-montana-my2027.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Chevrolet Montana RS 1.2 Turbo A/T: Latin NCAP",
+  "v": "3 de 5",
+  "f": "2024",
+  "l": "https://www.latinncap.com/es/resultado/chevrolet-montana-6-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Renault Oroch Intens Outsider 1.3 TCe CVT 2WD: equipamiento y baúl",
+  "v": "2 airbags",
+  "f": "2022-06-06",
+  "l": "https://www.autoblog.com.uy/2022/06/lanzamiento-renault-oroch-my2022.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
   "n": "Fiat Toro Freedom 1.3 T270 A/T: equipamiento y baúl",
   "v": "6 airbags",
   "f": "2024-04-08",
@@ -19173,6 +44985,456 @@ const FUENTES = [
   "v": "4 de 5 adultos y 4 de 5 niños",
   "f": "2018",
   "l": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Frontier C/S S 4x2 2.5 M/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nissan Frontier C/S S 4x2 2.5 M/T: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Frontier C/D S 4x2 2.5 M/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nissan Frontier C/D S 4x2 2.5 M/T: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Fiat Toro Ultra 1.3 T270 AT6 FWD: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-05-18",
+  "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-fiat-toro-my2026-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Fiat Toro Ultra 1.3 T270 AT6 FWD: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2018",
+  "l": "https://www.latinncap.com/es/resultado/fiat-toro-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Frontier C/D SE 4x2 2.5 M/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nissan Frontier C/D SE 4x2 2.5 M/T: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Nissan Frontier C/D XE 4x2 2.5 A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-10-08",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-nissan-frontier-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nissan Frontier C/D XE 4x2 2.5 A/T: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Maverick XLT 2.0 EcoBoost AWD AT8: equipamiento y baúl",
+  "v": "7 airbags",
+  "f": "2025-06-04",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-ford-maverick-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Estrellas de seguridad",
+  "n": "Nissan Frontier C/D PRO-4X 4x4 2.5 A/T: Latin NCAP",
+  "v": "4 de 5 adultos y 4 de 5 niños",
+  "f": "2019",
+  "l": "https://www.latinncap.com/es/resultado/nissan-frontier-np300-navara-double-cabs-2-airbags",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "RAM Rampage Rebel 2.0 GME T4 AT9 4x4: equipamiento y baúl",
+  "v": "7 airbags",
+  "f": "2024-05-27",
+  "l": "https://www.autoblog.com.uy/2024/05/lanzamiento-ram-rampage-rebel-20-gme-t4.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Maverick Lariat 2.0 EcoBoost AWD AT8: equipamiento y baúl",
+  "v": "7 airbags",
+  "f": "2025-06-04",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-ford-maverick-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Maverick Lariat 2.5 Hybrid AWD eCVT: equipamiento y baúl",
+  "v": "7 airbags",
+  "f": "2025-06-04",
+  "l": "https://www.autoblog.com.uy/2025/06/lanzamiento-ford-maverick-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Maverick Tremor 2.0 EcoBoost 4WD AT8: equipamiento y baúl",
+  "v": "7 airbags",
+  "f": "2025-12-16",
+  "l": "https://www.autoblog.com.uy/2025/12/lanzamiento-ford-maverick-tremor-20.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "RAM Rampage R/T 2.0 GME T4 AT9 4x4: equipamiento y baúl",
+  "v": "7 airbags",
+  "f": "2023-12-28",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-ram-rampage.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda Ridgeline RTL 3.5 V6 AWD A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-10-22",
+  "l": "https://www.autoblog.com.uy/2025/10/lanzamiento-honda-ridgeline-my2026.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda Ridgeline Sport 3.5 V6 AWD A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-10-30",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-honda-ridgeline-sport.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Chevrolet Silverado LT Trail Boss Z71 5.3 V8 4x4 A/T: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2024-08-02",
+  "l": "https://www.autoblog.com.uy/2024/08/lanzamiento-chevrolet-silverado-lt.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "RAM 1500 Black Express 3.6 V6 eTorque A/T 4x4: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2026-11-11",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-ram-1500-black-express.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "RAM 1500 Big Horn Black Edition 3.6 V6 eTorque A/T 4x4: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-02-07",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-ram-1500-my2025-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford F-150 3.5 V6 EcoBoost Lariat: equipamiento y baúl",
+  "v": "8 airbags",
+  "f": "2021-09-23",
+  "l": "https://www.autoblog.com.uy/2021/09/lanzamiento-ford-f-150.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2021. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "RAM 1500 Laramie 3.0 Hurricane SST SO A/T 4x4: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-02-07",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-ram-1500-my2025-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford F-150 Raptor 3.5 V6 EcoBoost High-Output: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2021-11-18",
+  "l": "https://www.autoblog.com.uy/2021/11/lanzamiento-ford-f-150-raptor.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2021. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "RAM 1500 RHO 3.0 Hurricane SST HO A/T 4x4: equipamiento y baúl",
+  "v": "6 airbags",
+  "f": "2025-02-07",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-ram-1500-my2025-restyling.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Cooper Cabrio S Classic 2.0 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 215 litros",
+  "f": "2025-02-18",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-mini-cooper-cabrio-f67.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI John Cooper Works 2.0 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 210 litros",
+  "f": "2025-02-17",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-mini-john-cooper-works-f66.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru WRX Sedán 2.4i High EyeSight M/T AWD (HF): equipamiento y baúl",
+  "v": "9 airbags",
+  "f": "2024-11-05",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-subaru-wrx-sedan-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "MINI Cooper Cabrio S John Cooper Works Trim 2.0 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 215 litros",
+  "f": "2025-02-18",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-mini-cooper-cabrio-f67.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru WRX Sedán 2.4i tS EyeSight M/T AWD (RW): equipamiento y baúl",
+  "v": "9 airbags",
+  "f": "2024-11-05",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-subaru-wrx-sedan-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz CLE 200 4MATIC Coupé Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 420 litros",
+  "f": "2023-11-13",
+  "l": "https://www.autoblog.com.uy/2023/11/lanzamiento-mercedes-benz-cle-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Honda Civic Type R 2.0 T M/T: equipamiento y baúl",
+  "v": "10 airbags, baúl de 410 litros",
+  "f": "2023-12-18",
+  "l": "https://www.autoblog.com.uy/2023/12/lanzamiento-honda-civic-type-r.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Subaru WRX Sedán 2.4i tS EyeSight CVT AWD (QF): equipamiento y baúl",
+  "v": "9 airbags",
+  "f": "2024-11-05",
+  "l": "https://www.autoblog.com.uy/2024/11/lanzamiento-subaru-wrx-sedan-my2025.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz CLE 300 4MATIC Coupé Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 420 litros",
+  "f": "2023-11-13",
+  "l": "https://www.autoblog.com.uy/2023/11/lanzamiento-mercedes-benz-cle-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz CLE 200 4MATIC Cabrio Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 385 litros",
+  "f": "2024-06-19",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-mercedes-benz-cle-cabrio.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW 420i Cabrio Sport 2.0 T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 385 litros",
+  "f": "2023-05-16",
+  "l": "https://www.autoblog.com.uy/2023/05/lanzamiento-bmw-420i-cabrio.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz CLE 300 4MATIC Cabrio Avantgarde: equipamiento y baúl",
+  "v": "7 airbags, baúl de 385 litros",
+  "f": "2024-06-19",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-mercedes-benz-cle-cabrio.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz CLE 300 4MATIC Coupé AMG Line: equipamiento y baúl",
+  "v": "7 airbags, baúl de 420 litros",
+  "f": "2023-11-13",
+  "l": "https://www.autoblog.com.uy/2023/11/lanzamiento-mercedes-benz-cle-coupe.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW 420i Cabrio M Sport 2.0 T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 385 litros",
+  "f": "2023-05-16",
+  "l": "https://www.autoblog.com.uy/2023/05/lanzamiento-bmw-420i-cabrio.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2023. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Mercedes-Benz CLE 300 4MATIC Cabrio AMG Line: equipamiento y baúl",
+  "v": "7 airbags, baúl de 385 litros",
+  "f": "2024-06-19",
+  "l": "https://www.autoblog.com.uy/2024/06/lanzamiento-mercedes-benz-cle-cabrio.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Ford Mustang GT Performance 5.0 V8 AT10: equipamiento y baúl",
+  "v": "7 airbags, baúl de 382 litros",
+  "f": "2025-07-02",
+  "l": "https://www.autoblog.com.uy/2025/07/lanzamiento-ford-mustang-gt-performance.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "Audi RS 3 Sedán 2.5 TFSI quattro: equipamiento y baúl",
+  "v": "6 airbags, baúl de 321 litros",
+  "f": "2025-02-18",
+  "l": "https://www.autoblog.com.uy/2025/02/lanzamiento-audi-rs-3-sedan-facelift.html",
+  "t": "mercado",
+  "d": false,
+  "o": ""
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW M4 Competition Cabrio M xDrive 3.0 T: equipamiento y baúl",
+  "v": "4 airbags, baúl de 385 litros",
+  "f": "2022-08-04",
+  "l": "https://www.autoblog.com.uy/2022/08/lanzamiento-bmw-m4-competition-cabrio.html",
+  "t": "mercado",
+  "d": false,
+  "o": "La nota es de 2022. El equipamiento pudo cambiar."
+ },
+ {
+  "g": "Equipamiento",
+  "n": "BMW M3 Competition Touring M xDrive 3.0 T: equipamiento y baúl",
+  "v": "6 airbags, baúl de 500 litros",
+  "f": "2026-10-26",
+  "l": "https://www.autoblog.com.uy/2026/10/lanzamiento-bmw-m3-competition-m-xdrive.html",
   "t": "mercado",
   "d": false,
   "o": ""

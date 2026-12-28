@@ -38,7 +38,7 @@ G=dict(tc=v('tc_usd_uyu'),ui=v('ui_uyu'),fechaTc='24/12/2026',dolarSucive=v('pat
  usado=dict(ur=u('ur_valor'),tramites=203,revision=150,informeBateria=100,honorario=2,iva=22,seguroMin=22000,seguroViejo=20000,kmAnio=15000,descuento=.93,degradacion=v('degradacion'),
   tasas=dict(USD=u('usado_bbva_usd'),UI=u('usado_bbva_ui'),UYU=u('usado_bbva_uyu')),mant=dict(ev=[.012,.02,.031],na=[.03,.05,.066]),cortes=[80000,160000]),
  empadronar=round(200+v('empadronar_2027')/v('tc_usd_uyu')))
-SEG=dict(citycar='Citycar',hatch='Hatchback',sedan='Sedán',suv_chico='SUV chico',suv='SUV',pickup='Pickup')
+SEG=dict(citycar='Citycar',hatch='Hatchback',sedan='Sedán',suv_chico='SUV chico',suv='SUV',van='Familiar grande',pickup='Pickup',deportivo='Deportivo')
 AU=dict(ev=[],na=[])
 segP=['citycar','citycar','hatch','suv_chico','suv']
 for p,sg in zip(P,segP):
@@ -56,9 +56,36 @@ for a in W['autos']:
 import nuevos as NV
 for x in NV.NUEVOS:
     x['auto']['seg']=SEG[x['seg']];AU[x['k']].append(x['auto'])
+# ---- puesta al día: precios de la lista de diciembre y consumos que ya midió Autoblog ----
+import nuevos2 as N2
+PRECIO=dict(kardian_evo=24800,kardian=27000,kardian_iconic=28000,duster=24500,duster_cvt=24990,oroch_cargo=19990,oroch_zen=21900,oroch_outsider=24490,oroch=25990,tera_trend=20990,tera_comf=24990,tera=26990,tera_outfit=27990,tcross=29490,saveiro_cd=17990,virtus_comf=28990)
+CONS={'Fiat 600e':'fiat600e','Jeep Avenger Summit':'avenger_ev','BYD Sealion 7 EV AWD':'sealion7','Hyundai Elexio Limited FWD':'elexio','Toyota bZ4X Limited 2WD':'bz4x','Arcfox T1 Extra Full':'-arcfoxt1','Lynk & Co 02 Halo':'-lynk02','Honda WR-V EX-L':'wrvexl -wrv -wrvsport','Honda HR-V EX-L 1.5':'hrv','Citroën Basalt 1.0 Turbo':'basalt','Chevrolet Montana Premier':'montanapre -montana -montanalt','Nissan Versa 1.6 Exclusive':'-versa -versaadv -versasense -versadrive','Chevrolet Sonic RS':'-sonic','Volkswagen Saveiro Cabina Doble':'saveiro_cd -saveiro'}
+CMN={};DEL={a['id']:(a,o) for a,o,_ in CAT};NVI={x['auto']['id']:x for x in NV.NUEVOS}
+for i,p in PRECIO.items():
+    if i in DEL: a,o=DEL[i]; a.update(precio=p,precio_link=NV.AB,precio_fecha='2026-12'); o['precio']=p
+    else: x=NVI[i]; x['auto']['precio']=p; x.update(pl=NV.AB,pf='2026-12',pn='')
+def medir(i,c,q,u,f,otra): # pasa un auto a consumo medido; `otra` es el nombre del que se midió, si no es la misma versión
+    c,q=round(c,1),round(q,1); CMN[i]='otra' if otra else 'este'; nota=f'Medido en otra versión: {otra}.' if otra else 'Medido por Autoblog.'; av='Consumo m'+nota[1:] if otra else ''; t='estimado' if otra else 'mercado'
+    if i in DEL:
+        a,o=DEL[i]; a.update(consumo_link=u,consumo_fecha=f,tipo_dato=t,veredicto='ok'); o.update(ciudad=c,ruta=q,aviso=av); CAT[[z[1]['id'] for z in CAT].index(i)]=(a,o,False)
+    else: x=NVI[i]; x['auto'].update(ciudad=c,ruta=q,aviso=av); x.update(cl=u,cf=f,ct=t,cn=nota)
+for t,ids in CONS.items():
+    p=N2.prueba(t)
+    for i in ids.split(): medir(i.lstrip('-'),p['c'],p['r'],p['u'],p['f'],N2.corto(p['t']) if i[0]=='-' else '')
+# ---- el resto de la lista de precios ----
+def existe(m,n,p):
+    f=lambda a:N2.norm(a['nombre'])
+    return any(a['precio']==p and ((N2.norm(m)[:4] in f(a) and N2.norm(n.split()[0])[:4] in f(a)) or N2.norm(n)[:7] in f(a)) for k in AU for a in AU[k])
+N2.KARD=(lambda x:('x',x['auto']['ciudad'],x['auto']['ruta'],x['cn'],x['cl'],x['cf']))(NVI['kardian_iconic'])
+N2.armar(existe)
+for x in N2.volcar(): x['auto']['seg']=SEG[x['seg']]; AU[x['k']].append(x['auto']); NV.NUEVOS.append(x); CMN.update({x['auto']['id']:N2.CMED[x['auto']['id']]} if x['k']=='ev' else {})
+NVI={x['auto']['id']:x for x in NV.NUEVOS}
+for u,f,n,c,q,ig,ot in N2.MED:
+    for i in ig.split(): medir(i,float(c),float(q),N2.BL+u+'.html',f,'')
+    for i in ot.split(): medir(i,float(c),float(q),N2.BL+u+'.html',f,n)
 for a in AU['na']:
     if a['id']=='yariscross': a['seg']=SEG['suv_chico']
-AVISO={'tera':'El precio es de setiembre de 2025. Confirmalo.','yariscross':'El precio es de marzo de 2026. Confirmalo.','model3':'Precio estimado por Tesla para entregas desde el 1/1/2027. Antes era USD 38.240.','kwid':'Tiene caja manual y viene menos equipado que los eléctricos de su tamaño.',
+AVISO={'yariscross':'El precio es de marzo de 2026. Confirmalo.','model3':'Precio estimado por Tesla para entregas desde el 1/1/2027. Antes era USD 38.240.','kwid':'Tiene caja manual y viene menos equipado que los eléctricos de su tamaño.',
  'onix':'Su consumo en ciudad va de 9,4 a 15,6 km por litro según quién lo midió. Usamos el que gasta menos.','yuanpro':'Hay fuentes que dan hasta USD 27.990.','ex5':'Podría subir entre USD 1.200 y 1.800 por el IMESI a eléctricos desde el 1/1/2027.',
  'ev3':'Podría subir por el IMESI a eléctricos desde el 1/1/2027.','mg4':'Es la versión de dos motores, que gasta más. Podría subir por el IMESI desde el 1/1/2027.'}
 for k in AU:
@@ -66,6 +93,9 @@ for k in AU:
         t=AVISO.get(a['id'],'') or a.get('aviso','')
         if any(o['id']==a['id'] and i for _,o,i in CAT): t='Consumo estimado a partir de la medición de Brasil.'
         a['aviso']=t
+    # Las pickup se venden como utilitarios y su precio de lista puede llevar un beneficio que no es para todos
+    for a in AU[k]:
+        if a['seg']==SEG['pickup']: a['aviso']=(a['aviso']+' El precio puede incluir un descuento de IMESI para empresas. Confirmalo.').strip()
     AU[k].sort(key=lambda a:(list(SEG.values()).index(a['seg']),a['precio']))
 base=dict(km=1000,ciudad=70,casa=85,lenta=10,rapida=5,horario='valle',anios=5,curva='base',nafta=v('nafta_super95'),alzaNafta=v('aumento_nafta_anual'),alzaLuz=v('aumento_electricidad_anual'),precioLenta=v('publica_ac_efectivo'),precioRapida=v('publica_dc_efectivo'),perdidaCasa=v('perdida_casa_sugerida'),
  dolar=v('devaluacion_anual'),inflacion=v('inflacion_esperada_2027'),tc=v('tc_usd_uyu'),ajusteConsumo=0,cargador=None,cambiaBateria=False,bateriaAnio=8,bateriaCosto=None)
@@ -73,15 +103,16 @@ E=[dict(id='poco',nombre='Uso poco',txt='500 km por mes, casi todo ciudad',set=d
  dict(id='normal',nombre='Uso normal',txt='1.000 km por mes, ciudad y algo de ruta',set=dict(km=1000,ciudad=70,casa=85,lenta=10,rapida=5,anios=5,curva='base')),
  dict(id='mucho',nombre='Uso mucho',txt='5.000 km por mes, tipo Uber o taxi',set=dict(km=5000,ciudad=90,casa=60,lenta=15,rapida=25,anios=5,curva='pesimista'))]
 # ---- equipamiento, estrellas y autonomía declarada (extra.json) ----
-EX=json.load(open('investigacion/extra.json'))
+EX=json.load(open('investigacion/extra.json'));DL={i:dict(u=d[2],f=d[3]) for i,d in N2.DEC.items()}
+for i,d in N2.DEC.items(): EX.setdefault(i,{})['dec']=[[d[0],d[1]]]
 OTRA={'ex2pro','ora5m','mgs5c','mgs5','seagull','seagullgsi'}; ESTE={'ex2','yuanpro','ex5','mgs5lr','model3','aionvmax'}
 def medido(i,t,n): return 'este' if i in ESTE else 'otra' if i in OTRA or 'otra versi' in n or 'Usamos el del' in n else 'este' if t=='mercado' else 'est'
 CM={o['id']:medido(o['id'],'estimado' if a['tipo_dato']=='estimado' else 'mercado','Medido en otra versión' if a['tipo_dato']=='estimado' else '') for a,o,_ in CAT if 'kwh' in o}
-CM.update({x['auto']['id']:medido(x['auto']['id'],x['ct'],x['cn']) for x in NV.NUEVOS if x['k']=='ev'})
+CM.update({x['auto']['id']:medido(x['auto']['id'],x['ct'],x['cn']) for x in NV.NUEVOS if x['k']=='ev'});CM.update(CMN)
 for k in AU:
     for a in AU[k]:
         a.update(EX.get(a['id'],{}))
-        if k=='ev': a['cm']=medido(a['id'],'','') if a['id'] in OTRA|ESTE else CM[a['id']]
+        if k=='ev': a['cm']=medido(a['id'],'','') if a['id'] in OTRA|ESTE and a['id'] not in CMN else CM[a['id']]
 j=lambda o:json.dumps(o,ensure_ascii=False,indent=1)
 open('../datos.js','w').write('/* Valores investigados el 27/12/2026 */\nconst AUTOS = '+j(AU)+';\nconst PARES = '+j([dict(titulo=p['titulo'],ev=p['ev']['id'],na=p['na']['id']) for p in P])+';\nconst G = '+j(G)+';\nconst BASE = '+j(base)+';\nconst ESCENARIOS = '+j(E)+';\n')
 
@@ -143,7 +174,7 @@ def porl(o,ev): # el valor como se muestra y, entre paréntesis, como lo publica
     u='kWh' if ev else 'litro'
     return f"{k1(o['ciudad'])} y {k1(o['ruta'])} km por {u} ({nf(o['ciudad'])} y {nf(o['ruta'])} {'kWh' if ev else 'L'}/100 km)"
 for a,o,inm in CAT:
-    F.append(dict(g='Autos',n=f"{o['nombre']}: precio de lista 0 km",v=f"USD {nf(a['precio'])}",f=str(a['precio_fecha']),l=a['precio_link'],t='estimado' if a['id']=='model3' else 'mercado',d=False,o={'tera':'Precio viejo, sin confirmar.','yariscross':'Precio viejo, sin confirmar.','model3':'Estimado por Tesla para 2027.'}.get(a['id'],'')))
+    F.append(dict(g='Autos',n=f"{o['nombre']}: precio de lista 0 km",v=f"USD {nf(a['precio'])}",f=str(a['precio_fecha']),l=a['precio_link'],t='estimado' if a['id']=='model3' else 'mercado',d=False,o={'yariscross':'Precio viejo, sin confirmar.','model3':'Estimado por Tesla para 2027.'}.get(a['id'],'')))
     F.append(dict(g='Autos',n=f"{o['nombre']}: consumo en ciudad y en ruta",v=porl(o,'kwh' in o),f=str(a['consumo_fecha']),l=a['consumo_link'],t='estimado' if inm or a['tipo_dato']=='estimado' else 'mercado',d=True,
       o=(f"INMETRO, de Brasil, da {k1(a['ciudad'])} y {k1(a['ruta'])} km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas." if inm else 'No se pudo volver a abrir para confirmarlo.' if a['veredicto']=='no_confirmado' and a['id'] not in('tera','yariscross') else 'Medido en otra versión o año.' if a['tipo_dato']=='estimado' and a['id'] not in('tera','model3') else '')))
 for x in NV.NUEVOS:
@@ -177,6 +208,7 @@ for k in AU:
         q,nc=a.get('eq'),a.get('nc')
         if q: F.append(dict(g='Equipamiento',n=f"{a['nombre']}: equipamiento y baúl",v=', '.join([f"{q['a']} airbags"]+([f"baúl de {q['b']} litros"] if q['b'] else [])),f=q['f'],l=q['u'],t='mercado',d=False,o=q.get('v','')))
         if nc: F.append(dict(g='Estrellas de seguridad',n=f"{a['nombre']}: {'Latin' if nc['o']=='L' else 'Euro'} NCAP",v=f"{nc['e'][0]} de 5"+(f" adultos y {nc['e'][1]} de 5 niños" if len(nc['e'])>1 else ''),f=str(nc['a']),l=nc['u'],t='mercado',d=False,o=nc.get('t','')))
+        q=q or DL.get(a['id'])
         if a.get('dec') and q: F.append(dict(g='Autonomía declarada',n=f"{a['nombre']}: autonomía que declara la marca",v=', '.join(f"{x} km {c}".strip() for x,c in a['dec']),f=q['f'],l=q['u'],t='mercado',d=False,o='Una fuente dice ciclo CLTC y otra NEDC.' if a['id'] in('seagull','seagullgsi') else ''))
 open('../datos.js','a').write('const FUENTES = '+j(F)+';\n')
 print(len(F))

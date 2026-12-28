@@ -1,0 +1,4742 @@
+{
+"ARCFOX": {
+"n": 3,
+"g": "5 años o 150.000 km (8 años o 200.000 km para la batería).",
+"x": [
+[
+"T1 Full (42,3 kWh)",
+23990
+],
+[
+"T1 Extra Full (42,3 kWh)",
+25650
+],
+[
+"αS5 Air (65 kWh)",
+39950
+]
+]
+},
+"AUDI": {
+"n": 33,
+"g": "5 años o 100.000 km.",
+"x": [
+[
+"A3 Sportback 35 TFSI 1.4 tiptronic",
+55600
+],
+[
+"A3 Sportback Advanced 35 TFSI 1.4 tiptronic",
+60500
+],
+[
+"A3 Sportback Advanced Plus 35 TFSI 1.4 tiptronic",
+65900
+],
+[
+"A3 Sportback S line 35 TFSI 1.4 tiptronic",
+68000
+],
+[
+"A3 Sportback S line Plus 35 TFSI 1.4 tiptronic",
+71000
+],
+[
+"S3 Sportback 2.0 TFSI quattro S tronic",
+113600
+],
+[
+"A3 Sedán 35 TFSI 1.4 tiptronic",
+58000
+],
+[
+"A3 Sedán Advanced 35 TFSI 1.4 tiptronic",
+63000
+],
+[
+"A3 Sedán S line 35 TFSI 1.4 tiptronic",
+69500
+],
+[
+"S3 Sedán 2.0 TFSI quattro S tronic",
+114600
+],
+[
+"RS 3 Sedán 2.5 TFSI quattro S tronic",
+161100
+],
+[
+"A6 Sportback e-tron Performance (100 kWh)",
+118000
+],
+[
+"S e-tron GT quattro (105 kWh)",
+175000
+],
+[
+"RS e-tron GT Performance quattro (105 kWh)",
+224000
+],
+[
+"Q3 Advanced 1.4 TFSI S tronic",
+68000
+],
+[
+"Q3 Advanced Plus 1.4 TFSI S tronic",
+76000
+],
+[
+"Q3 Sportback S line 1.4 TFSI S tronic",
+84000
+],
+[
+"Q5 2.0 TFSI S tronic",
+81700
+],
+[
+"Q5 Advanced 2.0 TFSI quattro S tronic",
+93900
+],
+[
+"Q5 S line 2.0 TFSI quattro S tronic",
+106400
+],
+[
+"Q5 S line Plus 2.0 TFSI e-hybrid quattro S tronic",
+116000
+],
+[
+"SQ5 3.0 TFSI quattro S tronic",
+172000
+],
+[
+"Q5 Sportback S line 2.0 TFSI quattro S tronic",
+111000
+],
+[
+"SQ5 Sportback 3.0 TFSI quattro S tronic",
+178000
+],
+[
+"Q7 45 TFSI 2.0 MHEV tiptronic quattro",
+140900
+],
+[
+"Q7 55 TFSI 3.0 MHEV tiptronic quattro",
+174800
+],
+[
+"Q7 55 TFSI 3.0 MHEV S line tiptronic quattro",
+190900
+],
+[
+"Q8 55 TFSI 3.0 MHEV S tronic quattro",
+212000
+],
+[
+"RS Q8 Performance 4.0 TFSI tiptronic quattro",
+312000
+],
+[
+"Q6 e-tron Advanced (83 kWh)",
+69900
+],
+[
+"Q6 e-tron quattro (100 kWh)",
+94900
+],
+[
+"Q6 Sportback e-tron performance (100 kWh)",
+84900
+],
+[
+"Q6 Sportback e-tron quattro (100 kWh)",
+99900
+]
+]
+},
+"AVANTIER": {
+"n": 2,
+"g": "4 años o 60.000 km. (6 años o 100.000 km para la batería).",
+"x": [
+[
+"EX Full (13,8 kWh)",
+9990
+],
+[
+"EX Extra-Full (13,8 kWh)",
+10990
+]
+]
+},
+"AVATR": {
+"n": 5,
+"g": "5 años o 150.000 km (8 años o 150.000 km para la batería)",
+"x": [
+[
+"07 REEV Max RWD (39,05 kWh)",
+59990
+],
+[
+"07 REEV Ultra AWD (39,05 kWh)",
+65990
+],
+[
+"11 Long Range RWD (90 kWh)",
+69990
+],
+[
+"11 Ultra Long Range 5 plazas AWD (116 kWh)",
+78990
+],
+[
+"11 Ultra Long Range 4 plazas AWD (116 kWh)",
+79990
+]
+]
+},
+"BAIC": {
+"n": 5,
+"g": "6 años o 120.000 km. ( 8 años o 150.000 km para la batería y motor eléctrico).",
+"x": [
+[
+"EU5 (48,30 kWh)",
+26990
+],
+[
+"X55e 1.5 Comfort",
+27990
+],
+[
+"X55e 1.5 Luxury",
+29990
+],
+[
+"BJ30e 1.5T DHT 2WD",
+38900
+],
+[
+"BJ30e 1.5T DHT AWD",
+41900
+]
+]
+},
+"BAW": {
+"n": 8,
+"g": "3 años o 50.000 km (Pony, L7 y Truck) o 3 años o 100.000 km (V70). Batería: 5 años sin límite de kilometraje (Pony, L7 y Truck) o 6 años o 120.000 km (V70 ).",
+"x": [
+[
+"Pony Cargo EV (13,7 kWh)",
+10990
+],
+[
+"Pony EV (13,7 kWh)",
+11990
+],
+[
+"E7 EV (18,72 kWh)",
+12990
+],
+[
+"E7 Pro (22,29 kWh)",
+14490
+],
+[
+"Truck Pick-Up (15,12 kWh)",
+13990
+],
+[
+"Truck Box (15,12 kWh)",
+14490
+],
+[
+"MPV EV Furgón (42 kWh)",
+25990
+],
+[
+"V70 EV (41,86 kWh)",
+29900
+]
+]
+},
+"BESTUNE": {
+"n": 12,
+"g": "5 años o 150.000 km. En NAT: 3 años o 150.000 km (5 años o 400.000 km para la batería). En Joy 03: 5 años o 150.000 km (8 años o 150.000 km para la batería). En Xiaoma: 3 años o 100.000 km (5 años o 120.000 km para la batería).",
+"x": [
+[
+"Xiaoma (13,9 kWh)",
+11990
+],
+[
+"T77 Pro 1.5 T Luxury DCT",
+26900
+],
+[
+"T77 Pro 1.5 T Premium DCT",
+27900
+],
+[
+"T77 Pro 1.5 T Honorable DCT",
+34900
+],
+[
+"B70S 1.5 30TD Commander 7DCT",
+31900
+],
+[
+"B70S 1.5 30TD Ares 7DCT",
+33400
+],
+[
+"T90 1.5T Luxury 7DCT",
+26900
+],
+[
+"T90 1.5T Premium 7DCT",
+30900
+],
+[
+"NAT Van (55 kWh)",
+25490
+],
+[
+"NAT Luxury (55 kWh)",
+25990
+],
+[
+"Joy 03 Premium (48,35 kWh)",
+25900
+],
+[
+"Joy 03 Exclusive (61,47 kWh)",
+27900
+]
+]
+},
+"BMW": {
+"n": 90,
+"g": "3 años o 200.000 km (+ 6 años sin límite de kilometraje para la batería en los modelos híbridos).",
+"x": [
+[
+"118 Sport 1.5 T DKG Steptronic",
+59990
+],
+[
+"118 M Sport 1.5 T DKG Steptronic",
+62990
+],
+[
+"M135i xDrive Gran Coupé M Sport 2.0 T DKG Steptronic",
+117990
+],
+[
+"218 Gran Coupé Sport 1.5 T DKG Steptronic",
+65990
+],
+[
+"218 Gran Coupé M Sport 1.5 T DKG Steptronic",
+72990
+],
+[
+"M235 xDrive Gran Coupé M Sport 2.0 T DKG Steptronic",
+127990
+],
+[
+"220i Sport 2.0 T Steptronic Sport",
+85990
+],
+[
+"220i M Sport 2.0 T Steptronic Sport",
+94990
+],
+[
+"M240i xDrive 3.0 T Steptronic Sport",
+129990
+],
+[
+"M2 3.0 T M Steptronic Drivelogic",
+199990
+],
+[
+"330e 2.0 T Street Steptronic",
+73990
+],
+[
+"330e 2.0 T Sport Steptronic",
+85990
+],
+[
+"330e 2.0 T M Sport Steptronic",
+99990
+],
+[
+"M340i xDrive 3.0 T Steptronic Sport",
+151990
+],
+[
+"M3 Competition M xDrive 3.0 T M Steptronic Drivelogic",
+233990
+],
+[
+"M3 Competition Touring M xDrive 3.0 T M Steptronic Drivelogic",
+274990
+],
+[
+"430i Coupé 2.0 T M Sport Steptronic Sport",
+116990
+],
+[
+"M440i Coupé xDrive 3.0 T Steptronic Sport",
+161990
+],
+[
+"420i Cabrio Sport 2.0 T Steptronic Sport",
+109990
+],
+[
+"420i Cabrio M Sport 2.0 T Steptronic Sport",
+130990
+],
+[
+"M440i Cabrio xDrive 3.0 T Steptronic Sport",
+170990
+],
+[
+"i4 Gran Coupé eDrive40 M Sport Pro (83,9 kWh)",
+119990
+],
+[
+"M4 Competition Coupé M xDrive 3.0 T M Steptronic Drivelogic",
+246990
+],
+[
+"M4 Competition Cabrio M xDrive 3.0 T M Steptronic Drivelogic",
+256990
+],
+[
+"530e 2.0 T M Sport Steptronic",
+109990
+],
+[
+"M5 4.4 T M xDrive M Steptronic Drivelogic",
+289990
+],
+[
+"i7 M70 xDrive (112,4 kWh)",
+245990
+],
+[
+"M850i Coupé xDrive 4.4 Steptronic",
+309990
+],
+[
+"X1 xDrive25e City 1.5 T DKG Steptronic",
+68990
+],
+[
+"X1 xDrive25e xLine 1.5 T DKG Steptronic",
+74990
+],
+[
+"X1 xDrive25e xLine Plus 1.5 T DKG Steptronic",
+79990
+],
+[
+"X1 sDrive18i xLine Plus 1.5 T DKG Steptronic",
+80990
+],
+[
+"X1 xDrive25e M Sport Pro 1.5 T DKG Steptronic",
+85990
+],
+[
+"X1 M35i xDrive 2.0 T DKG Steptronic",
+119990
+],
+[
+"iX1 eDrive20 xLine (64,7 kWh)",
+68990
+],
+[
+"iX1 eDrive20 xLine Plus (64,7 kWh)",
+76990
+],
+[
+"iX1 eDrive20 M Sport (64,7 kWh)",
+79990
+],
+[
+"iX1 xDrive30 xLine Plus (64,7 kWh)",
+84990
+],
+[
+"X2 xDrive20i 2.0 T City DKG Steptronic",
+77990
+],
+[
+"X2 xDrive20i 2.0 T M Sport DKG Steptronic",
+95990
+],
+[
+"X2 M35i xDrive 2.0 T DKG Steptronic",
+131990
+],
+[
+"iX2 eDrive20 M Sport (64,8 kWh)",
+59990
+],
+[
+"iX2 eDrive20 M Sport Plus (64,8 kWh)",
+69990
+],
+[
+"iX2 xDrive30 City (64,8 kWh)",
+78990
+],
+[
+"iX2 xDrive30 M Sport (64,8 kWh)",
+89990
+],
+[
+"iX2 xDrive30 M Sport Pro (64,8 kWh)",
+99990
+],
+[
+"X3 20 2.0 T Urban Steptronic",
+79990
+],
+[
+"X3 20 2.0 T xLine Steptronic",
+83990
+],
+[
+"X3 20d xDrive 2.0 T Urban Steptronic",
+86990
+],
+[
+"X3 20d xDrive 2.0 T xLine Steptronic",
+89990
+],
+[
+"X3 20 2.0 T xLine Plus Steptronic",
+94990
+],
+[
+"X3 20 2.0 T M Sport Steptronic",
+100990
+],
+[
+"X3 20d xDrive 2.0 T xLine Plus Steptronic",
+102990
+],
+[
+"X3 20 2.0 T M Sport Pro Steptronic",
+104990
+],
+[
+"X3 30e xDrive 2.0 T xLine Steptronic",
+93990
+],
+[
+"X3 30e xDrive 2.0 T xLine Plus Steptronic",
+106990
+],
+[
+"X3 30e xDrive 2.0 T M Sport Steptronic",
+112990
+],
+[
+"X3 20d xDrive 2.0 T M Sport Pro Steptronic",
+112990
+],
+[
+"X3 30e xDrive 2.0 T M Sport Pro Steptronic",
+116990
+],
+[
+"X3 M50 xDrive 3.0 T M Sport Pro Steptronic",
+161990
+],
+[
+"iX3 40 sDrive Urban (82,6 kWh)",
+69990
+],
+[
+"iX3 40 sDrive Design (82,6 kWh)",
+75990
+],
+[
+"iX3 40 sDrive Design Plus (82,6 kWh)",
+79990
+],
+[
+"iX3 40 sDrive Luxury (82,6 kWh)",
+87990
+],
+[
+"iX3 40 sDrive M Sport (82,6 kWh)",
+94990
+],
+[
+"iX3 40 sDrive M Sport Pro (82,6 kWh)",
+99990
+],
+[
+"iX3 50 xDrive Luxury (108,7 kWh)",
+105990
+],
+[
+"iX3 50 xDrive M Sport (108,7 kWh)",
+111990
+],
+[
+"iX3 50 xDrive M Sport Pro (108,7 kWh)",
+116990
+],
+[
+"X4 xDrive20i xLine 2.0 T Steptronic Sport",
+110990
+],
+[
+"X4 xDrive20i M Sport X 2.0 T Steptronic Sport",
+115990
+],
+[
+"X4 xDrive30i M Sport X 2.0 T Steptronic Sport",
+132990
+],
+[
+"X4 M40i xDrive 3.0 T Steptronic Sport",
+181990
+],
+[
+"X5 xDrive40i xLine Plus 3.0 Steptronic",
+172990
+],
+[
+"X5 xDrive40i M Sport 3.0 Steptronic",
+180990
+],
+[
+"X5 xDrive50e xLine 3.0 T Steptronic",
+188990
+],
+[
+"X5 xDrive50e xLine Plus 3.0 T Steptronic",
+197990
+],
+[
+"X5 xDrive50e M Sport 3.0 T Steptronic",
+203990
+],
+[
+"X5 M60i xDrive 4.4 T Steptronic",
+228990
+],
+[
+"X5 M Competition 4.4 T M xDrive M Steptronic Drivelogic",
+330990
+],
+[
+"X6 xDrive40i M Sport 3.0 Steptronic",
+192990
+],
+[
+"X6 M60i xDrive 4.4 T Steptronic",
+233990
+],
+[
+"X6 M Competition 4.4 T M xDrive M Steptronic Drivelogic",
+340990
+],
+[
+"X7 xDrive40i Urban 3.0 Steptronic",
+197990
+],
+[
+"X7 xDrive40i Excellence 3.0 Steptronic",
+212990
+],
+[
+"X7 xDrive40i M Sport 3.0 Steptronic",
+223990
+],
+[
+"X7 M60i xDrive 4.4 Steptronic",
+282990
+],
+[
+"iX xDrive45 Luxury (94,3 kWh)",
+139990
+],
+[
+"iX xDrive60 M Sport Pro (108 kWh)",
+169990
+],
+[
+"iX M70 xDrive (108 kWh)",
+226990
+]
+]
+},
+"BYD": {
+"n": 24,
+"g": "3 años o 150.000 km (8 años o 150.000 km para la batería).",
+"x": [
+[
+"Seagull EV300 GLi (30,08 kWh)",
+18990
+],
+[
+"Seagull EV380 GSi (38,00 kWh)",
+20990
+],
+[
+"Seagull Surf (43,2 kWh)",
+22990
+],
+[
+"New E2 X GS (45,12 kWh)",
+25990
+],
+[
+"Seal EV520 AWD (82,56 kWh)",
+59990
+],
+[
+"Han EV700 GS FWD (85,4 kWh)",
+69990
+],
+[
+"Han EV600 GS AWD (85,4 kWh)",
+75990
+],
+[
+"Yuan Pro GS (45,12 kWh)",
+25990
+],
+[
+"Yuan Pro X (64,87 kWh)",
+27990
+],
+[
+"Yuan Pro Max (64,87 kWh)",
+29990
+],
+[
+"Yuan Pro DM-i 1.5 GL EHS",
+29990
+],
+[
+"Yuan Pro DM-i 1.5 GS EHS",
+32990
+],
+[
+"Yuan Plus EV480 Luxury (60,48 kWh)",
+31990
+],
+[
+"Song Plus DM-i 1.5T GL EHS",
+38490
+],
+[
+"Song Plus DM-i 1.5T GS EHS",
+39990
+],
+[
+"Song Plus EV GS (71,8 kWh)",
+41990
+],
+[
+"Sealion Blue EV RWD (71,8 kWh)",
+36490
+],
+[
+"Sealion 7 EV AWD (82,5 kWh)",
+46990
+],
+[
+"Ti7 DM-p 1.5T GL AWD (26,6 kWh)",
+57990
+],
+[
+"Ti7 DM-p 1.5T GS AWD (26,6 kWh)",
+59990
+],
+[
+"Atto 8 DM-i 1.5T GL FWD (19 kWh)",
+67990
+],
+[
+"Atto 8 DM-p 1.5T GS AWD (35,6 kWh)",
+73990
+],
+[
+"Shark 1.5 T DMO GL A/T 4WD",
+69490
+],
+[
+"Shark 1.5 T DMO GS A/T 4WD",
+72990
+]
+]
+},
+"CHANGAN": {
+"n": 7,
+"g": "4 años o 100.000 km (8 años o 120.000-150.000 km para la batería en modelos electrificados) .",
+"x": [
+[
+"Lumin EV (17,65 kWh)",
+11990
+],
+[
+"Eado Plus iDD 1.5 PHEV Luxury E-CVT",
+26990
+],
+[
+"Eado Plus iDD 1.5 PHEV Elite E-CVT",
+29990
+],
+[
+"CS55 Plus PHEV 1.5 Luxury E-CVT",
+28990
+],
+[
+"CS55 Plus PHEV 1.5 Elite E-CVT",
+32990
+],
+[
+"Hunter REEV 2.0T Luxury 4x2 A/T",
+39028
+],
+[
+"Hunter REEV 2.0T Elite 4x4 A/T",
+46348
+]
+]
+},
+"CHERY": {
+"n": 12,
+"g": "5 años o 150.000 km (8 años o 150.000 km para la batería en modelos electrificados). En QQ EV: 7 años o 200.000 km (8 años o 200.000 km para la batería).",
+"x": [
+[
+"QQ EV Comfort (42,7 kWh)",
+20990
+],
+[
+"QQ EV Luxury (42,7 kWh)",
+23990
+],
+[
+"Tiggo 2 Pro Comfort 1.5 M/T",
+16990
+],
+[
+"Tiggo 2 Pro Comfort 1.5 CVT",
+21990
+],
+[
+"Tiggo 4 CSH Luxury 1.5 DHT",
+27990
+],
+[
+"Tiggo 4 CSH Premium 1.5 DHT",
+30990
+],
+[
+"Tiggo 7 CSH 1.5T DHT",
+35990
+],
+[
+"M7 1.5T M/T",
+26990
+],
+[
+"M7 1.5T DCT",
+29990
+],
+[
+"Himla 2.3 4x2 M/T",
+33990
+],
+[
+"Himla 2.3 4x4 M/T",
+37990
+],
+[
+"Himla 2.3 4x4 A/T",
+44990
+]
+]
+},
+"CHEVROLET": {
+"n": 37,
+"g": "3 años o 100.000 km.",
+"x": [
+[
+"Onix LT 1.0",
+18990
+],
+[
+"Onix LTZ 1.0 Turbo M/T",
+22490
+],
+[
+"Onix Premier 1.0 Turbo A/T",
+24790
+],
+[
+"Onix RS 1.0 Turbo A/T",
+24990
+],
+[
+"Onix Plus LT 1.0",
+19990
+],
+[
+"Onix Plus LTZ 1.0 Turbo M/T",
+23490
+],
+[
+"Onix Plus Premier 1.0 Turbo A/T",
+25990
+],
+[
+"Groove LT 1.5 M/T",
+23990
+],
+[
+"Groove RS 1.5 M/T",
+25990
+],
+[
+"Sonic Premier 1.0 Turbo A/T",
+26990
+],
+[
+"Sonic RS 1.0 Turbo A/T",
+27990
+],
+[
+"Tracker LT 1.2 Turbo A/T",
+27990
+],
+[
+"Tracker LTZ 1.2 Turbo A/T",
+31990
+],
+[
+"Tracker Premier 1.2 Turbo A/T",
+33790
+],
+[
+"Tracker RS 1.2 Turbo A/T",
+33990
+],
+[
+"Captiva XL LTZ 1.5 T FWD CVT",
+34990
+],
+[
+"Captiva XL Premier 1.5 T FWD CVT",
+36990
+],
+[
+"Equinox 1.5 T RS FWD A/T",
+45990
+],
+[
+"Equinox 1.5 T Premier AWD A/T",
+48990
+],
+[
+"Spark EUV Activ (41,9 kWh)",
+21990
+],
+[
+"Captiva EV Premier (60 kWh)",
+31990
+],
+[
+"Captiva PHEV Premier 1.5 DHT",
+37990
+],
+[
+"Equinox EV eAWD (85 kWh)",
+63990
+],
+[
+"Blazer EV RS (102 kWh)",
+72990
+],
+[
+"Montana LT 1.2 Turbo A/T",
+20990
+],
+[
+"Montana LTZ 1.2 Turbo A/T",
+24990
+],
+[
+"Montana Premier 1.2 Turbo A/T",
+26990
+],
+[
+"Montana RS 1.2 Turbo A/T",
+27490
+],
+[
+"S10 WT 2.8 CTDI 4x2 M/T",
+47568
+],
+[
+"S10 WT 2.8 CTDI 4x4 M/T",
+51990
+],
+[
+"S10 WT 2.8 CTDI 4x4 AT8",
+55990
+],
+[
+"S10 Z71 2.8 CTDI 4x4 AT8",
+59990
+],
+[
+"S10 Trail Boss 2.8 CTDI 4x4 AT8",
+62490
+],
+[
+"S10 High Country 2.8 CTDI 4x4 AT8",
+67990
+],
+[
+"Silverado LT Trail Boss Z71 5.3 V8 4x4 A/T",
+74990
+],
+[
+"Silverado 1500 Crew Cab LTZ 3.0TD L6 Duramax 4x4 A/T",
+94990
+],
+[
+"N400 Max 1.5 M/T",
+18990
+]
+]
+},
+"CITROËN": {
+"n": 13,
+"g": "3 años o 100.000 km. En híbridos y eléctricos (8 años o 160.000 km para la batería).",
+"x": [
+[
+"Ami ëlectric Tonic (5,4 kWh)",
+6990
+],
+[
+"C3 1.0 M/T Live",
+15990
+],
+[
+"C3 1.0 M/T Live Pack",
+16990
+],
+[
+"C3 1.0 M/T Feel",
+17990
+],
+[
+"C3 1.6 16v Feel Pack AT6",
+20990
+],
+[
+"C3 You! 1.0 Turbo 200 CVT",
+22990
+],
+[
+"Basalt 1.0 M/T Live Pack",
+15990
+],
+[
+"Basalt 1.0 M/T Feel",
+16990
+],
+[
+"Basalt 1.6 M/T Feel",
+18990
+],
+[
+"Basalt 1.0 Turbo 200 CVT Shine",
+20990
+],
+[
+"Berlingo Van 1.6 HDI 92 L2",
+35990
+],
+[
+"ë-Berlingo Van (50 kWh)",
+39990
+],
+[
+"Jumpy N1 Pack 2.2 HDI 150 L3H1",
+37900
+]
+]
+},
+"DEEPAL": {
+"n": 5,
+"g": "5 años o 150.000 kilómetros (8 años o 150.000 km en motor eléctrico y batería).",
+"x": [
+[
+"S5 REEV (27,28 kWh)",
+34990
+],
+[
+"S5 BEV (56,12 kWh)",
+34990
+],
+[
+"S7 REEV (31,7 kWh)",
+42990
+],
+[
+"S7 BEV (79,97 kWh)",
+42990
+],
+[
+"G318 REEV AWD (35,1 kWh)",
+54900
+]
+]
+},
+"DFSK": {
+"n": 11,
+"g": "2 años o 50.000 km (utilitarios a combustión); 3 años o 60.000 km para el vehículo y 5 años o 120.000 km para la batería (utilitarios eléctricos); 6 años o 240.000 km (E5 Plus); 3 años o 100.000 km (otros vehículos de pasajeros).",
+"x": [
+[
+"E5 Plus 1.5 Standard",
+36450
+],
+[
+"E5 Plus 1.5 Intelligent",
+38950
+],
+[
+"Serie K01S 1.1 Pick-Up Cabina Simple Larga",
+12700
+],
+[
+"Serie K01S 1.2 Box Largo",
+14990
+],
+[
+"Serie K01S 1.2 Box Reefer -5°C (c/equipo)",
+17990
+],
+[
+"Serie K01S 1.2 Box Reefer -18°C (c/equipo)",
+19500
+],
+[
+"Serie K05S 1.2 Furgón",
+14450
+],
+[
+"Serie C31 1.5 Box",
+15990
+],
+[
+"Serie C32 1.5 Pick-Up Cabina Doble",
+16990
+],
+[
+"Serie C35 1.5 Furgón (con d/h y a/a)",
+17850
+],
+[
+"EC35 EV Van (38,7 kWh)",
+33950
+]
+]
+},
+"DONGFENG (GRUPO BARRIOLA)": {
+"n": 4,
+"g": "3 años o 100.000 km (conjunto mecánico).",
+"x": [
+[
+"Rich 6 2.4 4x2 M/T",
+21490
+],
+[
+"Rich 6 2.5 4x4 M/T Full",
+35900
+],
+[
+"Z9 2.0T AT8 4x4",
+41990
+],
+[
+"Z9 2.3TD AT8 4x4",
+56990
+]
+]
+},
+"DONGFENG (GRUPO FIDOCAR)": {
+"n": 6,
+"g": "7 años o 300.000 km (10 años sin límite de kilometraje para la batería) .",
+"x": [
+[
+"Nammi 330 (31,4 kWh)",
+18990
+],
+[
+"Nammi 330 EU (31,4 kWh)",
+20990
+],
+[
+"Nammi 430 EU (42,3 kWh)",
+22990
+],
+[
+"Vigo E2 (44,94 kWh)",
+25990
+],
+[
+"Vigo E2+ (51,87 kWh)",
+28990
+],
+[
+"Huge HEV 1.5TD e-CVT",
+34990
+]
+]
+},
+"FARIZON": {
+"n": 3,
+"g": "4 años o 100.000 km (5 años o 200.000 km para batería).",
+"x": [
+[
+"V6E -SSTA (39,9 kWh)",
+37990
+],
+[
+"SuperVan 7,92 m³ (88,82 kWh)",
+68310
+],
+[
+"SuperVan 11,22 m³ (88,82 kWh)",
+78068
+]
+]
+},
+"FIAT": {
+"n": 21,
+"g": "3 años o 100.000 km. (8 años o 160.000 km para la batería en modelos electrificados) .",
+"x": [
+[
+"Mobi Like 1.0",
+14390
+],
+[
+"Mobi Trekking 1.0",
+16390
+],
+[
+"Argo Endurance 1.3 M/T",
+17990
+],
+[
+"Argo Trekking 1.3 M/T",
+20990
+],
+[
+"Argo Trekking 1.3 CVT",
+22490
+],
+[
+"Pulse Drive 1.3 M/T",
+23990
+],
+[
+"Pulse Drive 1.3 CVT",
+25990
+],
+[
+"Pulse Impetus T200 1.0 CVT",
+28990
+],
+[
+"Pulse Abarth 1.3 Turbo 270 AT6",
+31690
+],
+[
+"Fastback Audace T200 1.0 CVT",
+26990
+],
+[
+"Fastback Impetus T200 1.0 CVT",
+28990
+],
+[
+"Fastback Abarth 1.3 Turbo 270 AT6",
+33690
+],
+[
+"600e (54 kWh)",
+32990
+],
+[
+"Strada Endurance Cabina Plus 1.3 M/T",
+16490
+],
+[
+"Strada Freedom Cabina Doble 1.3 M/T",
+17990
+],
+[
+"Strada Volcano Cabina Doble 1.3 CVT",
+21290
+],
+[
+"Strada Ultra Cabina Doble Turbo 200 1.0 CVT",
+22990
+],
+[
+"Fiorino Endurance 1.3",
+17490
+],
+[
+"Toro Freedom 1.3 T270 AT6 FWD",
+29990
+],
+[
+"Toro Volcano 1.3 T270 AT6 FWD",
+32990
+],
+[
+"Toro Ultra 1.3 T270 AT6 FWD",
+35990
+]
+]
+},
+"FORD": {
+"n": 19,
+"g": "3 años o 100.000 (Territory, Bronco Sport y Maverick)/5 años o 150.000 km (Ranger)/ 2 años o 50.000 km (F-150).",
+"x": [
+[
+"Mustang GT Performance 5.0 V8 AT10",
+155000
+],
+[
+"Territory Titanium Hybrid 1.5 T 2DHT",
+42990
+],
+[
+"Bronco Sport Big Bend 1.5 EcoBoost 4WD A/T",
+36990
+],
+[
+"Bronco Sport Wildtrak 2.0 EcoBoost 4WD A/T",
+46990
+],
+[
+"Everest Titanium 2.3 GTDi EcoBoost 4WD AT10",
+99990
+],
+[
+"Explorer 2.3 EcoBoost Platinum 4WD SelectShift",
+119990
+],
+[
+"Bronco Badlands 2.7 EcoBoost 4WD AT10",
+159990
+],
+[
+"Maverick XLT 2.0 EcoBoost AWD AT8",
+44990
+],
+[
+"Maverick Lariat 2.0 EcoBoost AWD AT8",
+49990
+],
+[
+"Maverick Lariat 2.5 Hybrid AWD eCVT",
+53490
+],
+[
+"Maverick Tremor 2.0 EcoBoost 4WD AT8",
+56990
+],
+[
+"Ranger XL SiT 2.0 4x4 M/T",
+58900
+],
+[
+"Ranger XLS SiT 2.0 4x4 M/T",
+62900
+],
+[
+"Ranger XLT BiT 2.0 4x4 AT10",
+71990
+],
+[
+"Ranger XLS V6 3.0 4WD AT10",
+71990
+],
+[
+"Ranger Limited+ V6 3.0 4WD AT10",
+82990
+],
+[
+"Ranger Raptor V6 3.0 EcoBoost 4x4 AT10",
+99900
+],
+[
+"F-150 3.5 V6 EcoBoost Lariat SelectShift",
+109900
+],
+[
+"F-150 Raptor 3.5 V6 EcoBoost High-Output SelectShift",
+159900
+]
+]
+},
+"FORTHING": {
+"n": 5,
+"g": "5 años o 150.000 km (8 años o 160.000 km para la batería)",
+"x": [
+[
+"Friday EV (65,8 kWh)",
+27990
+],
+[
+"T5 Evo HEV Luxury 1.5TD DHT",
+36990
+],
+[
+"T5 Evo HEV Exclusive 1.5TD DHT",
+39590
+],
+[
+"S7 Luxury (57 kWh)",
+34990
+],
+[
+"S7 Exclusive (57 kWh)",
+38990
+]
+]
+},
+"FOTON": {
+"n": 25,
+"g": "5 años o 150.000 km/ 3 años o 100.000 (en Wonder). (5 años o 200.000 km para los modelos eléctricos ).",
+"x": [
+[
+"Wonder Cabina Doble 1.6",
+17950
+],
+[
+"E Wonder Pick-Up ( 41,86 kWh )",
+29950
+],
+[
+"E Wonder Box ( 41,86 kWh )",
+31950
+],
+[
+"Truck Mate T25 Pick-Up 1.6",
+17950
+],
+[
+"Truck Mate T25 Doble Cabina 1.6",
+18950
+],
+[
+"Tunland G7 2.0 T 4x2 M/T",
+29990
+],
+[
+"Tunland G7 2.0 T 4x4 M/T",
+32990
+],
+[
+"e-Tunland 4x2 (88,5 kWh)",
+59950
+],
+[
+"e-Tunland 4x4 (88,5 kWh)",
+44950
+],
+[
+"Tunland V7 Standard 2.0 CRDI 4x2 M/T",
+34450
+],
+[
+"Tunland V7 Standard 2.0 CRDI 4x4 M/T",
+38450
+],
+[
+"Tunland V7 Elite 2.0 CRDI 4x2 M/T",
+37450
+],
+[
+"Tunland V7 Elite 2.0 CRDI 4x4 M/T",
+40450
+],
+[
+"Tunland V7 Luxury 2.0 CRDI 4x2 M/T",
+41450
+],
+[
+"Tunland V7 Luxury 2.0 CRDI 4x4 M/T",
+44450
+],
+[
+"Tunland V7 Luxury 2.0 CRDI 4x4 A/T",
+48950
+],
+[
+"Tunland V9 Ultimate 2.0T 4x4 AT8",
+43950
+],
+[
+"Tunland V9 Flagship 2.0 CRDI 4x2 AT8",
+45450
+],
+[
+"Tunland V9 Ultimate 2.0 CRDI 4x2 AT8",
+49450
+],
+[
+"Tunland V9 Ultimate 2.0 CRDI 4x4 AT8",
+52950
+],
+[
+"View Cargo Van 2.8 BJ6549B1PDA-1",
+27950
+],
+[
+"e-View Connect 7,0 m³ ( 50,23 kWh )",
+33950
+],
+[
+"e-View Connect 8,0 m³ ( 50,23 kWh )",
+35450
+],
+[
+"Toano Cargo Van 2.8 BJ5038XXY-CC",
+44950
+],
+[
+"e-Toano Pro BJ5048XXY-EVE (77 kWh)",
+57950
+]
+]
+},
+"GAC": {
+"n": 11,
+"g": "5 años o 150.000 km. (8 años o 160.000 km para los modelos eléctricos ).",
+"x": [
+[
+"Emzoom 1.5 T GB+ A/T",
+29490
+],
+[
+"Emzoom 1.5 T GL+ A/T",
+32990
+],
+[
+"Emzoom 1.5 T R-Style A/T",
+34990
+],
+[
+"GS4 Max HEV 2.0 DHT",
+31990
+],
+[
+"Aion UT (44,12 kWh)",
+21990
+],
+[
+"Aion UT Max (60 kWh)",
+24990
+],
+[
+"Aion ES (55,2 kWh)",
+26990
+],
+[
+"Aion V Plus (64,5 kWh)",
+28990
+],
+[
+"Aion V Max (76,23 kWh)",
+31990
+],
+[
+"Hyptec HT RWD (72,7 kWh)",
+36990
+],
+[
+"S7 Ultra 1.5T DHT iAWD",
+55990
+]
+]
+},
+"GEELY": {
+"n": 13,
+"g": "5 años o 150.000 km. (8 años o 150.000 km para los modelos electrificados ).",
+"x": [
+[
+"GX3 Pro 1.5 GB M/T",
+16990
+],
+[
+"GX3 Pro 1.5 GC M/T",
+17990
+],
+[
+"GX3 Pro 1.5 GF CVT",
+20990
+],
+[
+"EX2 Pro (39,4 kWh)",
+20790
+],
+[
+"EX2 Max (39,4 kWh)",
+22990
+],
+[
+"Cityray GC 1.5 290T DCT",
+29990
+],
+[
+"Cityray GK 1.5 290T DCT",
+31990
+],
+[
+"Cityray GF 1.5 290T DCT",
+33990
+],
+[
+"EX5 Urban (49,52 kWh)",
+27990
+],
+[
+"EX5 Pro (60,22 kWh)",
+31990
+],
+[
+"EX5 Max (60,22 kWh)",
+35990
+],
+[
+"EX5 EM-i Pro 1.5 E-DHT",
+34990
+],
+[
+"EX5 EM-i Max 1.5 E-DHT",
+38990
+]
+]
+},
+"GWM": {
+"n": 21,
+"g": "5 años o 150.000 km (6 años o 150.000 km y 8 años o 150.000 km para la batería en ORA 5).",
+"x": [
+[
+"ORA 5 Middle (58,3 kWh)",
+24990
+],
+[
+"ORA 5 High (58,3 kWh)",
+26990
+],
+[
+"Haval Jolion Elite 1.5 GDIT M/T",
+19990
+],
+[
+"Haval Jolion Deluxe 1.5 GDIT 7DCT",
+21990
+],
+[
+"Haval Jolion Max EV Middle (58,3 kWh)",
+27990
+],
+[
+"Haval Jolion Max EV High (58,3 kWh)",
+29990
+],
+[
+"Haval H6 HEV Deluxe 1.5 GDIT DHT",
+36990
+],
+[
+"Haval H6 PHEV Deluxe 1.5 GDIT DHT 2WD",
+37990
+],
+[
+"Haval H6 PHEV Deluxe 1.5 GDIT DHT AWD",
+42990
+],
+[
+"Haval H7 PHEV 1.5 GDIT 1DHT 2WD",
+38990
+],
+[
+"Haval H7 PHEV 1.5 GDIT 3DHT 4WD",
+43990
+],
+[
+"Haval H6 GT PHEV 1.5 GDIT DHT AWD",
+49990
+],
+[
+"Wingle 5 Luxury 2.4 4x2 CD",
+21990
+],
+[
+"Poer 2.0 T Tool Elite 4x2 M/T",
+24990
+],
+[
+"Poer 2.0 TDI Tool Elite 4x2 M/T CS",
+36990
+],
+[
+"Poer 2.0 T Tool Elite 4x4 M/T",
+27990
+],
+[
+"Poer 2.0 T Family Elite 4x4 A/T",
+33990
+],
+[
+"Poer 2.0 T Family Deluxe 4x4 A/T",
+34990
+],
+[
+"Poer 2.0 TDI Family Luxury 4x4 A/T",
+44990
+],
+[
+"Poer 2.0 TDI Family Elite 4x4 A/T",
+43990
+],
+[
+"Poer 2.0 TDI Family Deluxe 4x4 A/T",
+44990
+]
+]
+},
+"HONDA": {
+"n": 10,
+"g": "3 años o 100.000 km (extensible a 5 años o 140.000 km).",
+"x": [
+[
+"Civic Type R 2.0 T M/T",
+89900
+],
+[
+"WR-V Sport 1.5 CVT",
+27900
+],
+[
+"WR-V EX 1.5 CVT",
+29990
+],
+[
+"WR-V EX-L 1.5 CVT",
+31900
+],
+[
+"HR-V EX-L 1.5 CVT",
+34900
+],
+[
+"ZR-V e:HEV Touring 2.0 E-CVT 2WD",
+45900
+],
+[
+"CR-V e:HEV 2.0 E-CVT AWD",
+66900
+],
+[
+"Pilot Elite 3.5 V6 AWD A/T",
+122500
+],
+[
+"Ridgeline RTL 3.5 V6 AWD A/T",
+69198
+],
+[
+"Ridgeline Sport 3.5 V6 AWD A/T",
+69900
+]
+]
+},
+"HONGQI": {
+"n": 1,
+"g": "5 años o 150.000 km (8 años o 150.000 km para la batería).",
+"x": [
+[
+"EHS5 2WD (63 kWh)",
+43900
+]
+]
+},
+"HUDSON": {
+"n": 2,
+"g": "2 años o 50.000 km (5 años o 150.000 km para la batería).",
+"x": [
+[
+"eBuddy Pick-Up (15,4 kWh)",
+13990
+],
+[
+"eBuddy Box (15,4 kWh)",
+14490
+]
+]
+},
+"HYUNDAI": {
+"n": 34,
+"g": "5 años sin límite de kilometraje (En hibrídos y eléctricos: 8 años o 160.000 km para las baterías).",
+"x": [
+[
+"HB20 1.0 Comfort M/T",
+16990
+],
+[
+"HB20 1.0 Premium M/T",
+19990
+],
+[
+"HB20 1.6 Premium M/T",
+22900
+],
+[
+"HB20 1.6 Premium A/T",
+24990
+],
+[
+"HB20 1.6 Unique M/T",
+25990
+],
+[
+"HB20 1.6 Unique A/T",
+27990
+],
+[
+"HB20S 1.0 Comfort M/T",
+18990
+],
+[
+"HB20S 1.0 Premium M/T",
+20990
+],
+[
+"HB20S 1.6 Premium M/T",
+23990
+],
+[
+"HB20S 1.6 Premium A/T",
+25990
+],
+[
+"HB20S 1.6 Unique M/T",
+26990
+],
+[
+"HB20S 1.6 Unique A/T",
+28990
+],
+[
+"Creta Safe 1.0 T-GDi A/T",
+29990
+],
+[
+"Creta Limited 1.0 T-GDi A/T",
+32990
+],
+[
+"Kona Hybrid Safe 1.6 GDi DCT",
+39990
+],
+[
+"Kona Hybrid Limited 1.6 GDi DCT",
+43990
+],
+[
+"Tucson Hybrid Safe 1.6 T-GDi 2WD A/T",
+49990
+],
+[
+"Tucson Hybrid Limited 1.6 T-GDi 2WD A/T",
+59990
+],
+[
+"Tucson Hybrid Limited 1.6 T-GDi AWD A/T",
+64990
+],
+[
+"Santa Fe Hybrid Limited 1.6 T-GDi A/T 2WD",
+69990
+],
+[
+"Santa Fe Hybrid Calligraphy 1.6 T-GDi A/T AWD",
+78990
+],
+[
+"Elexio Limited FWD (62 kWh)",
+36990
+],
+[
+"Elexio Limited Extended FWD (88 kWh)",
+44990
+],
+[
+"Elexio Ultimate AWD (88 kWh)",
+48990
+],
+[
+"Ioniq 9 Ultimate RWD (110,3 kWh)",
+79990
+],
+[
+"Ioniq 9 Calligraphy (siete pasajeros) AWD (110,3 kWh)",
+89990
+],
+[
+"Ioniq 9 Calligraphy (seis pasajeros) AWD (110,3 kWh)",
+94990
+],
+[
+"Staria Furgón 2.2 CRDi M/T",
+45900
+],
+[
+"Staria Furgón 2.2 CRDi A/T",
+47900
+],
+[
+"Staria Minibus 2.2 CRDi M/T",
+48900
+],
+[
+"Staria Minibus Full 2.2 CRDi A/T",
+51900
+],
+[
+"Staria HEV Safe 1.6 T-GDi A/T",
+59990
+],
+[
+"Staria HEV Limited 1.6 T-GDi A/T",
+67990
+],
+[
+"Staria HEV Ultimate 1.6 T-GDi A/T",
+72990
+]
+]
+},
+"iCAUR": {
+"n": 4,
+"g": "8 años o 200.000 km (8 años o 160.000 km para la batería).",
+"x": [
+[
+"V23 2WD (59,93 kWh)",
+28990
+],
+[
+"V23 4WD (81,8 kWh)",
+35990
+],
+[
+"V27 REEV 2WD",
+39990
+],
+[
+"V27 REEV 4WD",
+44990
+]
+]
+},
+"IVECO": {
+"n": 4,
+"g": "1 año o 100.000 km.",
+"x": [
+[
+"Daily 30-130 Furgón 2.3",
+32600
+],
+[
+"Daily 55-130 Furgón 3.0",
+37600
+],
+[
+"Daily 30-130 Minibus Fretamento 3.0 (20+1)",
+49990
+],
+[
+"Daily 30-130 Minibus Turismo 3.0 (18+1)",
+50890
+]
+]
+},
+"JAC": {
+"n": 15,
+"g": "5 años o 150.000 km. En Ytterby: 6 años o 150.000 km. (+ 8 años o 150.000 km para la batería en los modelos electrificados).",
+"x": [
+[
+"Ytterby (41 kWh)",
+22490
+],
+[
+"JS8 Pro Luxury 1.5 T DCT",
+31990
+],
+[
+"JS8 Pro Flagship 1.5 T DCT",
+34990
+],
+[
+"JS8 Pro Flagship Plus 1.5 T DCT",
+35990
+],
+[
+"RF8 PHEV 1.5 T 3-DHT",
+59990
+],
+[
+"T6 2.0 Luxury",
+22990
+],
+[
+"T8 Pro Comfort 2.4 CTI 4x4 M/T",
+41990
+],
+[
+"T8 Pro Luxury 2.4 CTI 4x4 M/T",
+45990
+],
+[
+"T8 Pro Luxury 2.0 CTI 4x4 A/T",
+49990
+],
+[
+"Sunray Furgón 7.5 2.8",
+31990
+],
+[
+"Sunray Furgón 2.8",
+40990
+],
+[
+"Sunray Minibus 2.8",
+43990
+],
+[
+"Sunray Minibus 2.7 A/T",
+46990
+],
+[
+"Sunray EV (92,16 kWh)",
+59900
+],
+[
+"Sunray Pro EV (83,67 kWh)",
+41990
+]
+]
+},
+"JEEP": {
+"n": 15,
+"g": "3 años o 100.000 km (8 años o 160.000 km para la batería en modelos electrificados) .",
+"x": [
+[
+"Avenger Altitude T200 Hybrid MHEV 1.0 CVT",
+24990
+],
+[
+"Avenger Longitude T200 Hybrid MHEV 1.0 CVT",
+27990
+],
+[
+"Avenger Limited T200 Hybrid MHEV 1.0 CVT",
+29990
+],
+[
+"Avenger Summit (54 kWh)",
+37990
+],
+[
+"Renegade Altitude 1.3 T270 AT6 FWD",
+29990
+],
+[
+"Compass Sport 1.3 T270 AT6 FWD",
+34990
+],
+[
+"Compass Limited 1.3 T270 AT6 FWD",
+44990
+],
+[
+"Compass Blackhawk 2.0 T400 GME AT9 AWD",
+61490
+],
+[
+"Commander Limited 1.3 T270 AT6 FWD",
+54990
+],
+[
+"Commander Overland 1.3 T270 AT6 FWD",
+58990
+],
+[
+"Commander Blackhawk 2.0 T400 GME AT9 AWD",
+69990
+],
+[
+"Grand Cherokee Limited 3.6 V6 AT8 4WD",
+136000
+],
+[
+"Grand Cherokee L Limited 3.6 V6 AT8 4WD",
+139900
+],
+[
+"Grand Cherokee L Summit Reserve 3.6 V6 AT8 4WD",
+169900
+],
+[
+"Wrangler Unlimited Rubicon 2.0 GME T4 AT8 4WD",
+129900
+]
+]
+},
+"JETOUR": {
+"n": 9,
+"g": "5 años o 100.000 km (X50, Dashing, X70, X70 Plus, X90 Plus y T2), 7 años o 200.000 km (T1). (7 años o 150.000 km para la batería en los modelos electrificados. 8 años o 160.000 km en G700 ).",
+"x": [
+[
+"X50 Comfort 1.5 M/T",
+19990
+],
+[
+"X50 Premium 1.5T DCT",
+23990
+],
+[
+"T1 PHEV 1.5TD 1-DHT",
+40990
+],
+[
+"X70 Comfort 1.5T M/T",
+21990
+],
+[
+"X70 Luxury 1.5T M/T",
+25990
+],
+[
+"X70 Luxury 1.5T DCT",
+29990
+],
+[
+"T2 PHEV 1.5TD 3-DHT 4WD",
+52990
+],
+[
+"G700 PHEV 2.0TD 2-DHT AWD",
+79990
+],
+[
+"F700 PHEV 2.0TD 2-DHT AWD",
+74990
+]
+]
+},
+"JMC": {
+"n": 7,
+"g": "3 años o 100.000 km.",
+"x": [
+[
+"L536 Touring SWB 2.0 TDi JX5045XXYTDA-L6",
+35368
+],
+[
+"Vigus Work 1.8 GTDi 4x2 M/T",
+22990
+],
+[
+"Grand Avenue GL 2.3 TDCi 4x2 M/T",
+36588
+],
+[
+"Grand Avenue GL 2.3 TDCi 4x4 M/T",
+39882
+],
+[
+"Grand Avenue GL 2.3 TDCi 4x4 A/T",
+45140
+],
+[
+"Grand Avenue Pro Luxury 2.3 GTDi 4x4 A/T",
+45018
+],
+[
+"Grand Avenue Pro Luxury 2.3 TDCi 4x4 A/T",
+62098
+]
+]
+},
+"JMEV": {
+"n": 5,
+"g": "3 años o 100.000 km. En JMEV 2 y 3, 3 años u 80.000 km (8 años o 120.000 km para la batería); en JMEV Ewind, 8 años o 150.000 km para la batería.",
+"x": [
+[
+"JMEV 2 (15,86 kWh)",
+12990
+],
+[
+"JMEV 3 Easy (30,24 kWh)",
+16990
+],
+[
+"JMEV 3 Easy Plus (30,24 kWh)",
+18990
+],
+[
+"JMEV Ewind Comfort (70,38 kWh)",
+27990
+],
+[
+"JMEV Ewind Luxury (70,38 kWh)",
+30990
+]
+]
+},
+"KAIYI": {
+"n": 3,
+"g": "5 años o 150.000 km (8 años o 150.000 km para la batería).",
+"x": [
+[
+"e-Qute 04 (28,08 kWh)",
+15900
+],
+[
+"e-Qute 04 (39,82 kWh)",
+16900
+],
+[
+"X7 Hybrid 1.5T E-CVT",
+34900
+]
+]
+},
+"KARRY": {
+"n": 6,
+"g": "3 años o 100.000 km (5 años o 200.000 km para la batería en los modelos eléctricos) .",
+"x": [
+[
+"Q22B Cabina Simple 1.1",
+11190
+],
+[
+"Q22E Cabina Doble 1.3",
+12590
+],
+[
+"Q22L Cargo 1.2",
+12890
+],
+[
+"KQ51 Cabina Simple 1.6",
+17290
+],
+[
+"KQ52 Cabina Doble 1.6",
+17490
+],
+[
+"KQ53 Furgón EV ( 38,64 kWh )",
+27990
+]
+]
+},
+"KEYTON": {
+"n": 3,
+"g": "3 años o 100.000 km (5 años o 100.000 km para batería).",
+"x": [
+[
+"Q2 EV Pick-Up (41,86 kWh)",
+34770
+],
+[
+"Q2 EV Van (41,86 kWh)",
+38490
+],
+[
+"Q2 EV Box Refrigerado (41,86 kWh)",
+49900
+]
+]
+},
+"KGM": {
+"n": 20,
+"g": "3 años o 100.000 km. (10 años o 1.000.000 km en batería para Torres EVX).",
+"x": [
+[
+"Tivoli DLX 1.5 T-GDI A/T",
+30950
+],
+[
+"Tivoli DLX Plus 1.5 T-GDI A/T",
+45950
+],
+[
+"Torres Hybrid DLX 1.5 T-GDI 2WD e-DHT",
+44950
+],
+[
+"Torres Hybrid High 1.5 T-GDI 2WD e-DHT",
+48950
+],
+[
+"Torres Hybrid Limited 1.5 T-GDI 2WD e-DHT",
+53950
+],
+[
+"Torres EVX 2WD (73,4 kWh)",
+54950
+],
+[
+"Actyon Hybrid High 1.5 T-GDI 2WD e-DHT",
+53950
+],
+[
+"Actyon Hybrid Limited 1.5 T-GDI 2WD e-DHT",
+57950
+],
+[
+"Rexton 2.0 T-GDI 2WD A/T",
+67950
+],
+[
+"Rexton 2.0 T-GDI AWD A/T",
+72950
+],
+[
+"Musso Grand Entry 2.0 T-GDI 4x2 M/T",
+39950
+],
+[
+"Musso Grand DLX 2.0 T-GDI 4x2 M/T",
+42950
+],
+[
+"Musso Grand High 2.0 T-GDI 4x4 M/T",
+46950
+],
+[
+"Musso Grand Limited 2.0 T-GDI 4x4 A/T",
+53950
+],
+[
+"Musso Grand DLX 2.2 e-XDi 4x2 M/T",
+65950
+],
+[
+"Musso Grand High 2.2 e-XDi 4x4 M/T",
+69950
+],
+[
+"Musso Grand Limited 2.2 e-XDi 4x4 A/T",
+76950
+],
+[
+"Musso EV High 2WD (80,6 kWh)",
+52950
+],
+[
+"Musso EV Limited 2WD (80,6 kWh)",
+54950
+],
+[
+"Musso EV Limited 4WD (80,6 kWh)",
+57950
+]
+]
+},
+"KIA": {
+"n": 17,
+"g": "5 años o 100.000 km (8 años o 160.000 km para la batería en los modelos híbridos y eléctricos).",
+"x": [
+[
+"Soluto LX Plus 1.4 M/T",
+17990
+],
+[
+"Soluto LX Plus 1.4 A/T",
+19990
+],
+[
+"K3 Sedán LX 1.4 M/T",
+23990
+],
+[
+"K3 Sedán EX 1.4 A/T",
+26990
+],
+[
+"K3 Sedán GT-Line 1.4 A/T",
+29990
+],
+[
+"K3 Cross LX 1.4 M/T",
+24990
+],
+[
+"K3 Cross EX 1.4 A/T",
+27990
+],
+[
+"K3 Cross GT-Line 1.4 A/T",
+29990
+],
+[
+"Sportage HEV X-Line Plus 1.6 T-GDi A/T 2WD",
+59990
+],
+[
+"Sportage HEV X-Line Plus 1.6 T-GDi A/T AWD",
+64990
+],
+[
+"Sorento HEV EX Plus 1.6 T-GDi A/T AWD",
+77990
+],
+[
+"EV3 Light 2WD Standard Range (58,3 kWh)",
+39990
+],
+[
+"EV3 Light+ 2WD Long Range (81,4 kWh)",
+45990
+],
+[
+"EV5 Air 2WD Standard Range (64,2 kWh)",
+49990
+],
+[
+"EV5 Land 2WD Long Range (88,16 kWh)",
+55990
+],
+[
+"Carnival HEV EX Plus 1.6 T-GDi A/T",
+89990
+],
+[
+"Carnival EX Plus 3.5 V6 A/T",
+114990
+]
+]
+},
+"KYC": {
+"n": 5,
+"g": "5 años o 100.000 km.",
+"x": [
+[
+"T1 Cabina Simple 1.2",
+13690
+],
+[
+"T1 Cabina Doble 1.2",
+15490
+],
+[
+"T3 Plus Light Truck Cabina Simple 1.6",
+15990
+],
+[
+"V3 Cargo Van 1.5",
+16490
+],
+[
+"T3 Plus Light Truck Cabina Doble 1.6",
+17490
+]
+]
+},
+"LAND ROVER": {
+"n": 8,
+"g": "3 años o 100.000 km.",
+"x": [
+[
+"Range Rover Evoque S AWD 2.0 MHEV P200 A/T",
+89900
+],
+[
+"Range Rover Evoque Dynamic SE AWD 2.0 MHEV P200 A/T",
+119900
+],
+[
+"Range Rover Evoque Dynamic SE AWD 2.0 MHEV P250 A/T",
+129900
+],
+[
+"Range Rover Velar R-Dynamic HSE P400e PHEV AWD 2.0 Si4 A/T",
+196900
+],
+[
+"Range Rover Sport S MHEV AWD 3.0 P360 A/T",
+199900
+],
+[
+"Range Rover Sport SV P635 MHEV AWD 4.4 V8 A/T",
+550000
+],
+[
+"Defender 110 X-Dynamic HSE P400e PHEV AWD 2.0 Si4 A/T",
+179900
+],
+[
+"Defender OCTA P635 MHEV AWD 4.4 V8 A/T",
+485000
+]
+]
+},
+"LEAPMOTOR": {
+"n": 6,
+"g": "3 años o 100.000 kilómetros (5 años o 100.000 km en motor eléctrico y batería).",
+"x": [
+[
+"B10 Life (56,2 kWh)",
+29990
+],
+[
+"B10 Design (67,1 kWh)",
+33990
+],
+[
+"C10 REEV (28,4 kWh)",
+33990
+],
+[
+"C10 (69,9 kWh)",
+35990
+],
+[
+"C16 (67,7 kWh)",
+43990
+],
+[
+"C16 REEV (28,4 kWh)",
+43990
+]
+]
+},
+"LYNK & CO": {
+"n": 5,
+"g": "5 años o 150.000 kilómetros (8 años o 150.000 km en motor eléctrico y batería).",
+"x": [
+[
+"02 Pro EV (66 kWh)",
+33990
+],
+[
+"02 Halo EV (66 kWh)",
+36990
+],
+[
+"06 PHEV Halo 1.5 3DHT",
+36990
+],
+[
+"08 PHEV Pro 1.5TD 3DHT Evo",
+54990
+],
+[
+"08 PHEV Halo 1.5TD 3DHT Evo",
+57990
+]
+]
+},
+"MASERATI": {
+"n": 3,
+"g": "3 años sin límite de kilometraje.",
+"x": [
+[
+"Grecale Folgore (105 kWh)",
+134990
+],
+[
+"Grecale Modena Q4 2.0 MHEV A/T",
+179990
+],
+[
+"Grecale Trofeo Q4 3.0 V6 A/T",
+264990
+]
+]
+},
+"MAXUS": {
+"n": 15,
+"g": "3 años o 100.000 km (8 años o 200.000 km para batería en modelos eléctricos).",
+"x": [
+[
+"eTerron 9 Luxury AWD (102 kWh)",
+60987
+],
+[
+"eTerron 9 Premium AWD (102 kWh)",
+77977
+],
+[
+"Terron 9 Premium 2.5 TDi 4x4 A/T",
+79990
+],
+[
+"eDeliver 3 SWB (chasis corto) (53 kWh)",
+45567
+],
+[
+"eDeliver 3 Chasis (chasis cabina) (53 kWh)",
+50000
+],
+[
+"eDeliver 3 LWB (chasis largo) (53 kWh)",
+51227
+],
+[
+"eDeliver 5 SWB L1H1 (64 kWh)",
+51227
+],
+[
+"eDeliver 5 SWB L2H2 (64 kWh)",
+57328
+],
+[
+"Deliver 9 L2H2 2.0 VGT",
+47567
+],
+[
+"Deliver 9 L3H2 2.0 VGT",
+50007
+],
+[
+"eDeliver 9 SWB L2H2 (51,5 kWh)",
+63307
+],
+[
+"eDeliver 9 LWB L3H2 (88,5 kWh)",
+76847
+],
+[
+"eDeliver 9 Chasis Cabina (65 kWh)",
+73187
+],
+[
+"eDeliver 9 Minibus L3H2 (88,5 kWh)",
+91487
+],
+[
+"eDeliver 9 Minibus L3H3 (88,5 kWh)",
+96377
+]
+]
+},
+"MAZDA": {
+"n": 11,
+"g": "3 años o 100.000 km.",
+"x": [
+[
+"MX-5 Soft Top 2.0 SKYACTIV-G M/T",
+69990
+],
+[
+"CX-30 2.0 SKYACTIV-G 2WD Core A/T",
+34990
+],
+[
+"CX-30 2.0 SKYACTIV-G 2WD Carbon Edition Core Plus A/T",
+40990
+],
+[
+"CX-30 2.0 SKYACTIV-G 2WD High Plus A/T",
+44990
+],
+[
+"CX-30 2.0 SKYACTIV-G 2WD Carbon Edition High Plus A/T",
+45990
+],
+[
+"CX-30 2.5 SKYACTIV-G AWD High A/T",
+49990
+],
+[
+"CX-30 2.5 SKYACTIV-G AWD Carbon Edition High Plus A/T",
+50990
+],
+[
+"CX-5 2.5 e-Skyactiv G MHEV 2WD Active A/T",
+49990
+],
+[
+"CX-5 2.5 e-Skyactiv G MHEV 2WD Core A/T",
+53990
+],
+[
+"CX-5 2.5 e-Skyactiv G MHEV AWD High A/T",
+61990
+],
+[
+"CX-5 2.5 e-Skyactiv G MHEV AWD High Plus A/T",
+66990
+]
+]
+},
+"MCROWN": {
+"n": 1,
+"g": "3 años o 50.000 km (5 años o 120.000 km para la batería).",
+"x": [
+[
+"Mini EV4 (16,2 kWh)",
+13490
+]
+]
+},
+"MERCEDES-BENZ": {
+"n": 65,
+"g": "2 años sin límite de kilometraje (+ 8 años o 160.000 km para la batería y motor eléctrico en los modelos híbridos o eléctricos).",
+"x": [
+[
+"A 200 Progressive 7G-DCT",
+72990
+],
+[
+"A 35 4MATIC AMG SPEEDSHIFT DCT 8G",
+94990
+],
+[
+"A 45 S 4MATIC+ AMG SPEEDSHIFT DCT 8G",
+162990
+],
+[
+"C 200 Avantgarde EQ Boost 9G-TRONIC PLUS",
+69990
+],
+[
+"C 220 d Avantgarde EQ Boost 9G-TRONIC PLUS",
+83500
+],
+[
+"C 300 AMG Line EQ Boost 9G-TRONIC PLUS",
+99990
+],
+[
+"C 350e AMG Line 9G-TRONIC PLUS",
+117990
+],
+[
+"C 43 4MATIC AMG SPEEDSHIFT MCT 9G",
+134990
+],
+[
+"C 63 S E Performance AMG SPEEDSHIFT MCT 9G",
+214990
+],
+[
+"CLA 250+ con tecnología EQ AMG Line (85,0 kWh)",
+84990
+],
+[
+"CLE 200 4MATIC Coupé Avantgarde EQ Boost 9G-TRONIC PLUS",
+86990
+],
+[
+"CLE 300 4MATIC Coupé Avantgarde EQ Boost 9G-TRONIC PLUS",
+99990
+],
+[
+"CLE 300 4MATIC Coupé AMG Line EQ Boost 9G-TRONIC PLUS",
+129990
+],
+[
+"CLE 53 4MATIC+ Coupé AMG SPEEDSHIFT TCT 9G",
+199990
+],
+[
+"CLE 200 4MATIC Cabrio Avantgarde EQ Boost 9G-TRONIC PLUS",
+99990
+],
+[
+"CLE 300 4MATIC Cabrio Avantgarde EQ Boost 9G-TRONIC PLUS",
+112990
+],
+[
+"CLE 300 4MATIC Cabrio AMG Line EQ Boost 9G-TRONIC PLUS",
+136990
+],
+[
+"CLE 53 4MATIC+ Cabrio AMG SPEEDSHIFT TCT 9G",
+214990
+],
+[
+"E 220 d Avantgarde EQ Boost 9G-TRONIC PLUS",
+97490
+],
+[
+"E 300 Avantgarde EQ Boost 9G-TRONIC",
+107990
+],
+[
+"E 350e Avantgarde 9G-TRONIC",
+122990
+],
+[
+"E 450 4MATIC AMG Line EQ Boost 9G-TRONIC",
+184990
+],
+[
+"SL 55 4MATIC+ AMG SPEEDSHIFT MCT 9G",
+379990
+],
+[
+"EQE 350+ Electric Art (90,6 kWh)",
+129990
+],
+[
+"EQS 450+ Electric Art (108,4 kWh)",
+189990
+],
+[
+"GLA 220 4MATIC Progressive 8G-DCT",
+68990
+],
+[
+"GLA 35 4MATIC AMG SPEEDSHIFT DCT 8G",
+107990
+],
+[
+"GLB 180 Progressive 8F-eDCT",
+69990
+],
+[
+"GLB 200 Progressive 8F-eDCT",
+74990
+],
+[
+"GLB 250+ con tecnología EQ (85,0 kWh)",
+89990
+],
+[
+"GLC 200 4MATIC Core EQ Boost 9G-TRONIC PLUS",
+79990
+],
+[
+"GLC 220 d 4MATIC Core EQ Boost 9G-TRONIC PLUS",
+83500
+],
+[
+"GLC 200 4MATIC Avantgarde EQ Boost 9G-TRONIC PLUS",
+89990
+],
+[
+"GLC 220 d 4MATIC Avantgarde EQ Boost 9G-TRONIC PLUS",
+97490
+],
+[
+"GLC 300 4MATIC Avantgarde EQ Boost 9G-TRONIC PLUS",
+107990
+],
+[
+"GLC 350e 4MATIC Avantgarde 9G-TRONIC PLUS",
+127990
+],
+[
+"GLC 43 4MATIC AMG SPEEDSHIFT MCT 9G",
+157990
+],
+[
+"GLC 63 S E Performance AMG SPEEDSHIFT MCT 9G",
+229990
+],
+[
+"GLC Coupé 200 4MATIC Core EQ Boost 9G-TRONIC PLUS",
+88500
+],
+[
+"GLC Coupé 200 4MATIC Avantgarde EQ Boost 9G-TRONIC PLUS",
+99500
+],
+[
+"GLC Coupé 300 4MATIC Avantgarde EQ Boost 9G-TRONIC PLUS",
+122990
+],
+[
+"GLC Coupé 350e 4MATIC AMG Line 9G-TRONIC PLUS",
+137990
+],
+[
+"GLC 43 Coupé 4MATIC AMG SPEEDSHIFT MCT 9G",
+162990
+],
+[
+"GLC 63 S E Performance Coupé AMG SPEEDSHIFT MCT 9G",
+239990
+],
+[
+"GLE 300 d 4MATIC 9G-TRONIC",
+134990
+],
+[
+"GLE 450 4MATIC 9G-TRONIC",
+174990
+],
+[
+"GLE 450 Plus 4MATIC 9G-TRONIC",
+204990
+],
+[
+"GLE 53 4MATIC+ AMG SPEEDSHIFT TCT 9G",
+239990
+],
+[
+"GLE 300 d 4MATIC Coupé 9G-TRONIC",
+149990
+],
+[
+"GLE 450 4MATIC AMG Line Coupé 9G-TRONIC",
+179990
+],
+[
+"GLE 53 4MATIC+ Coupé AMG SPEEDSHIFT TCT 9G",
+239990
+],
+[
+"GLS 450 4MATIC 9G-TRONIC",
+249990
+],
+[
+"EQA 250+ (70,5 kWh)",
+62990
+],
+[
+"GLC 400 4MATIC con tecnología EQ Avantgarde (94,0 kWh)",
+102990
+],
+[
+"GLC 400 4MATIC con tecnología EQ AMG Line (94,0 kWh)",
+121990
+],
+[
+"EQE SUV 350+ Electric Art (90,6 kWh)",
+169990
+],
+[
+"G 580 AMG Line (116 kWh)",
+295000
+],
+[
+"Sprinter 311 2.1 CDI Furgón Compacto",
+43066
+],
+[
+"Sprinter 415 2.1 CDI Furgón Estándar",
+51240
+],
+[
+"Sprinter 415 2.1 CDI Furgón Largo",
+54046
+],
+[
+"Sprinter 515 2.1 CDI Furgón Extra Largo Techo Elevado",
+59659
+],
+[
+"Sprinter 415 Minibus 15+1 2.1 CDI Techo Elevado",
+61366
+],
+[
+"Sprinter 515 Minibus 17+1 2.1 CDI Techo Elevado",
+80642
+],
+[
+"eSprinter 314 (81 kWh)",
+95038
+],
+[
+"eSprinter 414 (81 kWh)",
+96136
+]
+]
+},
+"MG": {
+"n": 11,
+"g": "6 años o 120.000 km (8 años o 160.000 km para la batería en MG4 y Cyberster o 7 años o 150.000 km en MG3 Hybrid+).",
+"x": [
+[
+"MG4 EV Urban Comfort Standard Range (42,8 kWh)",
+21490
+],
+[
+"MG4 EV Urban Deluxe Standard Range (42,8 kWh)",
+23990
+],
+[
+"MG3 Hybrid+ 1.5 E-AT",
+23990
+],
+[
+"MG4 Standard 2WD (51 kWh)",
+24900
+],
+[
+"MG4 Deluxe Extended Range 2WD (77 kWh)",
+34900
+],
+[
+"MG4 Deluxe AWD (64 kWh)",
+32900
+],
+[
+"Cyberster Deluxe AWD (77 kWh)",
+85000
+],
+[
+"ZS Standard 1.5 A/T 2WD",
+20990
+],
+[
+"MGS5 EV Comfort Standard Range (49 kWh)",
+26990
+],
+[
+"MGS5 EV Luxury Standard Range (49 kWh)",
+29990
+],
+[
+"MGS5 EV Luxury Long Range (62,2 kWh)",
+33990
+]
+]
+},
+"MICROLINO": {
+"n": 3,
+"g": "2 años sin límite de kilometraje (6 años para las baterías).",
+"x": [
+[
+"Microlino Medium Range (10,5 kWh)",
+30990
+],
+[
+"Microlino Long Range (15 kWh)",
+33990
+],
+[
+"Microlino Spiaggina (10,5 kWh)",
+35990
+]
+]
+},
+"MINI": {
+"n": 28,
+"g": "3 años o 200.000 km . (+ 7 años sin límite de kilometraje para la batería en los modelos híbridos o eléctricos).",
+"x": [
+[
+"Cooper E Classic (40,7 kWh)",
+42990
+],
+[
+"Cooper SE Favoured (54,2 kWh)",
+50990
+],
+[
+"John Cooper Works E (54,2 kWh)",
+57990
+],
+[
+"Cooper C Classic 1.5 T DKG Steptronic",
+58990
+],
+[
+"Cooper C Favoured 1.5 T DKG Steptronic",
+63990
+],
+[
+"Cooper C John Cooper Works 1.5 T DKG Steptronic",
+69990
+],
+[
+"Cooper S Classic 2.0 T DKG Steptronic",
+65990
+],
+[
+"Cooper S Favoured 2.0 T DKG Steptronic",
+71990
+],
+[
+"John Cooper Works 2.0 T DKG Steptronic",
+79990
+],
+[
+"Cooper C 5 Door Classic 1.5 T DKG Steptronic",
+60990
+],
+[
+"Cooper C 5 Door Favoured 1.5 T DKG Steptronic",
+66990
+],
+[
+"Cooper C 5 Door John Cooper Works 1.5 T DKG Steptronic",
+80990
+],
+[
+"Cooper Cabrio S Classic 2.0 T DKG Steptronic",
+77990
+],
+[
+"Cooper Cabrio S John Cooper Works Trim 2.0 T DKG Steptronic",
+83990
+],
+[
+"John Cooper Works Cabrio 2.0 T DKG Steptronic",
+94990
+],
+[
+"Aceman E Classic (40,7 kWh)",
+39990
+],
+[
+"Aceman SE Classic (54,2 kWh)",
+47990
+],
+[
+"Aceman SE Favoured (54,2 kWh)",
+47990
+],
+[
+"John Cooper Works Aceman E (54,2 kWh)",
+54990
+],
+[
+"Countryman C Classic 1.5 T DKG Steptronic",
+59990
+],
+[
+"Countryman C Classic Plus 1.5 T DKG Steptronic",
+63990
+],
+[
+"Countryman C Favoured 1.5 T DKG Steptronic",
+69990
+],
+[
+"Countryman S ALL4 Classic Plus 2.0 T DKG Steptronic",
+84990
+],
+[
+"Countryman S ALL4 Favoured 2.0 T DKG Steptronic",
+94990
+],
+[
+"John Cooper Works Countryman ALL4 Favoured 2.0 T DKG Steptronic",
+119990
+],
+[
+"Countryman E Classic Plus (64,6 kWh)",
+61990
+],
+[
+"Countryman E Favoured (64,6 kWh)",
+71990
+],
+[
+"Countryman SE ALL4 Favoured (64,6 kWh)",
+75990
+]
+]
+},
+"MITSUBISHI": {
+"n": 8,
+"g": "3 años o 100.000 km.",
+"x": [
+[
+"Eclipse Cross Black Edition 1.5 DIT 2WD CVT",
+36990
+],
+[
+"Destinator 1.5T Exceed CVT",
+49990
+],
+[
+"Destinator 1.5T Ultimate CVT",
+54990
+],
+[
+"Outlander 2.5 GDI 4WD GLS Plus CVT",
+69990
+],
+[
+"L200 GLX 2.4 MPI M/T 2WD",
+35368
+],
+[
+"L200 GLX 2.4 DI-D M/T 2WD",
+51228
+],
+[
+"L200 GLS 2.4 DI-D High Power M/T 4WD",
+60988
+],
+[
+"L200 GLS 2.4 DI-D High Power A/T 4WD",
+68308
+]
+]
+},
+"NEVO": {
+"n": 3,
+"g": "5 años o 150.000 km (8 años o 150.000 km para la batería).",
+"x": [
+[
+"Q05 Comfort (40,3 kWh)",
+22990
+],
+[
+"Q05 Luxury (51,9 kWh)",
+26990
+],
+[
+"Q05 Elite (51,9 kWh)",
+28990
+]
+]
+},
+"NEW GONOW": {
+"n": 2,
+"g": "3 años o 70.000 km (5 años o 200.000 km para la batería)",
+"x": [
+[
+"e-MCV DM20 (53,58 kWh)",
+29500
+],
+[
+"e-LCV SY00 (53,58 kWh)",
+35500
+]
+]
+},
+"NISSAN": {
+"n": 31,
+"g": "3 años o 100.000 km.",
+"x": [
+[
+"Versa Drive Sense 1.6 M/T",
+23990
+],
+[
+"Versa 1.6 Sense M/T",
+25990
+],
+[
+"Versa 1.6 Sense CVT",
+26990
+],
+[
+"Versa 1.6 Advance CVT",
+27990
+],
+[
+"Versa 1.6 Exclusive CVT",
+30990
+],
+[
+"Sentra 2.0 Advance CVT",
+39990
+],
+[
+"Sentra 2.0 SR Platinum CVT",
+42990
+],
+[
+"Magnite 1.0 Turbo Advance M/T",
+24990
+],
+[
+"Magnite 1.0 Turbo Advance CVT",
+26490
+],
+[
+"Magnite 1.0 Turbo Dark Armour CVT",
+26990
+],
+[
+"Magnite 1.0 Turbo Exclusive M/T",
+28990
+],
+[
+"Magnite 1.0 Turbo Exclusive CVT",
+29990
+],
+[
+"Kicks 1.0T Sense EDC",
+31990
+],
+[
+"Kicks 1.0T Advance EDC",
+33990
+],
+[
+"Kicks 1.0T Exclusive EDC",
+36490
+],
+[
+"Qashqai 1.3 T Exclusive AWD CVT",
+46990
+],
+[
+"X-Trail 1.5 e-Power e-4ORCE Advance",
+49990
+],
+[
+"X-Trail 1.5 e-Power e-4ORCE Exclusive",
+54990
+],
+[
+"Frontier C/S S 4x2 2.5 M/T",
+32990
+],
+[
+"Frontier C/D S 4x2 2.5 M/T",
+34990
+],
+[
+"Frontier C/D SE 4x2 2.5 M/T",
+37990
+],
+[
+"Frontier C/D XE 4x2 2.5 A/T",
+38990
+],
+[
+"Frontier C/D PRO-4X 4x4 2.5 A/T",
+44990
+],
+[
+"Frontier C/D S 4x2 2.3 DDTTi M/T",
+45990
+],
+[
+"Frontier C/D SE 4x4 2.3 DDTTi M/T",
+54990
+],
+[
+"Frontier C/D XE 4x4 2.3 DDTTi M/T",
+56990
+],
+[
+"Frontier C/D XE 4x4 2.3 DDTTi A/T",
+59990
+],
+[
+"Frontier C/D PRO-4X 4x4 2.3 DDTTi A/T",
+61990
+],
+[
+"Frontier C/D LE 4x4 2.3 DDTTi A/T",
+62990
+],
+[
+"Frontier Pro PHEV LE 4WD 4DHT",
+64990
+],
+[
+"Frontier Pro PHEV Platinum 4WD 4DHT",
+69990
+]
+]
+},
+"OMODA-JAECOO": {
+"n": 10,
+"g": "5 años o 150.000 km ( 8 años o 150.000 km para la batería ).",
+"x": [
+[
+"Omoda 4 EV Comfort (67 kWh)",
+25990
+],
+[
+"Omoda 4 EV Luxury (67 kWh)",
+27990
+],
+[
+"Omoda 5 SHS Luxury 1.5T DHT",
+27990
+],
+[
+"Omoda 5 SHS Premium 1.5T DHT",
+31990
+],
+[
+"Omoda E5 Comfort Standard Range (51 kWh)",
+25990
+],
+[
+"Omoda E5 Luxury Standard Range (51 kWh)",
+27990
+],
+[
+"Omoda E5 Luxury (59 kWh)",
+30990
+],
+[
+"Jaecoo 5 EV Comfort (58,9 kWh)",
+27990
+],
+[
+"Jaecoo 5 EV Luxury (58,9 kWh)",
+30990
+],
+[
+"Jaecoo 7 PHEV 1.5T GDI DHT",
+39990
+]
+]
+},
+"PEUGEOT": {
+"n": 20,
+"g": "3 años o 100.000 km. En híbridos y eléctricos ( 8 años o 160.000 km para la batería).",
+"x": [
+[
+"208 Active 1.0 BVM5",
+17990
+],
+[
+"208 Style 1.0 BVM5",
+19990
+],
+[
+"208 T200 MHEV Allure 1.0 CVT",
+23490
+],
+[
+"208 T200 MHEV GT 1.0 CVT",
+25490
+],
+[
+"308 Hybrid 1.2 145 GT e-DCS6",
+39990
+],
+[
+"2008 T200 MHEV Allure 1.0 CVT",
+27990
+],
+[
+"2008 T200 MHEV GT 1.0 CVT",
+29990
+],
+[
+"2008 Hybrid 1.2 145 GT e-DCS6",
+36990
+],
+[
+"3008 Hybrid 1.2 145 Allure e-DCS6",
+43490
+],
+[
+"3008 Hybrid 1.2 145 GT e-DCS6",
+48490
+],
+[
+"E-3008 GT AWD Dual Motor (73 kWh)",
+59990
+],
+[
+"5008 Hybrid 1.2 145 GT e-DCS6",
+52990
+],
+[
+"Partner M69 Confort 1.6",
+15990
+],
+[
+"Partner M69 Confort 1.6 HDi",
+22490
+],
+[
+"Partner 1.6 HDI 92 L2",
+35990
+],
+[
+"e-Partner L1 (50 kWh)",
+39990
+],
+[
+"Expert N1 Pack 2.2 HDI 150 L3H1",
+37990
+],
+[
+"E-Expert L3H1 (75 kWh)",
+47990
+],
+[
+"Boxer L2H2 2.2 HDi",
+40990
+],
+[
+"Boxer L4H2 2.2 HDi",
+43990
+]
+]
+},
+"PORSCHE": {
+"n": 68,
+"g": "6 años o 200.000 kilómetros ( con posibilidad de renovarla hasta 15 años con Porsche Approved).",
+"x": [
+[
+"Taycan (89 kWh)",
+183200
+],
+[
+"Taycan 4 (89 kWh)",
+191400
+],
+[
+"Taycan Black Edition (105 kWh)",
+204400
+],
+[
+"Taycan 4 Black Edition (105 kWh)",
+214000
+],
+[
+"Taycan 4S (105 kWh)",
+214700
+],
+[
+"Taycan 4S Black Edition (105 kWh)",
+226700
+],
+[
+"Taycan GTS (105 kWh)",
+252300
+],
+[
+"Taycan Turbo (105 kWh)",
+266500
+],
+[
+"Taycan Turbo S (105 kWh)",
+311100
+],
+[
+"Taycan Turbo GT (105 kWh)",
+341300
+],
+[
+"Taycan Turbo GT Weissach Package (105 kWh)",
+341300
+],
+[
+"Taycan 4 Cross Turismo (105 kWh)",
+202900
+],
+[
+"Taycan 4S Cross Turismo (105 kWh)",
+223700
+],
+[
+"Taycan Turbo Cross Turismo (105 kWh)",
+268300
+],
+[
+"Panamera 4 E-Hybrid 2.9 V6 bi-turbo PDK",
+327900
+],
+[
+"Panamera 4S E-Hybrid 2.9 V6 bi-turbo PDK",
+363400
+],
+[
+"Panamera GTS 4.0 V8 bi-turbo PDK",
+439100
+],
+[
+"Panamera Turbo E-Hybrid 4.0 V8 bi-turbo PDK",
+429900
+],
+[
+"Panamera Turbo S E-Hybrid 4.0 V8 bi-turbo PDK",
+484800
+],
+[
+"911 Carrera Coupé 3.0 bi-turbo PDK",
+352900
+],
+[
+"911 Carrera T Coupé 3.0 bi-turbo M/T",
+380500
+],
+[
+"911 Carrera S Coupé 3.0 bi-turbo PDK",
+411400
+],
+[
+"911 Carrera 4S Coupé 3.0 bi-turbo PDK",
+431000
+],
+[
+"911 Carrera GTS T-Hybrid Coupé 3.6 turbo PDK",
+439400
+],
+[
+"911 Carrera 4 GTS T-Hybrid Coupé 3.6 turbo PDK",
+458500
+],
+[
+"911 Carrera 4S Cabriolet 3.0 bi-turbo PDK",
+468900
+],
+[
+"911 Carrera 4 GTS T-Hybrid Cabriolet 3.6 turbo PDK",
+489700
+],
+[
+"911 Targa 4S 3.0 bi-turbo PDK",
+473300
+],
+[
+"911 Targa GTS T-Hybrid 3.6 turbo PDK",
+489700
+],
+[
+"911 Turbo S T-Hybrid 3.6 turbo PDK",
+639700
+],
+[
+"911 Turbo S T-Hybrid Cabriolet 3.6 turbo PDK",
+679700
+],
+[
+"911 GT3 4.0 M/T",
+572600
+],
+[
+"911 GT3 Pack Touring 4.0 M/T",
+572600
+],
+[
+"911 GT3 S/C 4.0 M/T",
+719900
+],
+[
+"Macan Electric (100 kWh)",
+114000
+],
+[
+"Macan 4 Electric (100 kWh)",
+118400
+],
+[
+"Macan 4S Electric (100 kWh)",
+130600
+],
+[
+"Macan GTS Electric (100 kWh)",
+147300
+],
+[
+"Macan Turbo Electric (100 kWh)",
+155800
+],
+[
+"Macan 2.0 turbo PDK",
+145100
+],
+[
+"Macan T 2.0 turbo PDK",
+155300
+],
+[
+"Macan S 2.9 V6 bi-turbo PDK",
+210000
+],
+[
+"Macan GTS 2.9 V6 bi-turbo PDK",
+237100
+],
+[
+"Cayenne Electric (113 kWh)",
+141600
+],
+[
+"Cayenne S Electric (113 kWh)",
+155800
+],
+[
+"Cayenne Turbo Electric (113 kWh)",
+204800
+],
+[
+"Cayenne Coupé Electric (113 kWh)",
+143700
+],
+[
+"Cayenne S Coupé Electric (113 kWh)",
+160100
+],
+[
+"Cayenne Turbo Coupé Electric (113 kWh)",
+208100
+],
+[
+"Cayenne 3.0 V6 turbo Tiptronic S",
+212200
+],
+[
+"Cayenne Black Edition 3.0 V6 turbo Tiptronic S",
+235500
+],
+[
+"Cayenne E-Hybrid 3.0 V6 turbo Tiptronic S",
+250100
+],
+[
+"Cayenne E-Hybrid Black Edition 3.0 V6 turbo Tiptronic S",
+271300
+],
+[
+"Cayenne S E-Hybrid 3.0 V6 turbo Tiptronic S",
+277800
+],
+[
+"Cayenne S 4.0 V8 bi-turbo Tiptronic S",
+285900
+],
+[
+"Cayenne S E-Hybrid Black Edition 3.0 V6 turbo Tiptronic S",
+294200
+],
+[
+"Cayenne GTS 4.0 V8 bi-turbo Tiptronic S",
+330000
+],
+[
+"Cayenne Turbo E-Hybrid 4.0 V8 bi-turbo Tiptronic S",
+399200
+],
+[
+"Cayenne Coupé 3.0 V6 turbo Tiptronic S",
+215600
+],
+[
+"Cayenne Coupé Black Edition 3.0 V6 turbo Tiptronic S",
+239900
+],
+[
+"Cayenne E-Hybrid Coupé 3.0 V6 turbo Tiptronic S",
+251300
+],
+[
+"Cayenne E-Hybrid Coupé Black Edition 3.0 V6 turbo Tiptronic S",
+274000
+],
+[
+"Cayenne S Coupé E-Hybrid 3.0 V6 turbo Tiptronic S",
+277200
+],
+[
+"Cayenne S Coupé 4.0 bi-turbo Tiptronic S",
+289500
+],
+[
+"Cayenne S Coupé E-Hybrid Black Edition 3.0 V6 turbo Tiptronic S",
+297200
+],
+[
+"Cayenne GTS Coupé 4.0 V8 bi-turbo Tiptronic S",
+331900
+],
+[
+"Cayenne Turbo E-Hybrid Coupé 4.0 V8 bi-turbo Tiptronic S",
+402100
+],
+[
+"Cayenne Turbo GT Coupé 4.0 V8 bi-turbo Tiptronic S",
+529500
+]
+]
+},
+"RAM": {
+"n": 12,
+"g": "3 años o 100.000 km.",
+"x": [
+[
+"Rampage Rebel 2.0 GME T4 AT9 4x4",
+48490
+],
+[
+"Rampage Big Horn 2.2 Multijet AT9 4x4",
+56990
+],
+[
+"Rampage R/T 2.0 GME T4 AT9 4x4",
+58490
+],
+[
+"Rampage Laramie 2.2 Multijet AT9 4x4",
+63490
+],
+[
+"Dakota Big Horn 2.2 Turbodiesel 4x4 AT8",
+59990
+],
+[
+"Dakota Warlock 2.2 Turbodiesel 4x4 AT8",
+63990
+],
+[
+"Dakota Laramie Night Edition 2.2 Turbodiesel 4x4 AT8",
+68990
+],
+[
+"1500 Black Express 3.6 V6 eTorque A/T 4x4",
+76900
+],
+[
+"1500 Big Horn Black Edition 3.6 V6 eTorque A/T 4x4",
+92500
+],
+[
+"1500 Laramie 3.0 Hurricane SST SO A/T 4x4",
+114900
+],
+[
+"1500 RHO 3.0 Hurricane SST HO A/T 4x4",
+182900
+],
+[
+"2500 Laramie 6.4 V8 Crew Cab A/T 4x4",
+92500
+]
+]
+},
+"RELY": {
+"n": 4,
+"g": "5 años o 200.000 km .",
+"x": [
+[
+"R8 2.4 MT5 2WD Comfort",
+24990
+],
+[
+"R8 2.4 MT5 2WD Luxury",
+29990
+],
+[
+"R8 2.3TD MT6 4WD Luxury",
+37990
+],
+[
+"R8 2.3TD AT8 4WD Limited",
+44990
+]
+]
+},
+"RENAULT": {
+"n": 30,
+"g": "3 años o 100.000 km.",
+"x": [
+[
+"Kwid Evolution 1.0 SCe",
+14500
+],
+[
+"Kwid Techno 1.0 SCe",
+15200
+],
+[
+"Kwid Bitono 1.0 SCe",
+15600
+],
+[
+"Kwid Outsider 1.0 SCe",
+15900
+],
+[
+"Kardian Evolution 1.0 TCe 120 EDC",
+24800
+],
+[
+"Kardian Techno 1.0 TCe 120 EDC",
+27000
+],
+[
+"Kardian Iconic 1.0 TCe 120 EDC",
+28000
+],
+[
+"Kardian Iconic (c/cuero) 1.0 TCe 120 EDC",
+29000
+],
+[
+"Duster Intens Plus 1.6 SCe M/T",
+24500
+],
+[
+"Duster Intens Plus 1.6 SCe CVT",
+24990
+],
+[
+"Duster Iconic 1.6 SCe CVT",
+30800
+],
+[
+"Duster Iconic Outsider 1.3 TCe CVT",
+31200
+],
+[
+"Boreal Evolution 1.3 TCe 156 EDC",
+36000
+],
+[
+"Boreal Iconic 1.3 TCe 156 EDC",
+41000
+],
+[
+"Arkana esprit Alpine E-Tech Hybrid 1.3 TCe EDC",
+39990
+],
+[
+"Koleos E-Tech Hybrid 1.5T 3-DHT 2WD",
+51990
+],
+[
+"Oroch Cargo 1.6 SCe M/T 2WD",
+19990
+],
+[
+"Oroch Cargo Pro 1.6 SCe M/T 2WD",
+20990
+],
+[
+"Oroch Zen 1.6 SCe M/T 2WD",
+21900
+],
+[
+"Oroch Intens Outsider 1.6 SCe M/T 2WD",
+24490
+],
+[
+"Oroch Intens 1.3 TCe CVT 2WD",
+25990
+],
+[
+"Oroch Intens Outsider 1.3 TCe CVT 2WD",
+27490
+],
+[
+"Oroch Intens Outsider 1.3 TCe M/T 4WD",
+28990
+],
+[
+"Kangoo Express 1.6 SCe 114 Comfort",
+22500
+],
+[
+"Kangoo Express 1.6 SCe 114 Comfort (5 puertas)",
+24500
+],
+[
+"Kangoo E-Tech EV45 L2H1 (45 kWh)",
+44900
+],
+[
+"Master L1H1 2.3 dCi",
+38990
+],
+[
+"Master L2H2 2.3 dCi",
+43990
+],
+[
+"Master L3H2 2.3 dCi",
+45490
+],
+[
+"Master L3H2 Minibus 2.3 dCi",
+53490
+]
+]
+},
+"RIDDARA": {
+"n": 6,
+"g": "4 años o 100.000 km (8 años o 200.000 km para la batería).",
+"x": [
+[
+"RD6 Eco 55 RWD (55 kWh)",
+29990
+],
+[
+"RD6 Eco RWD (63 kWh)",
+32000
+],
+[
+"RD6 Eco 4WD (73 kWh)",
+36990
+],
+[
+"RD6 Luxury 550 RWD (86 kWh)",
+49990
+],
+[
+"Horizon Pro 4WD (73 kWh)",
+47990
+],
+[
+"Horizon Ultra 4WD (86 kWh)",
+52990
+]
+]
+},
+"ROX": {
+"n": 4,
+"g": "5 años o 200.000 km (8 años o 250.000 km para la batería).",
+"x": [
+[
+"01 AWD 7S (56,01 kWh)",
+79990
+],
+[
+"01 AWD 6S (56,01 kWh)",
+82990
+],
+[
+"Adamas AWD 7S (56,01 kWh)",
+89990
+],
+[
+"Adamas AWD 6S (56,01 kWh)",
+92990
+]
+]
+},
+"SEAT": {
+"n": 3,
+"g": "5 años o 100.000 km.",
+"x": [
+[
+"León Style 1.4 TSI Tiptronic",
+43950
+],
+[
+"León FR 1.4 TSI Tiptronic",
+49950
+],
+[
+"Arona 1.0 TSI Style A/T",
+28990
+]
+]
+},
+"SMART": {
+"n": 8,
+"g": "3 años o 100.000km (8 años o 160.000 km para motor y batería)",
+"x": [
+[
+"#1 Pure RWD (49 kWh)",
+34990
+],
+[
+"#1 Pro+ RWD (66 kWh)",
+41990
+],
+[
+"#1 Brabus AWD (66 kWh)",
+60990
+],
+[
+"#3 Pro RWD (49 kWh)",
+39990
+],
+[
+"#3 Pro+ RWD (66 kWh)",
+46990
+],
+[
+"#3 Brabus AWD (66 kWh)",
+63990
+],
+[
+"#5 Pro+ RWD (100 kWh)",
+59990
+],
+[
+"#5 Brabus AWD (100 kWh)",
+69990
+]
+]
+},
+"SOUEAST": {
+"n": 7,
+"g": "5 años o 100.000 km (en S07 y S09). 7 años o 150.000 km ( en S06).",
+"x": [
+[
+"S06 Luxury 1.5T 230T GDI 7DCT",
+28990
+],
+[
+"S06 DM Comfort 1.5TD 1-DHT",
+30990
+],
+[
+"S06 DM Luxury 1.5TD 1-DHT",
+34990
+],
+[
+"S07 Luxury 1.5T 230T TCI M/T",
+29990
+],
+[
+"S07 Luxury 1.5T 230T TCI 6DCT",
+32490
+],
+[
+"S09 Luxury 1.6T 290T GDI 7DCT",
+38990
+],
+[
+"S08 DM Luxury 1.5TD 1-DHT",
+39990
+]
+]
+},
+"SUBARU": {
+"n": 11,
+"g": "3 años o 100.000 km. (8 años o 100.000 km para la batería en híbridos)",
+"x": [
+[
+"WRX Sedán 2.4i High EyeSight M/T AWD (HF)",
+80800
+],
+[
+"WRX Sedán 2.4i tS EyeSight M/T AWD (RW)",
+86800
+],
+[
+"WRX Sedán 2.4i tS EyeSight CVT AWD (QF)",
+92800
+],
+[
+"WRX Wagon 2.4i EyeSight CVT AWD (QF)",
+92800
+],
+[
+"Crosstrek 2.0i-L e-Boxer CVT EyeSight (LB)",
+45800
+],
+[
+"Crosstrek 2.0i-S e-Boxer CVT EyeSight (JI)",
+53800
+],
+[
+"Crosstrek 2.0i-L CVT EyeSight (WI)",
+56000
+],
+[
+"Crosstrek 2.0i-S CVT EyeSight (JI)",
+58800
+],
+[
+"Forester 2.5i-S ES e-Boxer SHEV CVT",
+66800
+],
+[
+"Forester 2.5i-L ES CVT",
+69900
+],
+[
+"Forester 2.5i-S ES CVT",
+73800
+]
+]
+},
+"SUZUKI": {
+"n": 22,
+"g": "3 años o 100.000 km (extensible a 10 años o 200.000 km).",
+"x": [
+[
+"Alto 1.0 GL M/T",
+13990
+],
+[
+"Celerio 1.0 GL M/T",
+15990
+],
+[
+"Celerio 1.0 GL AMT",
+17290
+],
+[
+"Dzire Hybrid 1.2 GLX M/T",
+18990
+],
+[
+"Dzire Hybrid 1.2 GLX CVT",
+20990
+],
+[
+"Swift Hybrid 1.2 GL M/T",
+16990
+],
+[
+"Swift Hybrid 1.2 GL CVT",
+18990
+],
+[
+"Swift Hybrid 1.2 GLX M/T",
+20990
+],
+[
+"Swift Hybrid 1.2 GLX CVT",
+22990
+],
+[
+"Swift Sport 1.4 Boosterjet M/T",
+29990
+],
+[
+"Swift Sport 1.4 Boosterjet A/T",
+32990
+],
+[
+"Fronx Hybrid 1.5 Dualjet SHVS GL M/T",
+22990
+],
+[
+"Fronx Hybrid 1.5 Dualjet SHVS GL A/T",
+24990
+],
+[
+"Fronx Hybrid 1.5 Dualjet SHVS GLX M/T",
+25990
+],
+[
+"Fronx Hybrid 1.5 Dualjet SHVS GLX A/T",
+27990
+],
+[
+"Jimny 3 Puertas 1.5 GL M/T",
+27990
+],
+[
+"Jimny 3 Puertas 1.5 GLX A/T",
+32990
+],
+[
+"Jimny 5 Puertas 1.5 GL M/T",
+31990
+],
+[
+"Jimny 5 Puertas 1.5 GLX A/T",
+34990
+],
+[
+"Vitara Across Hybrid 1.5 Dualjet SHVS GLX A/T",
+29990
+],
+[
+"e Vitara GL FWD (61 kWh)",
+35990
+],
+[
+"e Vitara GLX FWD (61 kWh)",
+37990
+]
+]
+},
+"TESLA": {
+"n": 5,
+"g": "4 años u 80.000 km     (8 años o 160.000 km para la batería de 63 kWh y 192.000 km en la de 85 kWh).",
+"x": [
+[
+"Model 3 Standard Range RWD (63 kWh)",
+34890
+],
+[
+"Model 3 Premium Long Range RWD (85 kWh)",
+44240
+],
+[
+"Model 3 Performance AWD (85 kWh)",
+54740
+],
+[
+"Model Y Premium Standard Range RWD (63 kWh)",
+38740
+],
+[
+"Model Y Premium Long Range RWD (85 kWh)",
+48240
+]
+]
+},
+"TOYOTA": {
+"n": 30,
+"g": "3 años o 100.000 km (extensible a 10 años o 200.000 km). (+ 8 años o 160.000 km para la batería en los modelos híbridos y eléctricos).",
+"x": [
+[
+"Yaris Hatch 1.5 XLS CVT",
+25990
+],
+[
+"Yaris Hatch 1.5 S CVT",
+27990
+],
+[
+"Corolla Hybrid XEI 1.8 e-CVT",
+35990
+],
+[
+"Corolla Hybrid SEG 1.8 e-CVT",
+39990
+],
+[
+"Corolla XEI 2.0 CVT",
+40990
+],
+[
+"Corolla SEG 2.0 CVT",
+44990
+],
+[
+"Corolla GR-Sport 2.0 CVT",
+45990
+],
+[
+"GR Yaris 1.6 Turbo GR-Four M/T",
+72990
+],
+[
+"GR Yaris 1.6 Turbo GR-Four A/T",
+74990
+],
+[
+"Yaris Cross Hybrid XEI 1.5 e-CVT",
+32990
+],
+[
+"Yaris Cross Hybrid SEG 1.5 e-CVT",
+35990
+],
+[
+"Corolla Cross Hybrid XEI 1.8 e-CVT",
+38990
+],
+[
+"Corolla Cross Hybrid SEG 1.8 e-CVT",
+41990
+],
+[
+"Corolla Cross SEG 2.0 CVT",
+48990
+],
+[
+"bZ4X Limited 2WD (73,11 kWh)",
+49990
+],
+[
+"bZ4X Limited AWD-i (73,11 kWh)",
+52990
+],
+[
+"RAV4 Hybrid S Plus 2.5 e-CVT 2WD",
+58990
+],
+[
+"RAV4 Hybrid Adventure 2.5 e-CVT E-Four AWD",
+66990
+],
+[
+"RAV4 Hybrid Limited 2.5 e-CVT 2WD",
+68990
+],
+[
+"RAV4 Hybrid Limited 2.5 e-CVT E-Four AWD",
+71990
+],
+[
+"RAV4 PHEV Limited 2.5 e-CVT E-Four AWD",
+84990
+],
+[
+"Hilux 2.7 VVT-i SR 4x2",
+41990
+],
+[
+"Hilux 2.7 VVT-i SRV 4x4 A/T",
+49990
+],
+[
+"Hilux 2.8 D-4D DX 4x2",
+54990
+],
+[
+"Hilux 2.8 D-4D DX 4x4",
+60990
+],
+[
+"Hilux 2.8 D-4D SR 4x2",
+61990
+],
+[
+"Hilux 2.8 D-4D SR 4x4 A/T",
+67990
+],
+[
+"Hilux 2.8 D-4D SRV 4x2 A/T",
+71990
+],
+[
+"Hilux 2.8 D-4D SRV 4x4 A/T",
+76990
+],
+[
+"Hilux 2.8 D-4D SRX 4x4 A/T",
+79990
+]
+]
+},
+"VICTORY": {
+"n": 9,
+"g": "2 años o 70.000 km (5 años para batería en eléctricos).",
+"x": [
+[
+"GHT1025D 1.2 Pick-Up Cabina Simple (con a/a)",
+10390
+],
+[
+"GHT1025D 1.2 Pick-Up Cabina Simple (Box sin refrigeración)",
+13490
+],
+[
+"GHT1025D 1.2 Pick-Up Cabina Simple (Box refrigerado)",
+16450
+],
+[
+"GHT1025S 1.2 Pick-Up Cabina Doble (con a/a)",
+12290
+],
+[
+"SCH5020XXYD 1.2 Furgón (sin a/a)",
+10990
+],
+[
+"SCH5020XXYD 1.2 Furgón (con a/a)",
+12790
+],
+[
+"SCH6430 1.2 Mini Bus (11 pasajeros)",
+16990
+],
+[
+"SCH1030D-BEV1 Pick Up (41,86 kWh)",
+29036
+],
+[
+"SCH5032XXY-BEV4 Furgón (41,86 kWh)",
+29890
+]
+]
+},
+"VOLKSWAGEN": {
+"n": 36,
+"g": "2 años sin límite de kilometraje (Saveiro). 3 años o 100.000 km (Polo, Virtus, Tera, Nivus, T-Cross, Vento, Taos, Tiguan Allspace y Amarok).",
+"x": [
+[
+"Polo Track 1.0 MPI",
+16990
+],
+[
+"Polo Track 1.6 MSI",
+19990
+],
+[
+"Polo Comfortline 170 TSI 1.0 Automatic",
+24490
+],
+[
+"Polo Highline 170 TSI 1.0 Automatic",
+26990
+],
+[
+"Virtus Trendline 170 TSI 1.0 Automatic",
+25690
+],
+[
+"Virtus Comfortline 170 TSI 1.0 Automatic",
+28990
+],
+[
+"Virtus Highline 170 TSI 1.0 Automatic",
+31990
+],
+[
+"Virtus Exclusive 250 TSI 1.4 Automatic",
+35990
+],
+[
+"Vento Highline 250 TSI 1.4 A/T",
+49790
+],
+[
+"Vento GLI 350 TSI 2.0 DSG",
+54390
+],
+[
+"Tera Trend 1.0 MPI M/T",
+20990
+],
+[
+"Tera Comfort 170 TSI 1.0 A/T",
+24990
+],
+[
+"Tera High 170 TSI 1.0 A/T",
+26990
+],
+[
+"Tera Outfit 170 TSI 1.0 A/T",
+27990
+],
+[
+"Nivus Comfortline 170 TSI 1.0 M/T",
+25690
+],
+[
+"Nivus Comfortline 200 TSI 1.0 A/T",
+28990
+],
+[
+"Nivus Highline 200 TSI 1.0 A/T",
+32990
+],
+[
+"Nivus Outfit 200 TSI 1.0 A/T",
+33990
+],
+[
+"Nivus GTS 250 TSI 1.4 A/T",
+35990
+],
+[
+"T-Cross Trendline 170 TSI 1.0 M/T",
+28190
+],
+[
+"T-Cross Trendline 200 TSI 1.0 A/T",
+29490
+],
+[
+"T-Cross Comfortline 200 TSI 1.0 A/T",
+33290
+],
+[
+"T-Cross Highline 200 TSI 1.0 A/T",
+36490
+],
+[
+"T-Cross Extreme 200 TSI 1.0 A/T",
+37500
+],
+[
+"Taos Comfortline 250 TSI 1.4 Automatic",
+41390
+],
+[
+"Taos Highline 250 TSI 1.4 Automatic",
+43490
+],
+[
+"Tiguan Life 250 TSI 1.4 Automatic",
+45990
+],
+[
+"Tiguan Life 250 TSI 1.4 Automatic (c/techo solar)",
+48990
+],
+[
+"Tiguan R-Line 250 TSI 1.4 Automatic",
+52790
+],
+[
+"Saveiro Cabina Simple 1.6",
+17590
+],
+[
+"Saveiro Cabina Doble 1.6",
+17990
+],
+[
+"Saveiro Cabina Doble Extreme 1.6",
+20690
+],
+[
+"Saveiro Cabina Doble Extreme Plus 1.6",
+21990
+],
+[
+"Amarok 2.0 TDI Highline 4x2 M/T",
+57490
+],
+[
+"Amarok 2.0 TDI Highline 4x2 A/T",
+61690
+],
+[
+"Amarok 3.0 V6 TDI Highline 4x4 A/T",
+79990
+]
+]
+},
+"VOLVO": {
+"n": 16,
+"g": "2 años o 100.000 kilómetros o 3 años o 100.000 km (8 años o 160.000 km para la batería, en EX30) .",
+"x": [
+[
+"EX30 Core Single Engine Extended Range (E60) RWD (69 kWh)",
+39900
+],
+[
+"EX30 Ultra Single Engine Extended Range (E60) RWD (69 kWh)",
+54900
+],
+[
+"XC40 B4 Plus Dark 2.0T 8AT",
+64900
+],
+[
+"XC40 B4 Ultra Dark 2.0T 8AT",
+69900
+],
+[
+"XC40 Recharge P6 RWD (69 kWh)",
+59900
+],
+[
+"XC40 Recharge P8 AWD (78 kWh)",
+69900
+],
+[
+"C40 Recharge P6 RWD (69 kWh)",
+64900
+],
+[
+"C40 Recharge Twin Ultimate AWD (78 kWh)",
+74900
+],
+[
+"XC60 Recharge Core T8 AWD 2.0 T A/T",
+94900
+],
+[
+"XC60 Recharge Ultimate T8 AWD 2.0 T A/T",
+104900
+],
+[
+"XC60 Recharge T8 Polestar Engineered AWD 2.0 T A/T",
+117900
+],
+[
+"XC90 Recharge Plus T8 AWD 2.0 T A/T",
+129900
+],
+[
+"XC90 Recharge Ultimate Bright T8 AWD 2.0 T A/T",
+143900
+],
+[
+"XC90 Recharge Ultimate Dark T8 AWD 2.0 T A/T",
+153900
+],
+[
+"EX90 Plus Twin Motor AWD (111 kWh)",
+144900
+],
+[
+"EX90 Ultra Twin Motor Performance AWD (111 kWh)",
+164900
+]
+]
+},
+"WULING": {
+"n": 4,
+"g": "3 años o 100.000 km (3 años o 100.000 km en batería).",
+"x": [
+[
+"Macaron Youth (17,3 kWh)",
+12490
+],
+[
+"Mini EV (26 kWh)",
+13990
+],
+[
+"Binguo EV (37,9 kWh)",
+18990
+],
+[
+"Bingo S Signature (41,9 kWh)",
+22990
+]
+]
+},
+"XPENG": {
+"n": 3,
+"g": "5 años o 120.000 kilómetros (8 años o 160.000 km en motor eléctrico y batería).",
+"x": [
+[
+"G6 Air RWD (68,02 kWh)",
+43990
+],
+[
+"G6 Performance AWD (80,23 kWh)",
+54990
+],
+[
+"G9 Performance AWD (94,6 kWh)",
+71990
+]
+]
+},
+"ZEEKR": {
+"n": 5,
+"g": "4 años o 100.000 kilómetros (8 años o 160.000 km en motor eléctrico y batería).",
+"x": [
+[
+"X Premium RWD (66 kWh)",
+42990
+],
+[
+"X Flagship AWD (66 kWh)",
+49990
+],
+[
+"7X Core RWD (75 kWh)",
+57990
+],
+[
+"7X Privilege AWD (100 kWh)",
+69990
+],
+[
+"001 Flagship AWD (100 kWh)",
+79990
+]
+]
+}
+}
