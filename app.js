@@ -14,6 +14,8 @@ const datosDe = (k, id) => { const a = buscar(k, id); return { id, nombre: a.nom
 // Un auto que ya no se vende 0 km va siempre como usado, y solo de los años que tienen precio
 const edades = a => a.usados ? [ANIO_HOY - a.usados[a.usados.length - 1][0], ANIO_HOY - a.usados[0][0]] : [1, 15];
 const ajustarEdad = a => { if (a.usados) { const [mi, ma] = edades(a); a.usado = true; a.edad = Math.min(ma, Math.max(mi, a.edad)); } return a; };
+const conEstado = (k, a, usado) => conTasa(k, a, { ...a, usado, kmPrevios: null, precio: a.id === 'otro' ? a.precio : null, seguro: null, patente: null, mantenimiento: null, reventa: null, gastosCompra: null });
+const PASOS_KM = [100, 250, 500, 750, 1000, 1250, 1500, 2000, 2500, 3000, 4000, 5000, 6000];
 const autoInicial = (k, id) => ajustarEdad({ ...datosDe(k, id), usado: false, edad: 3, kmPrevios: null, precio: null,
   pago: 'contado', entrega: 20, entregaPlata: null, entregaMon: 'USD', moneda: 'USD', plazo: 60, tasa: G.tasas[k].USD, gastos: 3.05, vida: 0.1,
   seguro: null, patente: null, mantenimiento: null, reventa: null, gastosCompra: null });
@@ -192,11 +194,11 @@ function titular() {
 }
 const paraVidrio = () => { const ah = R.ahorro;
   const N = tiempo(R.N), P = patrimonio(R.N / 12), casi = Math.abs(ah) < R.na.total * .01;
-  const auto = k => ({ nombre: nombreDe(k), precio: plata(R[k].precio), estado: estadoDe(k), mes: plata(gastoMes(k)),
+  const auto = k => ({ nombre: nombreDe(k), precio: plata(R[k].precio), usado: S[k].usado, soloUsado: !!S[k].usados, edad: S[k].usado ? `${S[k].edad} año${S[k].edad > 1 ? 's' : ''}` : '', mes: plata(gastoMes(k)),
     queda: P[k].total < 0 ? `Al venderlo en ${N} te faltan ${plata(-P[k].total)} para cancelar el préstamo` : `Al venderlo en ${N} te quedan ${plata(P[k].total)}` });
   return { titular: titulo(), bajada: `Con ${num(S.km)} km por mes, en ${N} ${casi ? 'los dos salen casi lo mismo' : `gastás ${plata(Math.abs(ah))} ${ah > 0 ? 'menos' : 'más'} con el eléctrico`}, contando lo que te dan al venderlos.`,
     ev: auto('ev'), na: auto('na'),
-    serieEv: R.serieEv, serieNa: R.serieNa, cruce: R.sinReventa || null, cruceTexto: R.sinReventa ? tiempo(R.sinReventa) : '', ejeAnios: S.anios, escenario: escenario(), moneda: S.ver }; };
+    serieEv: R.serieEv, serieNa: R.serieNa, cruce: R.sinReventa || null, cruceTexto: R.sinReventa ? tiempo(R.sinReventa) : '', ejeAnios: S.anios, km: num(S.km), kmLargo: S.km >= 10000 ? '00.000' : '0.000', kmTope: S.km <= PASOS_KM[0] ? -1 : S.km >= PASOS_KM.at(-1) ? 1 : 0, moneda: S.ver }; };
 
 /* gráfico */
 const paso = (r, n) => { const b = r / n, p = 10 ** Math.floor(Math.log10(b)), f = b / p; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * p; };
@@ -417,7 +419,7 @@ document.addEventListener('input', e => {
   const nk = i.id.match(/^(ev|na)_nombre$/); if (nk) { S[nk[1]].nombre = i.value.slice(0, 40); return todo(); }
   const uk = i.name.match(/^(ev|na)_usado$/);
   if (uk) { const k = uk[1], a = S[k], u = i.value === '1';
-    S[k] = conTasa(k, a, { ...a, usado: u, kmPrevios: null, precio: a.id === 'otro' ? a.precio : null, seguro: null, patente: null, mantenimiento: null, reventa: null, gastosCompra: null }); return todo(true); }
+    S[k] = conEstado(k, a, u); return todo(true); }
   if (i.name === 'ver') { S.ver = i.value; return todo(); }
   if (i.name === 'vista') { S.vista = i.value; return todo(true); }
   if (i.name === 'bat') { S.cambiaBateria = i.value === 'si'; return todo(); }
@@ -504,7 +506,8 @@ const ir = h => { if (location.hash !== h) location.hash = h; else ruta(); };
 function crear() {
   return creando ??= modulo.crearVidrio($('vidrio'), paraVidrio(), {
     alCuenta: () => ir('#cuenta'), alFuentes: () => ir('#fuentes'), alElegir: abrirElector,
-    alEscenario: id => { Object.assign(S, ESCENARIOS.find(x => x.id === id).set); todo(); }, alMoneda: m => { S.ver = m; todo(); }, alFallar: simple
+    alEstado: (k, u) => { if (S[k].usado !== u) { S[k] = conEstado(k, S[k], u); todo(); } },
+    alKm: d => { const v = d > 0 ? PASOS_KM.find(x => x > S.km) : PASOS_KM.findLast(x => x < S.km); if (v) { S.km = v; todo(); } }, alMoneda: m => { S.ver = m; todo(); }, alFallar: simple
   }).then(v => { vidrio = v; v.actualizar(paraVidrio()); return v; });
 }
 async function ruta() {

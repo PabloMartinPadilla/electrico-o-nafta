@@ -2,7 +2,7 @@
 // gruesos (resultado, eléctrico, naftero y gráfico),
 // con el contenido impreso encima. Módulo ES, depende solo de three (import map).
 //
-//   const v = await crearVidrio(contenedor, datos, { alCuenta, alFuentes, alEscenario, alMoneda, alElegir });
+//   const v = await crearVidrio(contenedor, datos, { alCuenta, alFuentes, alEstado, alKm, alMoneda, alElegir });
 //   v.actualizar(datos); await v.romper(); await v.armar(); v.destruir();
 //   const b = crearVolver(contenedor, { alVolver }); b.mostrar(); b.ocultar(); b.destruir();
 //
@@ -294,25 +294,27 @@ function disenar(W, H, d) {
     der -= L.items.at(-1).w + (doble ? 14 : 22);
   }
   L.items.push(L.items.splice(-2, 1)[0]);               // orden de tabulación: Dólares, Pesos
-  const esc = [['poco', 'Uso poco'], ['normal', 'Uso normal'], ['mucho', 'Uso mucho']];
-  const anchos = esc.map(e => medir(e[1], nt, 500)), aire = doble ? (w - 2 * pn - anchos.reduce((a, b) => a + b)) / 2 : Math.max(24, 44 * S);
-  const tot = anchos.reduce((a, b) => a + b) + 2 * aire;
-  let nx = doble ? pn : acotar(w / 2 - tot / 2, pn + marca + 10 + medir('¿Eléctrico o nafta?', nt, 600) + 26, der - tot - 26);
-  esc.forEach(([id, t], i) => {
-    const act = d.escenario === id;
-    texto('esc-' + id, t, nx, (doble ? 70 : fila1) + base, nt, { capa: 'nav', tag: 'button', peso: 500, color: act ? '#fff' : TENUE, activo: act, accion: ['escenario', id], alto: 44, px: Math.min(aire / 2, 16), claro: true });
-    nx += anchos[i] + aire;
-  });
+  // km por mes: un renglón propio en el celular, al centro en pantallas anchas
+  const kt = d.km + ' km por mes', ka = medir(d.kmLargo + ' km por mes', nt, 600), lado = doble ? 40 : Math.min(38, navH * .62), yk = doble ? 70 : fila1;
+  const tk0 = ka + 2 * (lado + 14), kx = doble ? w / 2 - tk0 / 2 : acotar(w / 2 - tk0 / 2, pn + marca + 10 + medir('¿Eléctrico o nafta?', nt, 600) + 26, der - tk0 - 26);
+  const redondo = (id, t, x, dir, voz, tope) => {
+    texto(id, t, x + lado / 2, yk + (nt + 5) * .36, nt + 5, { capa: 'nav', tag: 'button', ali: 'c', peso: 500, color: tope ? 'rgba(255,255,255,.3)' : '#fff', accion: ['km', dir], voz, pastilla: { x, y: yk - lado / 2, w: lado, h: lado, r: lado / 2, fondo: 'rgba(255,255,255,.13)', fondoSobre: 'rgba(255,255,255,.3)' } });
+    L.items.at(-1).caja = { x: x - 3, y: yk - 22, w: lado + 6, h: 44 };
+  };
+  redondo('km-menos', '−', kx, -1, 'Menos km por mes', d.kmTope < 0);
+  texto('km-valor', kt, kx + tk0 / 2, yk + base, nt, { capa: 'nav', ali: 'c', peso: 600, color: '#fff' });
+  redondo('km-mas', '+', kx + tk0 - lado, 1, 'Más km por mes', d.kmTope > 0);
 
   const Y = f => P.y + f * P.h, X = f => f * w;
   // Tarjeta de un auto: nombre, precio y «Cambiar» arriba; gasto por mes y reventa abajo
+  let corto = false;                                       // en pantallas muy bajas se saca el renglón de la reventa
   const medidas = (a, ancho, tn, ts, tg, junto = true) => {
-    const sangria = tn * .56 + 8, ls = cortar(a.nombre, ancho - sangria, tn, 500, -.01), meta = `${a.estado}, ${a.precio}`;
+    const sangria = tn * .56 + 8, ls = cortar(a.nombre, ancho - sangria, tn, 500, -.01), meta = a.edad ? `${a.precio}, ${a.edad}` : a.precio, fila = Math.max(ts * 2, 28);
     const aparte = medir(meta, ts, 400) + 14 + medir('Cambiar', ts, 500) > ancho, lm = aparte ? cortar(meta, ancho, ts, 400, 0) : [meta];
     while (tg > 16 && medir(a.mes, tg, 500, -.045) > ancho) tg -= .5;
-    const lado = junto && medir(a.mes, tg, 500, -.045) + tg * .2 + medir('por mes', ts + 1, 400) <= ancho, lq = cortar(a.queda, ancho, ts, 400, 0, true);
-    const arriba = ls.length * tn * 1.2 + (lm.length + (aparte ? 1 : 0)) * ts * 1.6, abajo = tg * .8 + (lado ? 0 : ts * 1.6) + ts * .5 + lq.length * ts * 1.42;
-    return { ls, lm, aparte, tg, lado, lq, arriba, abajo, alto: arriba + abajo };
+    const lado = junto && medir(a.mes, tg, 500, -.045) + tg * .2 + medir('por mes', ts + 1, 400) <= ancho, lq = corto ? [] : cortar(a.queda, ancho, ts, 400, 0, true);
+    const arriba = ls.length * tn * 1.2 + (lm.length + (aparte ? 1 : 0)) * ts * 1.6 + fila + ts * .9, abajo = tg * .8 + (lado ? 0 : ts * 1.6) + (corto ? 0 : ts * .5) + lq.length * ts * 1.42;
+    return { ls, lm, aparte, fila, tg, lado, lq, arriba, abajo, alto: arriba + abajo };
   };
   const tarjeta = (cual, a, x, y0, y1, ancho, tn, ts, tg, junto) => {
     const f = medidas(a, ancho, tn, ts, tg, junto), r = tn * .28, y = y0 + tn * .86;
@@ -321,15 +323,25 @@ function disenar(W, H, d) {
     const e = L.items.at(-1);
     if (f.aparte) b += ts * 1.7;
     texto('cam-' + cual, 'Cambiar', f.aparte ? x : e.izq + e.w + 14, b, ts, { tag: 'button', peso: 500, color: '#cfc7ff', sub: true, accion: ['elegir', cual], alto: dedo ? 42 : 30, voz: `Cambiar ${a.nombre}` });
+    // 0 km o usado
+    const yf = b + ts * .9, op = a.soloUsado ? [['1', 'Solo usado']] : [['0', '0 km'], ['1', 'Usado']];
+    let xo = x;
+    for (const [v, t] of op) {
+      const act = (v === '1') === a.usado, an = medir(t, ts, 600) + ts * 1.5;
+      texto(`est-${cual}-${v}`, t, xo + an / 2, yf + f.fila / 2 + ts * .36, ts, { tag: a.soloUsado ? 'p' : 'button', ali: 'c', peso: 600, color: act ? '#0b0b0e' : 'rgba(255,255,255,.88)', elegido: act, voz: a.soloUsado ? undefined : `${a.nombre}: ${t}`,
+        accion: a.soloUsado ? undefined : ['estado', cual, v === '1'], pastilla: { x: xo, y: yf, w: an, h: f.fila, r: 8, fondo: act ? '#e8e8ec' : 'rgba(255,255,255,.12)', fondoSobre: act ? '#fff' : 'rgba(255,255,255,.26)' } });
+      if (!a.soloUsado) L.items.at(-1).caja = { x: xo, y: yf - 2, w: an, h: f.fila + (dedo ? 12 : 4) };
+      xo += an + 6;
+    }
     b = y1 - f.abajo + f.tg * .78;
     texto('mes-' + cual, a.mes, x - f.tg * .03, b, f.tg, { peso: 500, tr: -.045, color: BLANCO });
     const g = L.items.at(-1);
     if (!f.lado) b += ts * 1.6;
     texto('por-' + cual, 'por mes', f.lado ? g.izq + g.w + f.tg * .2 : x, b, ts + 1, { color: 'rgba(255,255,255,.88)' });
-    texto('que-' + cual, f.lq, x, b + ts * 1.85, ts, {});
+    if (f.lq.length) texto('que-' + cual, f.lq, x, b + ts * 1.85, ts, {});
   };
   const boton = (x, y, tam, alto, ancho) => {
-    texto('cuenta', 'Hacer mi cuenta', x + ancho / 2, y + alto / 2 + tam * .36, tam, { tag: 'button', ali: 'c', peso: 600, color: '#101014', accion: ['cuenta'], pastilla: { x, y, w: ancho, h: alto, r: 6 } });
+    texto('cuenta', 'Hacer mi cuenta  →', x + ancho / 2, y + alto / 2 + tam * .36, tam, { tag: 'button', ali: 'c', peso: 600, tr: -.01, color: '#0b0b0e', voz: 'Hacer mi cuenta', accion: ['cuenta'], pastilla: { x, y, w: ancho, h: alto, r: Math.min(12, alto * .2) } });
     L.items.at(-1).caja = { x, y, w: ancho, h: alto };
   };
   const FU = 'De dónde salen los números →', AN = 'URUGUAY, DICIEMBRE DE 2026', vt = {};
@@ -350,8 +362,7 @@ function disenar(W, H, d) {
     let tr = .2; while (tr > 0 && medir(AN, nota, 500, tr) > la) tr -= .01;
     texto('ante', cortar(AN, la, nota, 500, tr), m, P.y + alto * 1.2 + nota * .8, nota, { tr, color: TENUE, peso: 500, lh: 1.4 });
     const yT = L.items.at(-1).lineas.at(-1).y + Math.max(P.h * .045, 12), ft = acotar(16 * S, 13, 18), bt = acotar(20 * S, 14, 22);
-    const bh = Math.max(42 * S, 38), bw = Math.max(120 * S, medir('Hacer mi cuenta', ft, 600) + 32), enFila = bw + 22 + medir(FU, ft, 500) <= la;
-    const by = fondo - bh - (enFila ? 0 : ft * 2.2);
+    const bh = Math.max(74 * S, 48), by = fondo - bh - ft * 2.4;             // el botón ocupa todo el ancho del vidrio
     let tam = Math.min(92 * S, P.h * .15), ls, baj;
     for (; tam > 20; tam -= 1) {
       ls = cortar(d.titular, la, tam, 500, -.045, true); baj = cortar(d.bajada, la, bt, 400, 0);
@@ -360,12 +371,14 @@ function disenar(W, H, d) {
     let y = texto('titular', ls, m - tam * .04, yT + tam * .8, tam, { tag: 'h1', peso: 500, tr: -.045, lh: 1, color: 'grad' });
     const cabe = Math.max(0, Math.floor((by - bt * .8 - y - bt * 1.1 - tam * .24) / (bt * 1.42)));
     if (cabe >= baj.length) texto('bajada', baj, m, y + bt * 2 + tam * .24, bt, {});
-    boton(m, by, ft, bh, bw);
-    texto('fuentes', FU, enFila ? m + bw + 22 : m, enFila ? by + bh / 2 + ft * .36 : by + bh + ft * 1.9, ft, { tag: 'button', peso: 500, color: 'rgba(255,255,255,.8)', accion: ['fuentes'], subHover: true, claro: true });
+    boton(m, by, acotar(26 * S, 17, 30), bh, la);
+    texto('fuentes', FU, m, by + bh + ft * 2.1, ft, { tag: 'button', peso: 500, color: 'rgba(255,255,255,.8)', accion: ['fuentes'], subHover: true, claro: true });
     // autos: las mismas medidas en los dos, así se comparan de un vistazo
     const x1 = X(.39) + pad, a1 = X(.664) - pad - x1, x2 = X(.705) + pad, a2 = w - pad - x2, y0 = P.y + alto * 1.2, y1 = Y(.483) - alto * 1.2;
+    const alto2 = () => Math.max(medidas(d.ev, a1, ...tk(), false).alto, medidas(d.na, a2, ...tk(), false).alto) + 6;
     let k = 1; const tk = () => [Math.max(Math.max(24 * S, 15) * k, 13), Math.max(sec * k, 12), Math.min(76 * S, P.h * .15) * k];
-    while (k > .5 && Math.max(medidas(d.ev, a1, ...tk(), false).alto, medidas(d.na, a2, ...tk(), false).alto) + 6 > y1 - y0) k -= .03;
+    while (k > .5 && alto2() > y1 - y0) k -= .03;
+    if (alto2() > y1 - y0) { corto = true; k = 1; while (k > .5 && alto2() > y1 - y0) k -= .03; }
     const T = tk(); T[2] = Math.min(medidas(d.ev, a1, ...T).tg, medidas(d.na, a2, ...T).tg);
     T.push(medidas(d.ev, a1, ...T).lado && medidas(d.na, a2, ...T).lado);
     tarjeta('ev', d.ev, x1, y0, y1, a1, ...T); tarjeta('na', d.na, x2, y0, y1, a2, ...T);
@@ -376,33 +389,33 @@ function disenar(W, H, d) {
     /* — Vertical: resultado, los dos autos lado a lado y el gráfico — */
     const k = acotar(w / 358, 1, 1.6), m = chico ? 16 : w * .05, util = w - 2 * m, lean = .014;
     const sec = 13 * Math.min(k, 1.25), bt = 15 * Math.min(k, 1.3), ft = 14 * Math.min(k, 1.25), tn = 15 * Math.min(k, 1.4), tg = 40 * k;
-    const col2 = w * (.5 + lean) + sep / 2 + 12, a1 = w * (.5 - lean) - sep / 2 - 10 - m, a2 = w - m - col2, bh = 44, bw = medir('Hacer mi cuenta', ft, 600) + 28;
-    const corta = m + bw + 18 + medir(FU, ft, 500) > w - m, g = 15 * k, tick = sec + 9;
+    const col2 = w * (.5 + lean) + sep / 2 + 12, a1 = w * (.5 - lean) - sep / 2 - 10 - m, a2 = w - m - col2, bh = 52 * Math.min(k, 1.3), pie = 34;
+    const g = 15 * k, tick = sec + 9;
     const tgF = Math.min(medidas(d.ev, a1, tn, sec, tg).tg, medidas(d.na, a2, tn, sec, tg).tg);
     const junto = medidas(d.ev, a1, tn, sec, tgF).lado && medidas(d.na, a2, tn, sec, tgF).lado;
-    const altoAutos = Math.max(medidas(d.ev, a1, tn, sec, tgF, junto).alto, medidas(d.na, a2, tn, sec, tgF, junto).alto) + g * .8;
-    let plan;
+    const medirAutos = () => Math.max(medidas(d.ev, a1, tn, sec, tgF, junto).alto, medidas(d.na, a2, tn, sec, tgF, junto).alto) + g * .8;
+    let plan, altoAutos;
     // se van quitando cosas en orden de prioridad hasta que entra
-    buscar: for (const q of [{ ante: 1, baj: 1 }, { baj: 1 }, {}]) {
+    buscar: for (const q of [{ ante: 1, baj: 1 }, { baj: 1 }, {}, { corto: 1 }]) {
+      corto = !!q.corto; altoAutos = medirAutos();
       for (let tam = Math.min(46 * k, w * .125); tam >= 25; tam -= 1) {
         const ls = cortar(d.titular, util, tam, 500, -.045, true);
         if (ls.some(l => medir(l, tam, 500, -.045) > util)) continue;
         const baj = q.baj ? cortar(d.bajada, util, bt, 400, 0) : [];
-        const resto = P.h - (g * 1.2 + (q.ante ? sec + g * .7 : 0) + ls.length * tam + g * .7 + (q.baj ? baj.length * bt * 1.4 + g * .8 : 0) + bh + g * 2.2 + altoAutos + g * 2.4 + tick + g);
+        const resto = P.h - (g * 1.2 + (q.ante ? sec + g * .7 : 0) + ls.length * tam + g * .7 + (q.baj ? baj.length * bt * 1.4 + g * .8 : 0) + bh + pie + g * 1.9 + altoAutos + g * 2.4 + tick + g);
         if (resto >= (chico ? 92 : 100) * k) { plan = { q, tam, ls, baj, resto }; break buscar; }
       }
     }
-    if (!plan) plan = { q: {}, tam: 25, ls: cortar(d.titular, util, 25, 500, -.045, true), baj: [], resto: 80 };
+    if (!plan) plan = { q: {}, tam: 25, ls: cortar(d.titular, util, 25, 500, -.045, true), baj: [], resto: 0 };
     const { q, tam, ls, baj } = plan, extra = Math.max(0, plan.resto - 230 * k) / 5;    // aire de más, repartido
     let y = P.y + g * 1.2 + extra * .6;
     if (q.ante) { texto('ante', AN, m, y + sec * .8, Math.max(12, sec * .92), { tr: .1, color: TENUE, peso: 500 }); y += sec + g * .7; }
     texto('titular', ls, m - tam * .03, y + tam * .78, tam, { tag: 'h1', peso: 500, tr: -.045, lh: 1, color: 'grad' });
     y += ls.length * tam + g * .7 + extra * .5;
     if (q.baj) { texto('bajada', baj, m, y + bt * .9, bt, { lh: 1.4 }); y += baj.length * bt * 1.4 + g * .8 + extra * .5; }
-    boton(m, y, ft, bh, bw);
-    const lf = corta ? ['De dónde salen', 'los números →'] : [FU];
-    texto('fuentes', lf, m + bw + 18, y + bh / 2 + ft * .36 - (lf.length - 1) * ft * .66, ft, { tag: 'button', lh: 1.32, peso: 500, color: 'rgba(255,255,255,.8)', accion: ['fuentes'], subHover: true, claro: true });
-    y += bh + g * 1.1 + extra * .5; const c1 = y; y += g * 1.1;
+    boton(m, y, 18 * Math.min(k, 1.3), bh, util);
+    texto('fuentes', FU, m, y + bh + pie / 2 + ft * .5, ft, { tag: 'button', alto: 34, peso: 500, color: 'rgba(255,255,255,.8)', accion: ['fuentes'], subHover: true, claro: true });
+    y += bh + pie + g * .8 + extra * .5; const c1 = y; y += g * 1.1;
     tarjeta('ev', d.ev, m, y, y + altoAutos + extra, a1, tn, sec, tgF, junto); tarjeta('na', d.na, col2, y, y + altoAutos + extra, a2, tn, sec, tgF, junto);
     y += altoAutos + extra + g * 1.1; const c2 = y;
     const xf = w - m - medir('Eléctrico', sec, 600) - 9;
@@ -509,7 +522,8 @@ function pintarItem(c, it, encima) {
   const sobre = encima === it.id;
   if (it.pastilla) {
     const b = it.pastilla;
-    c.fillStyle = sobre ? '#36d67e' : '#e8e8ec'; c.beginPath(); c.roundRect(b.x, b.y, b.w, b.h, b.r); c.fill();
+    c.save(); if (!b.fondo) { c.shadowColor = sobre ? 'rgba(54,214,126,.55)' : 'rgba(255,255,255,.34)'; c.shadowBlur = b.h * .9; }
+    c.fillStyle = sobre ? b.fondoSobre || '#36d67e' : b.fondo || '#fff'; c.beginPath(); c.roundRect(b.x, b.y, b.w, b.h, b.r); c.fill(); c.restore();
   }
   if (it.punto) { c.fillStyle = it.punto.col; c.beginPath(); c.arc(it.punto.x, it.punto.y, it.punto.r, 0, 7); c.fill(); }
   if (it.color === 'grad') {
@@ -570,7 +584,7 @@ function pintar(c, L, A, f, encima) {
   for (const [x, y] of [[.56, .16], [.27, .56], [.47, .56], [.42, .85], [.73, .43], [.52, .43]]) c.lineTo(k.x + x * k.l, k.y + y * k.l);
   c.fill();
   pintarGrafico(c, L.g, A && A.g, suave(f));
-  const viejos = new Map(A ? A.items.map(i => [i.id, i]) : []), ig = i => JSON.stringify([i.lineas, i.tam, i.color, i.activo]);
+  const viejos = new Map(A ? A.items.map(i => [i.id, i]) : []), ig = i => JSON.stringify([i.lineas, i.tam, i.color, i.activo, i.pastilla]);
   const sale = 1 - suave(acotar(f / .35, 0, 1)), entra = suave(acotar((f - .25) / .45, 0, 1));
   for (const it of L.items) {
     const v = viejos.get(it.id), igual = !A || (v && ig(v) === ig(it));
@@ -611,7 +625,7 @@ const cargarFuente = () => Promise.race([
 /* ───────────────────────── Portada ───────────────────────── */
 
 /**
- * @param opciones.alCuenta/alFuentes/alEscenario/alMoneda/alElegir  acciones de los botones
+ * @param opciones.alCuenta/alFuentes/alEstado/alKm/alMoneda/alElegir  acciones de los botones
  * @param opciones.alFallar  (opcional) se perdió el contexto WebGL: mostrar la versión estática
  * @param opciones.adaptar   (opcional, true) bajar la resolución si va lento
  */
@@ -708,7 +722,7 @@ export async function crearVidrio(contenedor, datos, opciones = {}) {
       el.style.cssText = `left:${c.x}px;top:${c.y}px;width:${c.w}px;height:${c.h}px;font-size:${it.tam}px;font-weight:${it.peso};letter-spacing:${it.tr}em;line-height:1.2`;
       if (it.mudo) el.setAttribute('aria-hidden', 'true');
       if (it.voz) el.setAttribute('aria-label', it.voz);
-      if (it.accion && it.accion.length > 1 && it.accion[0] !== 'elegir') el.setAttribute('aria-pressed', !!it.activo);
+      if (it.accion && /moneda|estado/.test(it.accion[0])) el.setAttribute('aria-pressed', !!(it.activo || it.elegido));
       // Inter: ascendente .969 y descendente .241 → la línea de base cae a (1.2 − 1.21)/2 + .969 del tope
       while (el.childNodes.length > it.lineas.length) el.lastChild.remove();
       it.lineas.forEach((l, i) => {
@@ -727,7 +741,7 @@ export async function crearVidrio(contenedor, datos, opciones = {}) {
   function actuar(id) {
     if (roto || trans?.tipo === 'romper') return;
     const a = L.items.find(i => i.id === id)?.accion; if (!a) return;
-    ({ cuenta: opciones.alCuenta, fuentes: opciones.alFuentes, escenario: opciones.alEscenario, moneda: opciones.alMoneda, elegir: opciones.alElegir })[a[0]]?.(a[1]);
+    ({ cuenta: opciones.alCuenta, fuentes: opciones.alFuentes, estado: opciones.alEstado, km: opciones.alKm, moneda: opciones.alMoneda, elegir: opciones.alElegir })[a[0]]?.(a[1], a[2]);
   }
   function sobrevolar(id) { if (encima !== id) { encima = id; sucio = true; } }
   const mostrarCapas = si => { for (const c of capas.values()) c.style.visibility = si ? '' : 'hidden'; };
@@ -768,7 +782,7 @@ export async function crearVidrio(contenedor, datos, opciones = {}) {
     const S = L.S, nav = p.id === 'nav', sobre = p === piezaEncima;
     // resorte k170 c19, en pasos chicos para que sea estable con pocos cuadros
     const tz = sobre ? 1 : 0, dx = acotar((local.x - p.cx) / p.mx, -1, 1), dy = acotar((local.y - p.cy) / p.my, -1, 1);
-    const lad = nav ? .05 : .24, tx = sobre ? dy * (nav ? .16 : lad) : 0, ty = sobre ? dx * lad : 0;
+    const lad = nav ? .05 : .24, tx = sobre ? -dy * (nav ? .16 : lad) : 0, ty = sobre ? -dx * lad : 0;   // el lado del mouse viene hacia adelante
     let q = Math.min(dt, .1);
     while (q > 0) {
       const h = Math.min(q, 1 / 120); q -= h;
@@ -780,7 +794,7 @@ export async function crearVidrio(contenedor, datos, opciones = {}) {
     p.material.iridescence = mezcla(.55, 1, hov);
     p.material.envMapIntensity = ENTORNO * mezcla(1, 1.9, hov);
     const g = p.grupo, x = p.cx - L.w / 2, y = L.h / 2 - p.cy;
-    g.position.set(x, y, p.h * (nav ? 32 : 50) * Math.max(S, .4));
+    g.position.set(x, y, p.h * (nav ? 34 : 62) * Math.max(S, .4));
     g.rotation.set(p.ax, p.ay, 0);
     if (p.e) {
       const e = p.e, lado = x / (L.w / 2) || (p.a1 - .5) * .6, U = Math.max(L.W, 700), V = L.H;
@@ -832,7 +846,7 @@ export async function crearVidrio(contenedor, datos, opciones = {}) {
     // inclinación global
     const k = 1 - Math.exp(-dt / .3);
     raton.sx += (raton.x - raton.sx) * k; raton.sy += (raton.y - raton.sy) * k;
-    mundo.rotation.set(rad(raton.sy * 5.5 - .8), rad(raton.sx * 7 - 1.2), 0);
+    mundo.rotation.set(rad(-raton.sy * 5.5 - .8), rad(-raton.sx * 7 - 1.2), 0);
     mundo.updateMatrixWorld();
     luz.uGlow.value += ((raton.dentro && !trans ? 1 : 0) - luz.uGlow.value) * (1 - Math.exp(-dt / .18));
     if (trans) avanzar(ahora);
