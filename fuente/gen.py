@@ -9,7 +9,7 @@ P=[
   ojo='El Kwid tiene caja manual y viene menos equipado que el Seagull, que es automático. Parte de la diferencia de precio es por eso.'),
  dict(id='chico',titulo='Chico automático',detalle='Mismo precio de lista',ev=auto('seagullgsi','BYD Seagull GSi',dict(kwh=v('seagullgsi_bateria'),garantia=v('seagull_garantia'),garantiaBat=v('seagull_garantia_bateria'))),na=auto('c3','Citroën C3 1.6 automático',dict(garantia=v('c3_garantia'))),cubierta=75,ojo=''),
  dict(id='hatch',titulo='Hatchback',detalle='Compactos de ciudad y ruta',ev=auto('ex2','Geely EX2 Max',dict(kwh=v('ex2_bateria'),garantia=v('ex2_garantia'),garantiaBat=v('ex2_garantia_bateria'))),na=auto('onix','Chevrolet Onix Premier AT',dict(garantia=v('onix_garantia'))),cubierta=100,
-  ojo='El consumo del Onix automático en ciudad va de 6,4 a 10,6 L/100 km según quién lo midió. Usamos el más bajo.'),
+  ojo='El consumo del Onix automático en ciudad va de 9,4 a 15,6 km por litro según quién lo midió. Usamos el que gasta menos.'),
  dict(id='suvchico',titulo='SUV chico',detalle='Automáticos',ev=auto('yuanpro','BYD Yuan Pro GS',dict(kwh=v('yuanpro_bateria'),garantia=v('yuanpro_garantia'),garantiaBat=v('yuanpro_garantia_bateria'))),na=auto('tracker','Chevrolet Tracker LT AT',dict(garantia=v('tracker_garantia'))),cubierta=135,
   ojo='Para el Yuan Pro hay fuentes que dan hasta USD 27.990. Usamos la lista más nueva.'),
  dict(id='suv',titulo='SUV compacto',detalle='Misma marca, mismo precio',ev=auto('ex5','Geely EX5 Pro',dict(kwh=v('ex5_bateria'),garantia=v('ex5_garantia'),garantiaBat=v('ex5_garantia_bateria'))),na=auto('cityray','Geely Cityray GK',dict(garantia=v('cityray_garantia'))),cubierta=135,
@@ -59,7 +59,7 @@ for x in NV.NUEVOS:
 for a in AU['na']:
     if a['id']=='yariscross': a['seg']=SEG['suv_chico']
 AVISO={'tera':'El precio es de setiembre de 2025. Confirmalo.','yariscross':'El precio es de marzo de 2026. Confirmalo.','model3':'Precio estimado por Tesla para entregas desde el 1/1/2027. Antes era USD 38.240.','kwid':'Tiene caja manual y viene menos equipado que los eléctricos de su tamaño.',
- 'onix':'Su consumo en ciudad va de 6,4 a 10,6 L/100 km según quién lo midió. Usamos el más bajo.','yuanpro':'Hay fuentes que dan hasta USD 27.990.','ex5':'Podría subir entre USD 1.200 y 1.800 por el IMESI a eléctricos desde el 1/1/2027.',
+ 'onix':'Su consumo en ciudad va de 9,4 a 15,6 km por litro según quién lo midió. Usamos el que gasta menos.','yuanpro':'Hay fuentes que dan hasta USD 27.990.','ex5':'Podría subir entre USD 1.200 y 1.800 por el IMESI a eléctricos desde el 1/1/2027.',
  'ev3':'Podría subir por el IMESI a eléctricos desde el 1/1/2027.','mg4':'Es la versión de dos motores, que gasta más. Podría subir por el IMESI desde el 1/1/2027.'}
 for k in AU:
     for a in AU[k]:
@@ -138,15 +138,18 @@ add('Uso y reventa',['neum_14','neum_16','neum_17','neum_vida_nafta','neum_vida_
 for k,n,l in(('curva_nafta','Reventa del auto a nafta','retencion_uy_general'),('curva_ev','Reventa del eléctrico','retencion_modelos_uy')):
     b=v(k)['base'];F.append(dict(g='Uso y reventa',n=n,v=f"{b['1']}% al año, {b['3']}% a los 3, {b['5']}% a los 5 y {b['10']}% a los 10",f=str(V[k]['fecha']),l=V[l].get('link') or V[k].get('link') or '',t='estimado',d=True,
       o='Avisos de usados en Uruguay, con 7% de rebaja por negociación.' if k=='curva_nafta' else 'Avisos de usados en Uruguay hasta el año 4. Desde el año 5 es un supuesto: en Estados Unidos a los 5 años conservan 41%.'))
+k1=lambda x:f"{100/x:.1f}".replace('.',',')
+def porl(o,ev): # el valor como se muestra y, entre paréntesis, como lo publica la fuente
+    u='kWh' if ev else 'litro'
+    return f"{k1(o['ciudad'])} y {k1(o['ruta'])} km por {u} ({nf(o['ciudad'])} y {nf(o['ruta'])} {'kWh' if ev else 'L'}/100 km)"
 for a,o,inm in CAT:
-    un='kWh/100 km' if 'kwh' in o else 'L/100 km'
     F.append(dict(g='Autos',n=f"{o['nombre']}: precio de lista 0 km",v=f"USD {nf(a['precio'])}",f=str(a['precio_fecha']),l=a['precio_link'],t='estimado' if a['id']=='model3' else 'mercado',d=False,o={'tera':'Precio viejo, sin confirmar.','yariscross':'Precio viejo, sin confirmar.','model3':'Estimado por Tesla para 2027.'}.get(a['id'],'')))
-    F.append(dict(g='Autos',n=f"{o['nombre']}: consumo en ciudad y en ruta",v=f"{nf(o['ciudad'])} y {nf(o['ruta'])} {un}",f=str(a['consumo_fecha']),l=a['consumo_link'],t='estimado' if inm or a['tipo_dato']=='estimado' else 'mercado',d=True,
-      o=(f"INMETRO da {nf(a['ciudad'])} y {nf(a['ruta'])}. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas." if inm else 'No se pudo volver a abrir para confirmarlo.' if a['veredicto']=='no_confirmado' and a['id'] not in('tera','yariscross') else 'Medido en otra versión o año.' if a['tipo_dato']=='estimado' and a['id'] not in('tera','model3') else '')))
+    F.append(dict(g='Autos',n=f"{o['nombre']}: consumo en ciudad y en ruta",v=porl(o,'kwh' in o),f=str(a['consumo_fecha']),l=a['consumo_link'],t='estimado' if inm or a['tipo_dato']=='estimado' else 'mercado',d=True,
+      o=(f"INMETRO, de Brasil, da {k1(a['ciudad'])} y {k1(a['ruta'])} km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas." if inm else 'No se pudo volver a abrir para confirmarlo.' if a['veredicto']=='no_confirmado' and a['id'] not in('tera','yariscross') else 'Medido en otra versión o año.' if a['tipo_dato']=='estimado' and a['id'] not in('tera','model3') else '')))
 for x in NV.NUEVOS:
     o=x['auto'];g='Más autos eléctricos' if x['k']=='ev' else 'Más autos a nafta e híbridos'
     F.append(dict(g=g,n=f"{o['nombre']}: precio de lista 0 km",v=f"USD {nf(o['precio'])}",f=str(x['pf']),l=x['pl'],t='mercado',d=bool(x['pn']),o=x['pn']))
-    F.append(dict(g=g,n=f"{o['nombre']}: consumo en ciudad y en ruta",v=f"{nf(o['ciudad'])} y {nf(o['ruta'])} {'kWh' if x['k']=='ev' else 'L'}/100 km",f=str(x['cf']),l=x['cl']or'',t=x['ct'],d=x['ct']=='estimado',o=x['cn']))
+    F.append(dict(g=g,n=f"{o['nombre']}: consumo en ciudad y en ruta",v=porl(o,x['k']=='ev'),f=str(x['cf']),l=x['cl']or'',t=x['ct'],d=x['ct']=='estimado',o=x['cn']))
 def us(n,v_,k,o='',t=None):
     x=U[k];F.append(dict(g='Autos usados',n=n,v=v_,f=str(x['fecha']),l=x.get('link')or'',t=t or x['tipo'],d=x['veredicto']=='no_confirmado',o=o))
 us('Escribano para la compraventa','2% del precio más IVA, mínimo 6, 8 o 12 UR','transf_escribano','Faltan aportes y timbres, así que puede ser algo más. Suponemos que lo pagás vos.')

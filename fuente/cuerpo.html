@@ -85,8 +85,8 @@
 </section>
 
 <section class="vid">
- <h2 id="hSen">Qué cambia más el resultado</h2>
- <p class="nota">Movemos una sola cosa por vez y dejamos el resto como está en tu caso. La línea muestra en cuánto tiempo se paga el eléctrico. La raya vertical es tu caso.</p>
+ <h2 id="hSen">¿Y si cambia algo?</h2>
+ <p class="nota" id="senNota"></p>
  <div class="sen" id="sensibilidad"></div>
 </section>
 <section class="vid" id="trae">
@@ -122,8 +122,8 @@
   <div><h3>Gasto por mes</h3><p>Energía + seguro + patente + mantenimiento de todos los años, dividido por la cantidad de meses. Si hay préstamo, sumamos la primera cuota. El precio del auto, el cargador y los gastos de compra van aparte.</p></div>
   <div><h3>Lo que te queda al venderlo</h3><p>Lo que te dan por el auto ese año − la deuda que falte pagar. Lo que gastaste de menos con uno de los dos se muestra aparte y no se suma.</p></div>
   <div><h3>Contando la reventa</h3><p>Es como si vendieras los dos autos ese mes: gastado hasta ahí + deuda que falte pagar − valor de venta.</p></div>
-  <div><h3>Energía del eléctrico</h3><p>Km ÷ 100 × consumo ÷ (1 − lo que se pierde al cargar) × precio del kWh. En casa sumamos los $&nbsp;163 por mes que cuesta de más el cargo fijo de la tarifa horaria.</p></div>
-  <div><h3>Nafta</h3><p>Km ÷ 100 × consumo × precio del litro. El consumo mezcla ciudad y ruta según tu porcentaje.</p></div>
+  <div><h3>Energía del eléctrico</h3><p>Km ÷ km por kWh ÷ (1 − lo que se pierde al cargar) × precio del kWh. En casa sumamos los $&nbsp;163 por mes que cuesta de más el cargo fijo de la tarifa horaria.</p></div>
+  <div><h3>Nafta</h3><p>Km ÷ km por litro × precio del litro. El consumo mezcla ciudad y ruta según tu porcentaje.</p></div>
   <div><h3>Cuota del préstamo</h3><p>Cuota fija. La tasa que publican los bancos es efectiva anual (TEA). La pasamos a mensual, (1 + TEA) elevado a 1/12 − 1, y le sumamos el IVA de 22% a los intereses.</p></div>
   <div><h3>Sin contar dos veces</h3><p>Con préstamo no sumamos el precio y además las cuotas. Contamos la entrega y las cuotas. En el desglose separamos qué parte es el auto y qué parte es el costo de financiar.</p></div>
   <div><h3>Pesos, dólares y UI</h3><p>Todo se compara en dólares del mes en que se paga. La nafta, la luz y las cuotas en pesos o UI se pasan con el dólar esperado para ese mes. Los montos en pesos de esta página usan el dólar de hoy.</p></div>
@@ -131,7 +131,7 @@
   <div><h3>Precio sugerido de un usado</h3><p>Precio 0 km × lo que conserva un auto de esa edad ÷ 0,93. Ese 0,93 es el regateo: se paga más de lo que después te dan. Es una guía. Poné el precio del aviso que estés mirando.</p></div>
   <div><h3>Patente de un usado</h3><p>El naftero paga 4,5% de lo que vale cada año. El eléctrico empadronado hasta 2025 paga 2,25%. Al de 1 año lo tomamos como empadronado en 2026: paga 3% de su precio 0 km sin IVA. El mínimo es $&nbsp;8.770 por año, antes del descuento.</p></div>
   <div><h3>Comprar y mantener un usado</h3><p>Sumamos escribano (2% más IVA, con mínimos), trámites, una revisión mecánica y, en el eléctrico, un informe de batería. El service sale más caro cuando el auto pasa los 80.000 km y los 160.000 km. No sumamos roturas grandes.</p></div>
-  <div><h3>Autonomía</h3><p>Batería ÷ consumo × 100, de llena a vacía. A un usado le descontamos 2,3% de batería por año.</p></div>
+  <div><h3>Autonomía</h3><p>Batería (kWh) × km por kWh, de llena a vacía. A un usado le descontamos 2,3% de batería por año.</p></div>
   <div><h3>Batería con los años</h3><p>Usamos lo que midió Geotab en 22.700 eléctricos: 2,3% menos por año en promedio. El rango va de 1,5%, con poco uso y poca carga rápida, a 3%, cuando más del 12% de las cargas son rápidas y de mucha potencia. Es un promedio de 21 modelos y casi no incluye marcas chinas. No hay una medición propia de cada auto.</p></div>
   <div><h3>Lo que dejamos quieto</h3><p>Seguro, service y cubiertas van en dólares y sin aumentos. Patente y seguro se reparten por mes. No contamos lo que rendiría esa plata si la invirtieras.</p></div>
  </div>

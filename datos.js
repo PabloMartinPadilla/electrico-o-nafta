@@ -4639,7 +4639,7 @@ const AUTOS = {
    "seg": "Hatchback",
    "cubierta": 100,
    "hibrido": false,
-   "aviso": "Su consumo en ciudad va de 6,4 a 10,6 L/100 km según quién lo midió. Usamos el más bajo.",
+   "aviso": "Su consumo en ciudad va de 9,4 a 15,6 km por litro según quién lo midió. Usamos el que gasta menos.",
    "eq": {
     "a": 6,
     "s": [
@@ -9850,7 +9850,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "BYD New E2 X GS: consumo en ciudad y en ruta",
-  "v": "11,8 y 13,3 kWh/100 km",
+  "v": "8,5 y 7,5 km por kWh (11,8 y 13,3 kWh/100 km)",
   "f": "2022-03-11",
   "l": "https://www.autoblog.com.uy/2022/03/prueba-byd-new-e2-gs-at-449-kwh.html",
   "t": "estimado",
@@ -9870,7 +9870,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "BYD Yuan Plus EV480 Luxury: consumo en ciudad y en ruta",
-  "v": "13,1 y 14,6 kWh/100 km",
+  "v": "7,6 y 6,8 km por kWh (13,1 y 14,6 kWh/100 km)",
   "f": "2022-10-28",
   "l": "https://www.autoblog.com.uy/2022/10/prueba-byd-yuan-plus-ev480-gs-at-6048.html",
   "t": "estimado",
@@ -9890,7 +9890,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "GWM ORA 5 High: consumo en ciudad y en ruta",
-  "v": "14,1 y 17,2 kWh/100 km",
+  "v": "7,1 y 5,8 km por kWh (14,1 y 17,2 kWh/100 km)",
   "f": "2026-09-04",
   "l": "https://www.autoblog.com.uy/2027/06/prueba-gwm-ora-5-high-583-kwh.html",
   "t": "mercado",
@@ -9910,7 +9910,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Chevrolet Spark EUV Activ: consumo en ciudad y en ruta",
-  "v": "12,7 y 15,9 kWh/100 km",
+  "v": "7,9 y 6,3 km por kWh (12,7 y 15,9 kWh/100 km)",
   "f": "2025-08-15",
   "l": "https://www.autoblog.com.uy/2025/08/prueba-chevrolet-spark-euv-activ-419-kwh.html",
   "t": "mercado",
@@ -9930,7 +9930,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "JAC Ytterby: consumo en ciudad y en ruta",
-  "v": "12,4 y 17,2 kWh/100 km",
+  "v": "8,1 y 5,8 km por kWh (12,4 y 17,2 kWh/100 km)",
   "f": "2024-08-02",
   "l": "https://www.autoblog.com.uy/2024/08/prueba-jac-e-s3-ytterby-41-kwh.html",
   "t": "mercado",
@@ -9950,7 +9950,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "MG S5 EV Luxury Standard Range: consumo en ciudad y en ruta",
-  "v": "14,4 y 16,6 kWh/100 km",
+  "v": "6,9 y 6,0 km por kWh (14,4 y 16,6 kWh/100 km)",
   "f": "2026-08-14",
   "l": "https://www.autoblog.com.uy/2026/07/prueba-mgs5-ev-luxury-long-range-622-kwh.html",
   "t": "mercado",
@@ -9970,7 +9970,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "MG4 Deluxe AWD: consumo en ciudad y en ruta",
-  "v": "16,7 y 19,3 kWh/100 km",
+  "v": "6,0 y 5,2 km por kWh (16,7 y 19,3 kWh/100 km)",
   "f": "2023-12-27",
   "l": "https://www.autoblog.com.uy/2023/12/prueba-mg4-deluxe-awd-64-kwh.html",
   "t": "mercado",
@@ -9990,7 +9990,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "GAC Aion UT Max: consumo en ciudad y en ruta",
-  "v": "13,1 y 15,4 kWh/100 km",
+  "v": "7,6 y 6,5 km por kWh (13,1 y 15,4 kWh/100 km)",
   "f": "2026-03-06",
   "l": "https://www.autoblog.com.uy/2026/03/prueba-gac-aion-ut-max-60-kwh.html",
   "t": "mercado",
@@ -10010,7 +10010,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Dongfeng Nammi 430 EU: consumo en ciudad y en ruta",
-  "v": "11 y 16 kWh/100 km",
+  "v": "9,1 y 6,2 km por kWh (11 y 16 kWh/100 km)",
   "f": "2024-11-29",
   "l": "https://www.autoblog.com.uy/2024/11/prueba-nammi-by-dongfeng-430-423-kwh.html",
   "t": "mercado",
@@ -10030,7 +10030,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Dongfeng Vigo E2+: consumo en ciudad y en ruta",
-  "v": "11,8 y 14,5 kWh/100 km",
+  "v": "8,5 y 6,9 km por kWh (11,8 y 14,5 kWh/100 km)",
   "f": "2026-01-22",
   "l": "https://www.autoblog.com.uy/2026/01/prueba-dongfeng-vigo-e2-5187-kwh.html",
   "t": "mercado",
@@ -10050,7 +10050,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Kia EV3 Light+ Long Range: consumo en ciudad y en ruta",
-  "v": "12,5 y 16,4 kWh/100 km",
+  "v": "8,0 y 6,1 km por kWh (12,5 y 16,4 kWh/100 km)",
   "f": "2025-12-19",
   "l": "https://www.autoblog.com.uy/2025/12/prueba-kia-ev3-light-2wd-long-range-814.html",
   "t": "mercado",
@@ -10070,7 +10070,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Tesla Model 3 Premium Long Range RWD: consumo en ciudad y en ruta",
-  "v": "11,5 y 13,2 kWh/100 km",
+  "v": "8,7 y 7,6 km por kWh (11,5 y 13,2 kWh/100 km)",
   "f": "2026-10-15",
   "l": "https://www.autoblog.com.uy/2026/10/prueba-doble-tesla-model-3-premium-long.html",
   "t": "estimado",
@@ -10090,12 +10090,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Fiat Mobi Like 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "5,8 y 5,3 L/100 km",
+  "v": "17,2 y 18,9 km por litro (5,8 y 5,3 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO da 6,9 y 6,3. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "INMETRO, de Brasil, da 14,5 y 15,9 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
  },
  {
   "g": "Autos",
@@ -10110,7 +10110,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Hyundai HB20 1.6 Premium M/T: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,3 L/100 km",
+  "v": "14,5 y 18,9 km por litro (6,9 y 5,3 L/100 km)",
   "f": "2020-07-24",
   "l": "https://www.autoblog.com.uy/2020/07/prueba-hyundai-hb20-16-unique-mt.html",
   "t": "estimado",
@@ -10130,7 +10130,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Suzuki Swift Hybrid 1.2 GL M/T: consumo en ciudad y en ruta",
-  "v": "4,6 y 4 L/100 km",
+  "v": "21,7 y 25,0 km por litro (4,6 y 4 L/100 km)",
   "f": "2025-06-13",
   "l": "https://www.autoblog.com.uy/2025/06/prueba-suzuki-swift-hybrid-12-glx-mt.html",
   "t": "estimado",
@@ -10150,7 +10150,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "MG3 Hybrid+ 1.5 E-AT: consumo en ciudad y en ruta",
-  "v": "4,3 y 4,9 L/100 km",
+  "v": "23,3 y 20,4 km por litro (4,3 y 4,9 L/100 km)",
   "f": "2026-02-20",
   "l": "https://www.autoblog.com.uy/2026/02/prueba-mg3-hybrid-15-e-at.html",
   "t": "mercado",
@@ -10170,12 +10170,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Fiat Argo Trekking 1.3 CVT: consumo en ciudad y en ruta",
-  "v": "6,6 y 5,9 L/100 km",
+  "v": "15,2 y 16,9 km por litro (6,6 y 5,9 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO da 7,8 y 7. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "INMETRO, de Brasil, da 12,8 y 14,3 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
  },
  {
   "g": "Autos",
@@ -10190,12 +10190,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Peugeot 208 T200 MHEV Allure 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "6,5 y 6,1 L/100 km",
+  "v": "15,4 y 16,4 km por litro (6,5 y 6,1 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO da 7,7 y 7,2. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "INMETRO, de Brasil, da 13,0 y 13,9 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
  },
  {
   "g": "Autos",
@@ -10210,12 +10210,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Citroën Basalt 1.0 Turbo 200 CVT Shine: consumo en ciudad y en ruta",
-  "v": "7 y 6,2 L/100 km",
+  "v": "14,3 y 16,1 km por litro (7 y 6,2 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO da 8,3 y 7,3. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "INMETRO, de Brasil, da 12,0 y 13,7 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
  },
  {
   "g": "Autos",
@@ -10230,12 +10230,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Nissan Versa 1.6 Sense CVT: consumo en ciudad y en ruta",
-  "v": "7,4 y 5,7 L/100 km",
+  "v": "13,5 y 17,5 km por litro (7,4 y 5,7 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO da 8,7 y 6,7. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "INMETRO, de Brasil, da 11,5 y 14,9 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
  },
  {
   "g": "Autos",
@@ -10250,7 +10250,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Volkswagen Tera High 170 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "7,2 y 6,1 L/100 km",
+  "v": "13,9 y 16,4 km por litro (7,2 y 6,1 L/100 km)",
   "f": "2025-09-11",
   "l": "https://www.autoblog.com.uy/2025/09/prueba-volkswagen-tera-trend-10-mpi-mt.html",
   "t": "estimado",
@@ -10270,7 +10270,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Fiat Pulse Impetus T200 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "7,5 y 5,6 L/100 km",
+  "v": "13,3 y 17,9 km por litro (7,5 y 5,6 L/100 km)",
   "f": "2022-05-20",
   "l": "https://www.autoblog.com.uy/2022/05/prueba-fiat-pulse-impetus-t200-10-cvt.html",
   "t": "mercado",
@@ -10290,7 +10290,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Fiat Fastback Audace T200 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "7 y 5,9 L/100 km",
+  "v": "14,3 y 16,9 km por litro (7 y 5,9 L/100 km)",
   "f": "2023-05-05",
   "l": "https://www.autoblog.com.uy/2023/05/prueba-fiat-fastback-impetus-t200-10-cvt.html",
   "t": "mercado",
@@ -10310,7 +10310,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Peugeot 2008 T200 MHEV Allure 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,7 L/100 km",
+  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
   "f": "2024-10-18",
   "l": "https://www.autoblog.com.uy/2024/10/prueba-peugeot-2008-gt-10-turbo-200-cvt.html",
   "t": "estimado",
@@ -10330,7 +10330,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Hyundai Creta Safe 1.0 T-GDi A/T: consumo en ciudad y en ruta",
-  "v": "7,5 y 6,5 L/100 km",
+  "v": "13,3 y 15,4 km por litro (7,5 y 6,5 L/100 km)",
   "f": "2022-08",
   "l": "https://www.autoblog.com.uy/2022/08/prueba-hyundai-creta-limited-10-t-gdi-at.html",
   "t": "estimado",
@@ -10350,12 +10350,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Honda WR-V EX 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "7 y 6,6 L/100 km",
+  "v": "14,3 y 15,2 km por litro (7 y 6,6 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO da 8,3 y 7,8. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "INMETRO, de Brasil, da 12,0 y 12,8 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
  },
  {
   "g": "Autos",
@@ -10370,7 +10370,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Nissan Kicks 1.0T Advance EDC: consumo en ciudad y en ruta",
-  "v": "6,2 y 5,5 L/100 km",
+  "v": "16,1 y 18,2 km por litro (6,2 y 5,5 L/100 km)",
   "f": "2026-01-23",
   "l": "https://www.autoblog.com.uy/2026/01/prueba-nissan-kicks-10t-advance-edc.html",
   "t": "mercado",
@@ -10390,7 +10390,7 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Toyota Yaris Cross Hybrid SEG 1.5 e-CVT: consumo en ciudad y en ruta",
-  "v": "3,2 y 4,2 L/100 km",
+  "v": "31,2 y 23,8 km por litro (3,2 y 4,2 L/100 km)",
   "f": "2026-03-20",
   "l": "https://www.autoblog.com.uy/2026/03/prueba-toyota-yaris-cross-hybrid-seg-15.html",
   "t": "mercado",
@@ -10410,12 +10410,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Fiat Strada Freedom Cabina Doble 1.3 M/T: consumo en ciudad y en ruta",
-  "v": "6,6 y 5,8 L/100 km",
+  "v": "15,2 y 17,2 km por litro (6,6 y 5,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO da 7,8 y 6,9. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "INMETRO, de Brasil, da 12,8 y 14,5 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
  },
  {
   "g": "Autos",
@@ -10430,12 +10430,12 @@ const FUENTES = [
  {
   "g": "Autos",
   "n": "Chevrolet Montana LTZ 1.2 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "7,7 y 6,3 L/100 km",
+  "v": "13,0 y 15,9 km por litro (7,7 y 6,3 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
   "d": true,
-  "o": "INMETRO da 9,1 y 7,4. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
+  "o": "INMETRO, de Brasil, da 11,0 y 13,5 km por litro. Lo dividimos por 1,18, que es lo que mide de más frente a las pruebas uruguayas."
  },
  {
   "g": "Más autos eléctricos",
@@ -10450,7 +10450,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Bestune Xiaoma: consumo en ciudad y en ruta",
-  "v": "10,1 y 12,7 kWh/100 km",
+  "v": "9,9 y 7,9 km por kWh (10,1 y 12,7 kWh/100 km)",
   "f": "2025-03-18",
   "l": "https://www.autoblog.com.uy/2025/03/lanzamiento-bestune-xiaoma.html",
   "t": "estimado",
@@ -10470,7 +10470,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Changan Lumin: consumo en ciudad y en ruta",
-  "v": "9,8 y 12,3 kWh/100 km",
+  "v": "10,2 y 8,1 km por kWh (9,8 y 12,3 kWh/100 km)",
   "f": "2026-04",
   "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-changan-lumin.html?m=1",
   "t": "estimado",
@@ -10490,7 +10490,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BAW Pony EV: consumo en ciudad y en ruta",
-  "v": "9,5 y 12,5 kWh/100 km",
+  "v": "10,5 y 8,0 km por kWh (9,5 y 12,5 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -10510,7 +10510,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "JMC JMEV 2: consumo en ciudad y en ruta",
-  "v": "9,4 y 11,8 kWh/100 km",
+  "v": "10,6 y 8,5 km por kWh (9,4 y 11,8 kWh/100 km)",
   "f": "2026-06",
   "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-jmc-jmev-2.html",
   "t": "estimado",
@@ -10530,7 +10530,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BAW E7: consumo en ciudad y en ruta",
-  "v": "10,5 y 13,2 kWh/100 km",
+  "v": "9,5 y 7,6 km por kWh (10,5 y 13,2 kWh/100 km)",
   "f": "2026-04-02",
   "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-baw-l7-ev-my2026.html",
   "t": "estimado",
@@ -10550,7 +10550,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BAW E7 Pro: consumo en ciudad y en ruta",
-  "v": "10,6 y 13,3 kWh/100 km",
+  "v": "9,4 y 7,5 km por kWh (10,6 y 13,3 kWh/100 km)",
   "f": "2026-07-06",
   "l": "https://www.autoblog.com.uy/2026/07/lanzamiento-baw-e7-pro.html",
   "t": "estimado",
@@ -10570,7 +10570,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "MCrown Mini EV4: consumo en ciudad y en ruta",
-  "v": "9,8 y 12,3 kWh/100 km",
+  "v": "10,2 y 8,1 km por kWh (9,8 y 12,3 kWh/100 km)",
   "f": "2026-12-09",
   "l": "https://enchufados.uy/novedades/autos-electricos-mas-baratos-uruguay-2026",
   "t": "estimado",
@@ -10590,7 +10590,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Kaiyi e-Qute 04 28 kWh: consumo en ciudad y en ruta",
-  "v": "11,5 y 14,5 kWh/100 km",
+  "v": "8,7 y 6,9 km por kWh (11,5 y 14,5 kWh/100 km)",
   "f": "2026-06-12",
   "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
   "t": "estimado",
@@ -10610,7 +10610,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Kaiyi e-Qute 04 40 kWh: consumo en ciudad y en ruta",
-  "v": "12,3 y 15,5 kWh/100 km",
+  "v": "8,1 y 6,5 km por kWh (12,3 y 15,5 kWh/100 km)",
   "f": "2026-06-12",
   "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-kaiyi-e-qute-04.html",
   "t": "estimado",
@@ -10630,7 +10630,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "JMC JMEV 3 Easy: consumo en ciudad y en ruta",
-  "v": "11,7 y 14,7 kWh/100 km",
+  "v": "8,5 y 6,8 km por kWh (11,7 y 14,7 kWh/100 km)",
   "f": "2026-12",
   "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
   "t": "estimado",
@@ -10650,7 +10650,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "JMC JMEV 3 Easy Plus: consumo en ciudad y en ruta",
-  "v": "11,7 y 14,7 kWh/100 km",
+  "v": "8,5 y 6,8 km por kWh (11,7 y 14,7 kWh/100 km)",
   "f": "2026-12",
   "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-jmev-3-easy-plus.html",
   "t": "estimado",
@@ -10670,7 +10670,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "JMC JMEV Ewind Comfort: consumo en ciudad y en ruta",
-  "v": "14,3 y 18 kWh/100 km",
+  "v": "7,0 y 5,6 km por kWh (14,3 y 18 kWh/100 km)",
   "f": "2026-11-24",
   "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind-los-apuntes-del.html",
   "t": "estimado",
@@ -10690,7 +10690,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "JMC JMEV Ewind Luxury: consumo en ciudad y en ruta",
-  "v": "14,3 y 18 kWh/100 km",
+  "v": "7,0 y 5,6 km por kWh (14,3 y 18 kWh/100 km)",
   "f": "2026-11-24",
   "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-jmev-e-wind-los-apuntes-del.html",
   "t": "estimado",
@@ -10710,7 +10710,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Dongfeng Nammi 330: consumo en ciudad y en ruta",
-  "v": "11 y 16 kWh/100 km",
+  "v": "9,1 y 6,2 km por kWh (11 y 16 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -10730,7 +10730,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Dongfeng Nammi 330 EU: consumo en ciudad y en ruta",
-  "v": "11 y 16 kWh/100 km",
+  "v": "9,1 y 6,2 km por kWh (11 y 16 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -10750,7 +10750,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Dongfeng Vigo E2: consumo en ciudad y en ruta",
-  "v": "11,8 y 14,5 kWh/100 km",
+  "v": "8,5 y 6,9 km por kWh (11,8 y 14,5 kWh/100 km)",
   "f": "2026-01-22",
   "l": "https://www.autoblog.com.uy/2026/01/prueba-dongfeng-vigo-e2-5187-kwh.html",
   "t": "estimado",
@@ -10770,7 +10770,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Geely EX2 Pro: consumo en ciudad y en ruta",
-  "v": "10,3 y 14,1 kWh/100 km",
+  "v": "9,7 y 7,1 km por kWh (10,3 y 14,1 kWh/100 km)",
   "f": "2026-01-12",
   "l": "https://www.autoblog.com.uy/2026/01/prueba-geely-ex2-max-394-kwh.html",
   "t": "mercado",
@@ -10790,7 +10790,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Geely EX5 Urban: consumo en ciudad y en ruta",
-  "v": "13,1 y 16,8 kWh/100 km",
+  "v": "7,6 y 6,0 km por kWh (13,1 y 16,8 kWh/100 km)",
   "f": "2026-09-14",
   "l": "https://www.autoblog.com.uy/2025/07/prueba-geely-ex5-max-6022-kwh.html",
   "t": "estimado",
@@ -10810,7 +10810,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Geely EX5 Max: consumo en ciudad y en ruta",
-  "v": "13,1 y 16,8 kWh/100 km",
+  "v": "7,6 y 6,0 km por kWh (13,1 y 16,8 kWh/100 km)",
   "f": "2025-07-11",
   "l": "https://www.autoblog.com.uy/2025/07/prueba-geely-ex5-max-6022-kwh.html",
   "t": "mercado",
@@ -10830,7 +10830,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Chery QQ EV Comfort: consumo en ciudad y en ruta",
-  "v": "13,3 y 16,8 kWh/100 km",
+  "v": "7,5 y 6,0 km por kWh (13,3 y 16,8 kWh/100 km)",
   "f": "2026-11-23",
   "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
   "t": "estimado",
@@ -10850,7 +10850,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Chery QQ EV Luxury: consumo en ciudad y en ruta",
-  "v": "13,3 y 16,8 kWh/100 km",
+  "v": "7,5 y 6,0 km por kWh (13,3 y 16,8 kWh/100 km)",
   "f": "2026-11-23",
   "l": "https://www.autoblog.com.uy/2026/11/lanzamiento-chery-qq-ev.html",
   "t": "estimado",
@@ -10870,7 +10870,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BYD Seagull Surf: consumo en ciudad y en ruta",
-  "v": "12,3 y 14,6 kWh/100 km",
+  "v": "8,1 y 6,8 km por kWh (12,3 y 14,6 kWh/100 km)",
   "f": "2025-10-29",
   "l": "https://www.autoblog.com.uy/2025/10/contacto-byd-seagull-surf-432-kwh.html",
   "t": "mercado",
@@ -10890,7 +10890,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BYD Yuan Pro X: consumo en ciudad y en ruta",
-  "v": "12,7 y 16 kWh/100 km",
+  "v": "7,9 y 6,2 km por kWh (12,7 y 16 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -10910,7 +10910,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BYD Yuan Pro Max: consumo en ciudad y en ruta",
-  "v": "12,7 y 16 kWh/100 km",
+  "v": "7,9 y 6,2 km por kWh (12,7 y 16 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -10930,7 +10930,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BYD Sealion Blue EV: consumo en ciudad y en ruta",
-  "v": "14,2 y 16,8 kWh/100 km",
+  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -10950,7 +10950,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BYD Song Plus EV GS: consumo en ciudad y en ruta",
-  "v": "14,2 y 16,8 kWh/100 km",
+  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -10970,7 +10970,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "BYD Sealion 7 AWD: consumo en ciudad y en ruta",
-  "v": "14,2 y 16,8 kWh/100 km",
+  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -10990,7 +10990,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "MG4 EV Urban Comfort: consumo en ciudad y en ruta",
-  "v": "12,7 y 16 kWh/100 km",
+  "v": "7,9 y 6,2 km por kWh (12,7 y 16 kWh/100 km)",
   "f": "2026-08-27",
   "l": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
   "t": "estimado",
@@ -11010,7 +11010,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "MG4 EV Urban Deluxe: consumo en ciudad y en ruta",
-  "v": "12,7 y 16 kWh/100 km",
+  "v": "7,9 y 6,2 km por kWh (12,7 y 16 kWh/100 km)",
   "f": "2026-08-27",
   "l": "https://www.autoblog.com.uy/5027/04/lanzamiento-mg4-ev-urban.html",
   "t": "estimado",
@@ -11030,7 +11030,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "MG4 Standard: consumo en ciudad y en ruta",
-  "v": "14,1 y 17,7 kWh/100 km",
+  "v": "7,1 y 5,6 km por kWh (14,1 y 17,7 kWh/100 km)",
   "f": "2024-10-31",
   "l": "https://www.autoblog.com.uy/2024/10/lanzamiento-mg4-standard-2wd-51-kwh.html",
   "t": "estimado",
@@ -11050,7 +11050,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "MG S5 EV Comfort: consumo en ciudad y en ruta",
-  "v": "14,4 y 16,6 kWh/100 km",
+  "v": "6,9 y 6,0 km por kWh (14,4 y 16,6 kWh/100 km)",
   "f": "2026-08-14",
   "l": "https://www.autoblog.com.uy/2026/07/prueba-mgs5-ev-luxury-long-range-622-kwh.html",
   "t": "mercado",
@@ -11070,7 +11070,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "MG S5 EV Luxury Long Range: consumo en ciudad y en ruta",
-  "v": "14,4 y 16,6 kWh/100 km",
+  "v": "6,9 y 6,0 km por kWh (14,4 y 16,6 kWh/100 km)",
   "f": "2026-08-14",
   "l": "https://www.autoblog.com.uy/2026/07/prueba-mgs5-ev-luxury-long-range-622-kwh.html",
   "t": "estimado",
@@ -11090,7 +11090,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "GAC Aion UT: consumo en ciudad y en ruta",
-  "v": "13,1 y 15,4 kWh/100 km",
+  "v": "7,6 y 6,5 km por kWh (13,1 y 15,4 kWh/100 km)",
   "f": "2026-03-06",
   "l": "https://www.autoblog.com.uy/2026/03/prueba-gac-aion-ut-max-60-kwh.html",
   "t": "estimado",
@@ -11110,7 +11110,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "GAC Aion ES: consumo en ciudad y en ruta",
-  "v": "13 y 15 kWh/100 km",
+  "v": "7,7 y 6,7 km por kWh (13 y 15 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11130,7 +11130,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "GAC Aion V Plus: consumo en ciudad y en ruta",
-  "v": "13,6 y 15,8 kWh/100 km",
+  "v": "7,4 y 6,3 km por kWh (13,6 y 15,8 kWh/100 km)",
   "f": "2025-09-19",
   "l": "https://www.autoblog.com.uy/2025/09/prueba-gac-aion-v-7526-kwh.html",
   "t": "estimado",
@@ -11150,7 +11150,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "GAC Aion V Max: consumo en ciudad y en ruta",
-  "v": "13,6 y 15,8 kWh/100 km",
+  "v": "7,4 y 6,3 km por kWh (13,6 y 15,8 kWh/100 km)",
   "f": "2025-09-19",
   "l": "https://www.autoblog.com.uy/2025/09/prueba-gac-aion-v-7526-kwh.html",
   "t": "estimado",
@@ -11170,7 +11170,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "GWM ORA 5 Middle: consumo en ciudad y en ruta",
-  "v": "14,1 y 17,2 kWh/100 km",
+  "v": "7,1 y 5,8 km por kWh (14,1 y 17,2 kWh/100 km)",
   "f": "2026-09-04",
   "l": "https://www.autoblog.com.uy/2027/06/prueba-gwm-ora-5-high-583-kwh.html",
   "t": "mercado",
@@ -11190,7 +11190,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "GWM Haval Jolion Max EV Middle: consumo en ciudad y en ruta",
-  "v": "13,8 y 17,3 kWh/100 km",
+  "v": "7,2 y 5,8 km por kWh (13,8 y 17,3 kWh/100 km)",
   "f": "2026-12-11",
   "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html?m=0",
   "t": "estimado",
@@ -11210,7 +11210,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "GWM Haval Jolion Max EV High: consumo en ciudad y en ruta",
-  "v": "13,8 y 17,3 kWh/100 km",
+  "v": "7,2 y 5,8 km por kWh (13,8 y 17,3 kWh/100 km)",
   "f": "2026-12-11",
   "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-gwm-haval-jolion-max-ev.html?m=0",
   "t": "estimado",
@@ -11230,7 +11230,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Nevo Q05 Comfort: consumo en ciudad y en ruta",
-  "v": "12,6 y 14,8 kWh/100 km",
+  "v": "7,9 y 6,8 km por kWh (12,6 y 14,8 kWh/100 km)",
   "f": "2026-12",
   "l": "https://www.autoblog.com.uy/2026/12/prueba-nevo-q05-elite-519-kwh.html?m=0",
   "t": "estimado",
@@ -11250,7 +11250,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Nevo Q05 Luxury: consumo en ciudad y en ruta",
-  "v": "12,6 y 14,8 kWh/100 km",
+  "v": "7,9 y 6,8 km por kWh (12,6 y 14,8 kWh/100 km)",
   "f": "2026-12",
   "l": "https://www.autoblog.com.uy/2026/12/prueba-nevo-q05-elite-519-kwh.html?m=0",
   "t": "mercado",
@@ -11270,7 +11270,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Arcfox T1 Full: consumo en ciudad y en ruta",
-  "v": "13 y 16,3 kWh/100 km",
+  "v": "7,7 y 6,1 km por kWh (13 y 16,3 kWh/100 km)",
   "f": "2026-05-26",
   "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-arcfox-t1.html",
   "t": "estimado",
@@ -11290,7 +11290,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Omoda 4 EV Comfort: consumo en ciudad y en ruta",
-  "v": "13,9 y 17,5 kWh/100 km",
+  "v": "7,2 y 5,7 km por kWh (13,9 y 17,5 kWh/100 km)",
   "f": "2026-12-02",
   "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-omoda-4-ev.html",
   "t": "estimado",
@@ -11310,7 +11310,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Omoda E5 Comfort: consumo en ciudad y en ruta",
-  "v": "14,1 y 17,7 kWh/100 km",
+  "v": "7,1 y 5,6 km por kWh (14,1 y 17,7 kWh/100 km)",
   "f": "2026-06-03",
   "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
   "t": "estimado",
@@ -11330,7 +11330,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Omoda E5 Luxury: consumo en ciudad y en ruta",
-  "v": "14,1 y 17,7 kWh/100 km",
+  "v": "7,1 y 5,6 km por kWh (14,1 y 17,7 kWh/100 km)",
   "f": "2026-06-03",
   "l": "https://www.autoblog.com.uy/2026/06/lanzamiento-omoda-e5-restyling.html",
   "t": "estimado",
@@ -11350,7 +11350,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Jaecoo 5 EV Comfort: consumo en ciudad y en ruta",
-  "v": "13,4 y 16,9 kWh/100 km",
+  "v": "7,5 y 5,9 km por kWh (13,4 y 16,9 kWh/100 km)",
   "f": "2026-08-05",
   "l": "https://www.autoblog.com.uy/5027/07/lanzamiento-jaecoo-5-ev-comfort.html",
   "t": "estimado",
@@ -11370,7 +11370,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Bestune Joy 03 Premium: consumo en ciudad y en ruta",
-  "v": "14 y 17,5 kWh/100 km",
+  "v": "7,1 y 5,7 km por kWh (14 y 17,5 kWh/100 km)",
   "f": "2026-11-06",
   "l": "https://www.autoblog.com.uy/2026/10/prueba-bestune-joy-03-exclusive-6147-kwh.html",
   "t": "estimado",
@@ -11390,7 +11390,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Bestune Joy 03 Exclusive: consumo en ciudad y en ruta",
-  "v": "14 y 17,5 kWh/100 km",
+  "v": "7,1 y 5,7 km por kWh (14 y 17,5 kWh/100 km)",
   "f": "2026-11-06",
   "l": "https://www.autoblog.com.uy/2026/10/prueba-bestune-joy-03-exclusive-6147-kwh.html",
   "t": "mercado",
@@ -11410,7 +11410,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Bestune NAT Luxury: consumo en ciudad y en ruta",
-  "v": "14,2 y 16,8 kWh/100 km",
+  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11430,7 +11430,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Forthing Friday EV: consumo en ciudad y en ruta",
-  "v": "14,2 y 16,8 kWh/100 km",
+  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11450,7 +11450,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Leapmotor B10 Life: consumo en ciudad y en ruta",
-  "v": "14,9 y 16,5 kWh/100 km",
+  "v": "6,7 y 6,1 km por kWh (14,9 y 16,5 kWh/100 km)",
   "f": "2026-05-15",
   "l": "https://www.autoblog.com.uy/2026/05/prueba-leapmotor-b10-design-671-kwh.html",
   "t": "estimado",
@@ -11470,7 +11470,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Leapmotor B10 Design: consumo en ciudad y en ruta",
-  "v": "14,9 y 16,5 kWh/100 km",
+  "v": "6,7 y 6,1 km por kWh (14,9 y 16,5 kWh/100 km)",
   "f": "2026-05-15",
   "l": "https://www.autoblog.com.uy/2026/05/prueba-leapmotor-b10-design-671-kwh.html",
   "t": "mercado",
@@ -11490,7 +11490,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Leapmotor C10: consumo en ciudad y en ruta",
-  "v": "14,2 y 16,8 kWh/100 km",
+  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11510,7 +11510,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "iCAUR V23 2WD: consumo en ciudad y en ruta",
-  "v": "14,2 y 16,8 kWh/100 km",
+  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11530,7 +11530,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Lynk & Co 02 Pro: consumo en ciudad y en ruta",
-  "v": "14,2 y 16,8 kWh/100 km",
+  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11550,7 +11550,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Chevrolet Captiva EV Premier: consumo en ciudad y en ruta",
-  "v": "13,5 y 17,1 kWh/100 km",
+  "v": "7,4 y 5,8 km por kWh (13,5 y 17,1 kWh/100 km)",
   "f": "2026-01",
   "l": "https://www.autoblog.com.uy/2026/01/prueba-chevrolet-captiva-ev-premier-60.html",
   "t": "mercado",
@@ -11570,7 +11570,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Fiat 600e: consumo en ciudad y en ruta",
-  "v": "13 y 16 kWh/100 km",
+  "v": "7,7 y 6,2 km por kWh (13 y 16 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11590,7 +11590,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Hyundai Elexio Limited: consumo en ciudad y en ruta",
-  "v": "14,2 y 16,8 kWh/100 km",
+  "v": "7,0 y 6,0 km por kWh (14,2 y 16,8 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11610,7 +11610,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Jeep Avenger Summit eléctrico: consumo en ciudad y en ruta",
-  "v": "13 y 16 kWh/100 km",
+  "v": "7,7 y 6,2 km por kWh (13 y 16 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11630,7 +11630,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Kia EV3 Light: consumo en ciudad y en ruta",
-  "v": "12,5 y 16,4 kWh/100 km",
+  "v": "8,0 y 6,1 km por kWh (12,5 y 16,4 kWh/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11650,7 +11650,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Wuling Macaron Youth: consumo en ciudad y en ruta",
-  "v": "10 y 12,5 kWh/100 km",
+  "v": "10,0 y 8,0 km por kWh (10 y 12,5 kWh/100 km)",
   "f": "2026-04-07",
   "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-wuling-macaron.html",
   "t": "estimado",
@@ -11670,7 +11670,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Wuling Mini EV: consumo en ciudad y en ruta",
-  "v": "10,7 y 13,4 kWh/100 km",
+  "v": "9,3 y 7,5 km por kWh (10,7 y 13,4 kWh/100 km)",
   "f": "2026-05-14",
   "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-mini-ev.html",
   "t": "estimado",
@@ -11690,7 +11690,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Wuling Binguo: consumo en ciudad y en ruta",
-  "v": "11,4 y 14,4 kWh/100 km",
+  "v": "8,8 y 6,9 km por kWh (11,4 y 14,4 kWh/100 km)",
   "f": "2026-05-29",
   "l": "https://www.autoblog.com.uy/2026/05/lanzamiento-wuling-binguo-ev.html",
   "t": "estimado",
@@ -11710,7 +11710,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Wuling Binguo S: consumo en ciudad y en ruta",
-  "v": "12,1 y 15,2 kWh/100 km",
+  "v": "8,3 y 6,6 km por kWh (12,1 y 15,2 kWh/100 km)",
   "f": "2026-04-06",
   "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-wuling-bingo-s.html",
   "t": "estimado",
@@ -11730,7 +11730,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Toyota bZ4X: consumo en ciudad y en ruta",
-  "v": "13,5 y 16,9 kWh/100 km",
+  "v": "7,4 y 5,9 km por kWh (13,5 y 16,9 kWh/100 km)",
   "f": "2026-04-24",
   "l": "https://www.autoblog.com.uy/2026/04/lanzamiento-toyota-bz4x.html",
   "t": "estimado",
@@ -11750,7 +11750,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Suzuki e Vitara: consumo en ciudad y en ruta",
-  "v": "13,8 y 17,4 kWh/100 km",
+  "v": "7,2 y 5,7 km por kWh (13,8 y 17,4 kWh/100 km)",
   "f": "2026-12-03",
   "l": "https://www.autoblog.com.uy/2026/12/lanzamiento-suzuki-e-vitara.html",
   "t": "estimado",
@@ -11770,7 +11770,7 @@ const FUENTES = [
  {
   "g": "Más autos eléctricos",
   "n": "Riddara RD6 Eco 55 (pickup): consumo en ciudad y en ruta",
-  "v": "19,4 y 24,4 kWh/100 km",
+  "v": "5,2 y 4,1 km por kWh (19,4 y 24,4 kWh/100 km)",
   "f": "2026-12-09",
   "l": "https://enchufados.uy/novedades/autos-electricos-mas-baratos-uruguay-2026",
   "t": "estimado",
@@ -11790,7 +11790,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Onix LT 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,3 y 5,2 L/100 km",
+  "v": "15,9 y 19,2 km por litro (6,3 y 5,2 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -11810,7 +11810,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Onix LTZ 1.0 Turbo M/T: consumo en ciudad y en ruta",
-  "v": "6,2 y 4,8 L/100 km",
+  "v": "16,1 y 20,8 km por litro (6,2 y 4,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -11830,7 +11830,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Onix RS 1.0 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "6,4 y 4,8 L/100 km",
+  "v": "15,6 y 20,8 km por litro (6,4 y 4,8 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11850,7 +11850,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Onix Plus LT 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,1 y 5 L/100 km",
+  "v": "16,4 y 20,0 km por litro (6,1 y 5 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -11870,7 +11870,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Onix Plus LTZ 1.0 Turbo M/T: consumo en ciudad y en ruta",
-  "v": "6,4 y 5 L/100 km",
+  "v": "15,6 y 20,0 km por litro (6,4 y 5 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -11890,7 +11890,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Onix Plus Premier 1.0 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,3 L/100 km",
+  "v": "14,5 y 18,9 km por litro (6,9 y 5,3 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -11910,7 +11910,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Sonic Premier 1.0 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "7,2 y 5,6 L/100 km",
+  "v": "13,9 y 17,9 km por litro (7,2 y 5,6 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11930,7 +11930,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Tracker LTZ 1.2 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "8,5 y 5,6 L/100 km",
+  "v": "11,8 y 17,9 km por litro (8,5 y 5,6 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11950,7 +11950,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Tracker Premier 1.2 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "8,5 y 5,6 L/100 km",
+  "v": "11,8 y 17,9 km por litro (8,5 y 5,6 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -11970,7 +11970,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Montana LT 1.2 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "7,7 y 6,3 L/100 km",
+  "v": "13,0 y 15,9 km por litro (7,7 y 6,3 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -11990,7 +11990,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chevrolet Montana Premier 1.2 Turbo A/T: consumo en ciudad y en ruta",
-  "v": "7,7 y 6,3 L/100 km",
+  "v": "13,0 y 15,9 km por litro (7,7 y 6,3 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12010,7 +12010,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Citroën C3 Live 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,4 y 5,8 L/100 km",
+  "v": "15,6 y 17,2 km por litro (6,4 y 5,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12030,7 +12030,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Citroën C3 Feel 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,4 y 5,8 L/100 km",
+  "v": "15,6 y 17,2 km por litro (6,4 y 5,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12050,7 +12050,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Citroën C3 You! 1.0 Turbo CVT: consumo en ciudad y en ruta",
-  "v": "7,4 y 6,6 L/100 km",
+  "v": "13,5 y 15,2 km por litro (7,4 y 6,6 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12070,7 +12070,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Citroën Basalt Live Pack 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,4 y 5,9 L/100 km",
+  "v": "15,6 y 16,9 km por litro (6,4 y 5,9 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12090,7 +12090,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Citroën Basalt Feel 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,4 y 5,9 L/100 km",
+  "v": "15,6 y 16,9 km por litro (6,4 y 5,9 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12110,7 +12110,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Mobi Trekking 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,1 y 5,6 L/100 km",
+  "v": "16,4 y 17,9 km por litro (6,1 y 5,6 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12130,7 +12130,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Argo Endurance 1.3 M/T: consumo en ciudad y en ruta",
-  "v": "6,6 y 5,8 L/100 km",
+  "v": "15,2 y 17,2 km por litro (6,6 y 5,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12150,7 +12150,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Argo Trekking 1.3 M/T: consumo en ciudad y en ruta",
-  "v": "6,6 y 5,8 L/100 km",
+  "v": "15,2 y 17,2 km por litro (6,6 y 5,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12170,7 +12170,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Pulse Drive 1.3 M/T: consumo en ciudad y en ruta",
-  "v": "6,7 y 5,8 L/100 km",
+  "v": "14,9 y 17,2 km por litro (6,7 y 5,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12190,7 +12190,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Pulse Drive 1.3 CVT: consumo en ciudad y en ruta",
-  "v": "6,5 y 5,8 L/100 km",
+  "v": "15,4 y 17,2 km por litro (6,5 y 5,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12210,7 +12210,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Fastback Impetus T200 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "7 y 5,9 L/100 km",
+  "v": "14,3 y 16,9 km por litro (7 y 5,9 L/100 km)",
   "f": "2023-05-05",
   "l": "https://www.autoblog.com.uy/2023/05/prueba-fiat-fastback-impetus-t200-10-cvt.html",
   "t": "mercado",
@@ -12230,7 +12230,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Strada Endurance Cabina Plus 1.3 M/T: consumo en ciudad y en ruta",
-  "v": "6,5 y 5,8 L/100 km",
+  "v": "15,4 y 17,2 km por litro (6,5 y 5,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12250,7 +12250,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Strada Volcano Cabina Doble 1.3 CVT: consumo en ciudad y en ruta",
-  "v": "6,7 y 6,3 L/100 km",
+  "v": "14,9 y 15,9 km por litro (6,7 y 6,3 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12270,7 +12270,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Toro Freedom 1.3 T270 A/T: consumo en ciudad y en ruta",
-  "v": "9 y 7,8 L/100 km",
+  "v": "11,1 y 12,8 km por litro (9 y 7,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12290,7 +12290,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Fiat Toro Volcano 1.3 T270 A/T: consumo en ciudad y en ruta",
-  "v": "9 y 7,8 L/100 km",
+  "v": "11,1 y 12,8 km por litro (9 y 7,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12310,7 +12310,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Honda WR-V Sport 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "7,1 y 6,6 L/100 km",
+  "v": "14,1 y 15,2 km por litro (7,1 y 6,6 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12330,7 +12330,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Honda WR-V EX-L 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "7,1 y 6,6 L/100 km",
+  "v": "14,1 y 15,2 km por litro (7,1 y 6,6 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12350,7 +12350,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Honda HR-V EX-L 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "6,8 y 6,1 L/100 km",
+  "v": "14,7 y 16,4 km por litro (6,8 y 6,1 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12370,7 +12370,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai HB20 1.0 Comfort M/T: consumo en ciudad y en ruta",
-  "v": "6,4 y 5,5 L/100 km",
+  "v": "15,6 y 18,2 km por litro (6,4 y 5,5 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12390,7 +12390,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai HB20 1.0 Premium M/T: consumo en ciudad y en ruta",
-  "v": "6,4 y 5,5 L/100 km",
+  "v": "15,6 y 18,2 km por litro (6,4 y 5,5 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12410,7 +12410,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai HB20 1.6 Premium A/T: consumo en ciudad y en ruta",
-  "v": "7,4 y 5,6 L/100 km",
+  "v": "13,5 y 17,9 km por litro (7,4 y 5,6 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12430,7 +12430,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai HB20S 1.0 Comfort M/T: consumo en ciudad y en ruta",
-  "v": "6,3 y 5,5 L/100 km",
+  "v": "15,9 y 18,2 km por litro (6,3 y 5,5 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12450,7 +12450,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai HB20S 1.0 Premium M/T: consumo en ciudad y en ruta",
-  "v": "6,3 y 5,5 L/100 km",
+  "v": "15,9 y 18,2 km por litro (6,3 y 5,5 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12470,7 +12470,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai HB20S 1.6 Premium M/T: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,3 L/100 km",
+  "v": "14,5 y 18,9 km por litro (6,9 y 5,3 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12490,7 +12490,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai Creta Limited 1.0 T-GDi A/T: consumo en ciudad y en ruta",
-  "v": "7,5 y 6,5 L/100 km",
+  "v": "13,3 y 15,4 km por litro (7,5 y 6,5 L/100 km)",
   "f": "2022-08",
   "l": "https://www.autoblog.com.uy/2022/08/prueba-hyundai-creta-limited-10-t-gdi-at.html",
   "t": "mercado",
@@ -12510,7 +12510,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Hyundai Kona Hybrid Safe 1.6 DCT: consumo en ciudad y en ruta",
-  "v": "4 y 5,2 L/100 km",
+  "v": "25,0 y 19,2 km por litro (4 y 5,2 L/100 km)",
   "f": "2024-07-19",
   "l": "https://www.autoblog.com.uy/2024/07/prueba-doble-hyundai-kona-hybrid-safe.html",
   "t": "mercado",
@@ -12530,7 +12530,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Geely GX3 Pro GB 1.5 M/T: consumo en ciudad y en ruta",
-  "v": "8,2 y 6,3 L/100 km",
+  "v": "12,2 y 15,9 km por litro (8,2 y 6,3 L/100 km)",
   "f": "2019-07-26",
   "l": "https://www.autoblog.com.uy/2019/07/prueba-geely-gx3-15-gf.html",
   "t": "estimado",
@@ -12550,7 +12550,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Geely GX3 Pro GC 1.5 M/T: consumo en ciudad y en ruta",
-  "v": "8,2 y 6,3 L/100 km",
+  "v": "12,2 y 15,9 km por litro (8,2 y 6,3 L/100 km)",
   "f": "2019-07-26",
   "l": "https://www.autoblog.com.uy/2019/07/prueba-geely-gx3-15-gf.html",
   "t": "estimado",
@@ -12570,7 +12570,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Geely GX3 Pro GF 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "8,2 y 6,3 L/100 km",
+  "v": "12,2 y 15,9 km por litro (8,2 y 6,3 L/100 km)",
   "f": "2019-07-26",
   "l": "https://www.autoblog.com.uy/2019/07/prueba-geely-gx3-15-gf.html",
   "t": "estimado",
@@ -12590,7 +12590,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Geely Cityray GC 1.5T DCT: consumo en ciudad y en ruta",
-  "v": "7,2 y 5,7 L/100 km",
+  "v": "13,9 y 17,5 km por litro (7,2 y 5,7 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12610,7 +12610,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Geely Cityray GF 1.5T DCT: consumo en ciudad y en ruta",
-  "v": "7,2 y 5,7 L/100 km",
+  "v": "13,9 y 17,5 km por litro (7,2 y 5,7 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12630,7 +12630,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "GWM Haval Jolion Elite 1.5T M/T: consumo en ciudad y en ruta",
-  "v": "8 y 6,9 L/100 km",
+  "v": "12,5 y 14,5 km por litro (8 y 6,9 L/100 km)",
   "f": "2022-10",
   "l": "https://www.autoblog.com.uy/2022/10/prueba-haval-jolion-top-15-gdit-7dct.html",
   "t": "estimado",
@@ -12650,7 +12650,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "GWM Haval Jolion Deluxe 1.5T DCT: consumo en ciudad y en ruta",
-  "v": "8 y 6,9 L/100 km",
+  "v": "12,5 y 14,5 km por litro (8 y 6,9 L/100 km)",
   "f": "2022-10",
   "l": "https://www.autoblog.com.uy/2022/10/prueba-haval-jolion-top-15-gdit-7dct.html",
   "t": "estimado",
@@ -12670,7 +12670,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chery Tiggo 2 Pro 1.5 M/T: consumo en ciudad y en ruta",
-  "v": "7,9 y 6,2 L/100 km",
+  "v": "12,7 y 16,1 km por litro (7,9 y 6,2 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12690,7 +12690,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chery Tiggo 2 Pro 1.5 CVT: consumo en ciudad y en ruta",
-  "v": "7,9 y 6,2 L/100 km",
+  "v": "12,7 y 16,1 km por litro (7,9 y 6,2 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12710,7 +12710,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chery Tiggo 4 CSH Luxury 1.5 híbrido: consumo en ciudad y en ruta",
-  "v": "4,8 y 6 L/100 km",
+  "v": "20,8 y 16,7 km por litro (4,8 y 6 L/100 km)",
   "f": "2026-11-30",
   "l": "https://autotest.com.ar/pruebas/chery-tiggo-4-hibrido-test-drive/",
   "t": "mercado",
@@ -12730,7 +12730,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Chery Tiggo 4 CSH Premium 1.5 híbrido: consumo en ciudad y en ruta",
-  "v": "4,8 y 6 L/100 km",
+  "v": "20,8 y 16,7 km por litro (4,8 y 6 L/100 km)",
   "f": "2026-11-30",
   "l": "https://autotest.com.ar/pruebas/chery-tiggo-4-hibrido-test-drive/",
   "t": "mercado",
@@ -12750,7 +12750,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Kia Soluto LX Plus 1.4 M/T: consumo en ciudad y en ruta",
-  "v": "7,3 y 5,6 L/100 km",
+  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
   "f": "2019-09-26",
   "l": "https://www.autoblog.com.uy/2019/09/prueba-kia-soluto-ex-plus-14-mt.html",
   "t": "estimado",
@@ -12770,7 +12770,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Kia Soluto LX Plus 1.4 A/T: consumo en ciudad y en ruta",
-  "v": "7,3 y 5,6 L/100 km",
+  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
   "f": "2019-09-26",
   "l": "https://www.autoblog.com.uy/2019/09/prueba-kia-soluto-ex-plus-14-mt.html",
   "t": "estimado",
@@ -12790,7 +12790,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Kia K3 Sedán LX 1.4 M/T: consumo en ciudad y en ruta",
-  "v": "6,8 y 5,9 L/100 km",
+  "v": "14,7 y 16,9 km por litro (6,8 y 5,9 L/100 km)",
   "f": "2024-05-10",
   "l": "https://www.autoblog.com.uy/2024/05/prueba-doble-kia-k3-cross-y-sedan-gt.html",
   "t": "estimado",
@@ -12810,7 +12810,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Kia K3 Sedán EX 1.4 A/T: consumo en ciudad y en ruta",
-  "v": "6,8 y 5,9 L/100 km",
+  "v": "14,7 y 16,9 km por litro (6,8 y 5,9 L/100 km)",
   "f": "2024-05-10",
   "l": "https://www.autoblog.com.uy/2024/05/prueba-doble-kia-k3-cross-y-sedan-gt.html",
   "t": "estimado",
@@ -12830,7 +12830,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Kia K3 Cross LX 1.4 M/T: consumo en ciudad y en ruta",
-  "v": "6,7 y 5,9 L/100 km",
+  "v": "14,9 y 16,9 km por litro (6,7 y 5,9 L/100 km)",
   "f": "2024-05-10",
   "l": "https://www.autoblog.com.uy/2024/05/prueba-doble-kia-k3-cross-y-sedan-gt.html",
   "t": "estimado",
@@ -12850,7 +12850,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Kia K3 Cross EX 1.4 A/T: consumo en ciudad y en ruta",
-  "v": "6,7 y 5,9 L/100 km",
+  "v": "14,9 y 16,9 km por litro (6,7 y 5,9 L/100 km)",
   "f": "2024-05-10",
   "l": "https://www.autoblog.com.uy/2024/05/prueba-doble-kia-k3-cross-y-sedan-gt.html",
   "t": "estimado",
@@ -12870,7 +12870,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Jeep Avenger Altitude T200 MHEV 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,7 L/100 km",
+  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12890,7 +12890,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Jeep Avenger Longitude T200 MHEV 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,7 L/100 km",
+  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12910,7 +12910,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Jeep Renegade Altitude 1.3 T270 A/T: consumo en ciudad y en ruta",
-  "v": "7,6 y 6,8 L/100 km",
+  "v": "13,2 y 14,7 km por litro (7,6 y 6,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12930,7 +12930,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Jeep Compass Sport 1.3 T270 A/T: consumo en ciudad y en ruta",
-  "v": "8,4 y 7 L/100 km",
+  "v": "11,9 y 14,3 km por litro (8,4 y 7 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -12950,7 +12950,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Versa Drive Sense 1.6 M/T: consumo en ciudad y en ruta",
-  "v": "7,4 y 5,7 L/100 km",
+  "v": "13,5 y 17,5 km por litro (7,4 y 5,7 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12970,7 +12970,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Versa Sense 1.6 M/T: consumo en ciudad y en ruta",
-  "v": "7,4 y 5,7 L/100 km",
+  "v": "13,5 y 17,5 km por litro (7,4 y 5,7 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -12990,7 +12990,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Versa Advance 1.6 CVT: consumo en ciudad y en ruta",
-  "v": "7,4 y 5,6 L/100 km",
+  "v": "13,5 y 17,9 km por litro (7,4 y 5,6 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -13010,7 +13010,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Magnite Advance 1.0 Turbo M/T: consumo en ciudad y en ruta",
-  "v": "6,5 y 5,8 L/100 km",
+  "v": "15,4 y 17,2 km por litro (6,5 y 5,8 L/100 km)",
   "f": "2026-01-08",
   "l": "https://www.autoblog.com.uy/2026/01/prueba-nissan-magnite-10-turbo.html",
   "t": "estimado",
@@ -13030,7 +13030,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Magnite Advance 1.0 Turbo CVT: consumo en ciudad y en ruta",
-  "v": "6,5 y 5,8 L/100 km",
+  "v": "15,4 y 17,2 km por litro (6,5 y 5,8 L/100 km)",
   "f": "2026-01-08",
   "l": "https://www.autoblog.com.uy/2026/01/prueba-nissan-magnite-10-turbo.html",
   "t": "estimado",
@@ -13050,7 +13050,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Kicks Sense 1.0T EDC: consumo en ciudad y en ruta",
-  "v": "6,2 y 5,5 L/100 km",
+  "v": "16,1 y 18,2 km por litro (6,2 y 5,5 L/100 km)",
   "f": "2026-01-23",
   "l": "https://www.autoblog.com.uy/2026/01/prueba-nissan-kicks-10t-advance-edc.html",
   "t": "mercado",
@@ -13070,7 +13070,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Nissan Kicks Exclusive 1.0T EDC: consumo en ciudad y en ruta",
-  "v": "6,2 y 5,5 L/100 km",
+  "v": "16,1 y 18,2 km por litro (6,2 y 5,5 L/100 km)",
   "f": "2026-01-23",
   "l": "https://www.autoblog.com.uy/2026/01/prueba-nissan-kicks-10t-advance-edc.html",
   "t": "mercado",
@@ -13090,7 +13090,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Peugeot 208 Active 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,2 y 5,5 L/100 km",
+  "v": "16,1 y 18,2 km por litro (6,2 y 5,5 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -13110,7 +13110,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Peugeot 208 Style 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,2 y 5,5 L/100 km",
+  "v": "16,1 y 18,2 km por litro (6,2 y 5,5 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -13130,7 +13130,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Peugeot 208 GT T200 MHEV 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "6,5 y 6,1 L/100 km",
+  "v": "15,4 y 16,4 km por litro (6,5 y 6,1 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -13150,7 +13150,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Peugeot 2008 GT T200 MHEV 1.0 CVT: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,7 L/100 km",
+  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
   "f": "2024-10-18",
   "l": "https://www.autoblog.com.uy/2024/10/prueba-peugeot-2008-gt-10-turbo-200-cvt.html",
   "t": "mercado",
@@ -13170,7 +13170,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Kwid Evolution 1.0 SCe M/T: consumo en ciudad y en ruta",
-  "v": "7,4 y 4,6 L/100 km",
+  "v": "13,5 y 21,7 km por litro (7,4 y 4,6 L/100 km)",
   "f": "2017-12",
   "l": "https://www.autoblog.com.uy/2017/12/prueba-renault-kwid-intense-10.html",
   "t": "estimado",
@@ -13190,7 +13190,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Kwid Techno 1.0 SCe M/T: consumo en ciudad y en ruta",
-  "v": "7,4 y 4,6 L/100 km",
+  "v": "13,5 y 21,7 km por litro (7,4 y 4,6 L/100 km)",
   "f": "2017-12",
   "l": "https://www.autoblog.com.uy/2017/12/prueba-renault-kwid-intense-10.html",
   "t": "estimado",
@@ -13210,7 +13210,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Kwid Bitono 1.0 SCe M/T: consumo en ciudad y en ruta",
-  "v": "7,4 y 4,6 L/100 km",
+  "v": "13,5 y 21,7 km por litro (7,4 y 4,6 L/100 km)",
   "f": "2017-12",
   "l": "https://www.autoblog.com.uy/2017/12/prueba-renault-kwid-intense-10.html",
   "t": "estimado",
@@ -13230,7 +13230,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Clio V Zen 1.0 TCe M/T: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,3 L/100 km",
+  "v": "14,5 y 18,9 km por litro (6,9 y 5,3 L/100 km)",
   "f": "2023-03",
   "l": "https://www.autoblog.com.uy/2023/03/prueba-renault-clio-intens-10-tce-100-mt.html",
   "t": "estimado",
@@ -13250,7 +13250,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Clio V Intens 1.0 TCe M/T: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,3 L/100 km",
+  "v": "14,5 y 18,9 km por litro (6,9 y 5,3 L/100 km)",
   "f": "2023-03",
   "l": "https://www.autoblog.com.uy/2023/03/prueba-renault-clio-intens-10-tce-100-mt.html",
   "t": "estimado",
@@ -13270,7 +13270,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Sandero Life 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,7 y 4,9 L/100 km",
+  "v": "14,9 y 20,4 km por litro (6,7 y 4,9 L/100 km)",
   "f": "2020-01-08",
   "l": "https://www.autoblog.com.uy/2020/01/contacto-renault-sandero-zen-10.html",
   "t": "estimado",
@@ -13290,7 +13290,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Sandero Zen 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,7 y 4,9 L/100 km",
+  "v": "14,9 y 20,4 km por litro (6,7 y 4,9 L/100 km)",
   "f": "2020-01-08",
   "l": "https://www.autoblog.com.uy/2020/01/contacto-renault-sandero-zen-10.html",
   "t": "estimado",
@@ -13310,7 +13310,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Logan Zen 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,7 y 4,9 L/100 km",
+  "v": "14,9 y 20,4 km por litro (6,7 y 4,9 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13330,7 +13330,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Stepway Zen 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,7 y 4,9 L/100 km",
+  "v": "14,9 y 20,4 km por litro (6,7 y 4,9 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13350,7 +13350,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Stepway Zen 1.6 M/T: consumo en ciudad y en ruta",
-  "v": "7,3 y 5,6 L/100 km",
+  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13370,7 +13370,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Stepway Intens 1.6 CVT: consumo en ciudad y en ruta",
-  "v": "7,5 y 5,7 L/100 km",
+  "v": "13,3 y 17,5 km por litro (7,5 y 5,7 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13390,7 +13390,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Kardian Evolution 1.0 TCe 120 EDC: consumo en ciudad y en ruta",
-  "v": "6,1 y 5,1 L/100 km",
+  "v": "16,4 y 19,6 km por litro (6,1 y 5,1 L/100 km)",
   "f": "2024-08-30",
   "l": "https://www.autoblog.com.uy/2024/08/prueba-renault-kardian-premiere-edition.html",
   "t": "estimado",
@@ -13410,7 +13410,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Kardian Techno 1.0 TCe 120 EDC: consumo en ciudad y en ruta",
-  "v": "6,1 y 5,1 L/100 km",
+  "v": "16,4 y 19,6 km por litro (6,1 y 5,1 L/100 km)",
   "f": "2024-08-30",
   "l": "https://www.autoblog.com.uy/2024/08/prueba-renault-kardian-premiere-edition.html",
   "t": "estimado",
@@ -13430,7 +13430,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Kardian Iconic 1.0 TCe 120 EDC: consumo en ciudad y en ruta",
-  "v": "6,1 y 5,1 L/100 km",
+  "v": "16,4 y 19,6 km por litro (6,1 y 5,1 L/100 km)",
   "f": "2024-08-30",
   "l": "https://www.autoblog.com.uy/2024/08/prueba-renault-kardian-premiere-edition.html",
   "t": "estimado",
@@ -13450,7 +13450,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Duster Intens Plus 1.6 SCe M/T: consumo en ciudad y en ruta",
-  "v": "7,3 y 5,6 L/100 km",
+  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
   "f": "2020-10-08",
   "l": "https://www.autoblog.com.uy/2020/10/prueba-doble-renault-duster-zen-techno.html",
   "t": "estimado",
@@ -13470,7 +13470,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Duster Intens Plus 1.6 SCe CVT: consumo en ciudad y en ruta",
-  "v": "7,5 y 5,7 L/100 km",
+  "v": "13,3 y 17,5 km por litro (7,5 y 5,7 L/100 km)",
   "f": "2020-10-08",
   "l": "https://www.autoblog.com.uy/2020/10/prueba-doble-renault-duster-zen-techno.html",
   "t": "estimado",
@@ -13490,7 +13490,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Duster Iconic Plus 1.6 SCe CVT: consumo en ciudad y en ruta",
-  "v": "7,5 y 5,7 L/100 km",
+  "v": "13,3 y 17,5 km por litro (7,5 y 5,7 L/100 km)",
   "f": "2020-10-08",
   "l": "https://www.autoblog.com.uy/2020/10/prueba-doble-renault-duster-zen-techno.html",
   "t": "estimado",
@@ -13510,7 +13510,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Duster Iconic Plus 1.3 TCe CVT: consumo en ciudad y en ruta",
-  "v": "7,5 y 5,7 L/100 km",
+  "v": "13,3 y 17,5 km por litro (7,5 y 5,7 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13530,7 +13530,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Boreal Evolution 1.3 TCe EDC: consumo en ciudad y en ruta",
-  "v": "6,2 y 5,3 L/100 km",
+  "v": "16,1 y 18,9 km por litro (6,2 y 5,3 L/100 km)",
   "f": "2026-05-07",
   "l": "https://www.autoblog.com.uy/2026/05/prueba-renault-boreal-iconic-13-tce-156.html",
   "t": "estimado",
@@ -13550,7 +13550,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Boreal Iconic 1.3 TCe EDC: consumo en ciudad y en ruta",
-  "v": "6,2 y 5,3 L/100 km",
+  "v": "16,1 y 18,9 km por litro (6,2 y 5,3 L/100 km)",
   "f": "2026-05-07",
   "l": "https://www.autoblog.com.uy/2026/05/prueba-renault-boreal-iconic-13-tce-156.html",
   "t": "estimado",
@@ -13570,7 +13570,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Cargo 1.6 SCe M/T: consumo en ciudad y en ruta",
-  "v": "7,3 y 5,6 L/100 km",
+  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13590,7 +13590,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Zen 1.6 SCe M/T: consumo en ciudad y en ruta",
-  "v": "7,3 y 5,6 L/100 km",
+  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13610,7 +13610,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Intens Outsider 1.6 SCe M/T: consumo en ciudad y en ruta",
-  "v": "7,3 y 5,6 L/100 km",
+  "v": "13,7 y 17,9 km por litro (7,3 y 5,6 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13630,7 +13630,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Renault Oroch Intens 1.3 TCe CVT: consumo en ciudad y en ruta",
-  "v": "7,5 y 5,7 L/100 km",
+  "v": "13,3 y 17,5 km por litro (7,5 y 5,7 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13650,7 +13650,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Alto 1.0 GL M/T: consumo en ciudad y en ruta",
-  "v": "5,6 y 4,1 L/100 km",
+  "v": "17,9 y 24,4 km por litro (5,6 y 4,1 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13670,7 +13670,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Celerio 1.0 GL M/T: consumo en ciudad y en ruta",
-  "v": "5,6 y 4,1 L/100 km",
+  "v": "17,9 y 24,4 km por litro (5,6 y 4,1 L/100 km)",
   "f": "2022-05-27",
   "l": "https://www.autoblog.com.uy/2022/05/prueba-doble-suzuki-celerio-10-gl-mt-y.html",
   "t": "mercado",
@@ -13690,7 +13690,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Celerio 1.0 GL AMT: consumo en ciudad y en ruta",
-  "v": "5,7 y 4,2 L/100 km",
+  "v": "17,5 y 23,8 km por litro (5,7 y 4,2 L/100 km)",
   "f": "2022-05-27",
   "l": "https://www.autoblog.com.uy/2022/05/prueba-doble-suzuki-celerio-10-gl-mt-y.html",
   "t": "mercado",
@@ -13710,7 +13710,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Swift Hybrid 1.2 GL CVT: consumo en ciudad y en ruta",
-  "v": "4,6 y 4 L/100 km",
+  "v": "21,7 y 25,0 km por litro (4,6 y 4 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13730,7 +13730,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Swift Hybrid 1.2 GLX M/T: consumo en ciudad y en ruta",
-  "v": "4,6 y 4 L/100 km",
+  "v": "21,7 y 25,0 km por litro (4,6 y 4 L/100 km)",
   "f": "2025-06-13",
   "l": "https://www.autoblog.com.uy/2025/06/prueba-suzuki-swift-hybrid-12-glx-mt.html",
   "t": "estimado",
@@ -13750,7 +13750,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Swift Hybrid 1.2 GLX CVT: consumo en ciudad y en ruta",
-  "v": "4,6 y 4 L/100 km",
+  "v": "21,7 y 25,0 km por litro (4,6 y 4 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13770,7 +13770,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Dzire Hybrid 1.2 GLX M/T: consumo en ciudad y en ruta",
-  "v": "4,6 y 4 L/100 km",
+  "v": "21,7 y 25,0 km por litro (4,6 y 4 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13790,7 +13790,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Dzire Hybrid 1.2 GLX CVT: consumo en ciudad y en ruta",
-  "v": "4,6 y 4 L/100 km",
+  "v": "21,7 y 25,0 km por litro (4,6 y 4 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -13810,7 +13810,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Fronx Hybrid 1.5 GL M/T: consumo en ciudad y en ruta",
-  "v": "6 y 4,9 L/100 km",
+  "v": "16,7 y 20,4 km por litro (6 y 4,9 L/100 km)",
   "f": "2025-07-10",
   "l": "https://www.autofact.cl/blog/comprar-auto/modelos/suzuki-fronx",
   "t": "estimado",
@@ -13830,7 +13830,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Fronx Hybrid 1.5 GL A/T: consumo en ciudad y en ruta",
-  "v": "6 y 4,9 L/100 km",
+  "v": "16,7 y 20,4 km por litro (6 y 4,9 L/100 km)",
   "f": "2025-07-10",
   "l": "https://www.autofact.cl/blog/comprar-auto/modelos/suzuki-fronx",
   "t": "estimado",
@@ -13850,7 +13850,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Fronx Hybrid 1.5 GLX M/T: consumo en ciudad y en ruta",
-  "v": "6 y 4,9 L/100 km",
+  "v": "16,7 y 20,4 km por litro (6 y 4,9 L/100 km)",
   "f": "2025-07-10",
   "l": "https://www.autofact.cl/blog/comprar-auto/modelos/suzuki-fronx",
   "t": "estimado",
@@ -13870,7 +13870,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Suzuki Fronx Hybrid 1.5 GLX A/T: consumo en ciudad y en ruta",
-  "v": "6 y 4,9 L/100 km",
+  "v": "16,7 y 20,4 km por litro (6 y 4,9 L/100 km)",
   "f": "2025-07-10",
   "l": "https://www.autofact.cl/blog/comprar-auto/modelos/suzuki-fronx",
   "t": "estimado",
@@ -13890,7 +13890,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Polo Track 1.0 MPI M/T: consumo en ciudad y en ruta",
-  "v": "6,1 y 4,9 L/100 km",
+  "v": "16,4 y 20,4 km por litro (6,1 y 4,9 L/100 km)",
   "f": "2025-10-01",
   "l": "https://www.autoblog.com.uy/2025/10/contacto-volkswagen-polo-track-10-mpi.html",
   "t": "mercado",
@@ -13910,7 +13910,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Polo Comfortline: consumo en ciudad y en ruta",
-  "v": "6,5 y 5,3 L/100 km",
+  "v": "15,4 y 18,9 km por litro (6,5 y 5,3 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -13930,7 +13930,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Polo Highline A/T: consumo en ciudad y en ruta",
-  "v": "6,8 y 5,6 L/100 km",
+  "v": "14,7 y 17,9 km por litro (6,8 y 5,6 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -13950,7 +13950,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Virtus Trendline 170 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,7 L/100 km",
+  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -13970,7 +13970,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Virtus Comfortline 170 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,7 L/100 km",
+  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -13990,7 +13990,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Virtus Highline 170 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "6,9 y 5,7 L/100 km",
+  "v": "14,5 y 17,5 km por litro (6,9 y 5,7 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -14010,7 +14010,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Tera Trend 1.0 MPI M/T: consumo en ciudad y en ruta",
-  "v": "7 y 5,4 L/100 km",
+  "v": "14,3 y 18,5 km por litro (7 y 5,4 L/100 km)",
   "f": "2025-09",
   "l": "https://www.autoblog.com.uy/2025/09/prueba-volkswagen-tera-trend-10-mpi-mt.html",
   "t": "mercado",
@@ -14030,7 +14030,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Tera Comfort 170 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "7,2 y 6,1 L/100 km",
+  "v": "13,9 y 16,4 km por litro (7,2 y 6,1 L/100 km)",
   "f": "2025-09-11",
   "l": "https://www.autoblog.com.uy/2025/09/prueba-volkswagen-tera-trend-10-mpi-mt.html",
   "t": "estimado",
@@ -14050,7 +14050,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Tera Outfit 170 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "7,2 y 6,1 L/100 km",
+  "v": "13,9 y 16,4 km por litro (7,2 y 6,1 L/100 km)",
   "f": "2025-09-11",
   "l": "https://www.autoblog.com.uy/2025/09/prueba-volkswagen-tera-trend-10-mpi-mt.html",
   "t": "estimado",
@@ -14070,7 +14070,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Nivus Comfortline 170 TSI 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "7 y 5,5 L/100 km",
+  "v": "14,3 y 18,2 km por litro (7 y 5,5 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -14090,7 +14090,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Nivus Comfortline 200 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "7 y 5,5 L/100 km",
+  "v": "14,3 y 18,2 km por litro (7 y 5,5 L/100 km)",
   "f": "2021-06-25",
   "l": "https://www.autoblog.com.uy/2021/06/prueba-comparativa-volkswagen-nivus.html",
   "t": "estimado",
@@ -14110,7 +14110,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Nivus Highline 200 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "7 y 5,5 L/100 km",
+  "v": "14,3 y 18,2 km por litro (7 y 5,5 L/100 km)",
   "f": "2021-06-25",
   "l": "https://www.autoblog.com.uy/2021/06/prueba-comparativa-volkswagen-nivus.html",
   "t": "estimado",
@@ -14130,7 +14130,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen T-Cross Trendline 170 TSI 1.0 M/T: consumo en ciudad y en ruta",
-  "v": "6,8 y 5,6 L/100 km",
+  "v": "14,7 y 17,9 km por litro (6,8 y 5,6 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -14150,7 +14150,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen T-Cross Trendline 200 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "6,8 y 5,6 L/100 km",
+  "v": "14,7 y 17,9 km por litro (6,8 y 5,6 L/100 km)",
   "f": "2021-06-25",
   "l": "https://www.autoblog.com.uy/2021/06/prueba-comparativa-volkswagen-nivus.html",
   "t": "estimado",
@@ -14170,7 +14170,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen T-Cross Comfortline 200 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "6,8 y 5,6 L/100 km",
+  "v": "14,7 y 17,9 km por litro (6,8 y 5,6 L/100 km)",
   "f": "2021-06-25",
   "l": "https://www.autoblog.com.uy/2021/06/prueba-comparativa-volkswagen-nivus.html",
   "t": "estimado",
@@ -14190,7 +14190,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen T-Cross Highline 200 TSI 1.0 A/T: consumo en ciudad y en ruta",
-  "v": "6,8 y 5,6 L/100 km",
+  "v": "14,7 y 17,9 km por litro (6,8 y 5,6 L/100 km)",
   "f": "2021-06-25",
   "l": "https://www.autoblog.com.uy/2021/06/prueba-comparativa-volkswagen-nivus.html",
   "t": "estimado",
@@ -14210,7 +14210,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Taos Comfortline 250 TSI 1.4 A/T: consumo en ciudad y en ruta",
-  "v": "7,3 y 6,7 L/100 km",
+  "v": "13,7 y 14,9 km por litro (7,3 y 6,7 L/100 km)",
   "f": "2026-07",
   "l": "https://www.autoblog.com.uy/2026/07/contacto-volkswagen-taos-highline-250.html",
   "t": "estimado",
@@ -14230,7 +14230,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Taos Highline 250 TSI 1.4 A/T: consumo en ciudad y en ruta",
-  "v": "7,3 y 6,7 L/100 km",
+  "v": "13,7 y 14,9 km por litro (7,3 y 6,7 L/100 km)",
   "f": "2026-07",
   "l": "https://www.autoblog.com.uy/2026/07/contacto-volkswagen-taos-highline-250.html",
   "t": "estimado",
@@ -14250,7 +14250,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Saveiro Cabina Simple 1.6 M/T: consumo en ciudad y en ruta",
-  "v": "7,6 y 6,6 L/100 km",
+  "v": "13,2 y 15,2 km por litro (7,6 y 6,6 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -14270,7 +14270,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Volkswagen Saveiro Cabina Doble 1.6 M/T: consumo en ciudad y en ruta",
-  "v": "7,5 y 6,8 L/100 km",
+  "v": "13,3 y 14,7 km por litro (7,5 y 6,8 L/100 km)",
   "f": "2026-02-27",
   "l": "https://static.ndmais.com.br/2026/03/Tabela-PBEV-2026_27_FEV-REV05-2-2.pdf",
   "t": "estimado",
@@ -14290,7 +14290,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Toyota Yaris Hatch 1.5 XLS CVT: consumo en ciudad y en ruta",
-  "v": "6,7 y 5,9 L/100 km",
+  "v": "14,9 y 16,9 km por litro (6,7 y 5,9 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -14310,7 +14310,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Toyota Yaris Hatch 1.5 S CVT: consumo en ciudad y en ruta",
-  "v": "6,7 y 5,9 L/100 km",
+  "v": "14,9 y 16,9 km por litro (6,7 y 5,9 L/100 km)",
   "f": "2026-12",
   "l": "",
   "t": "estimado",
@@ -14330,7 +14330,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Toyota Yaris Cross Hybrid XEI 1.5 e-CVT: consumo en ciudad y en ruta",
-  "v": "3,2 y 4,2 L/100 km",
+  "v": "31,2 y 23,8 km por litro (3,2 y 4,2 L/100 km)",
   "f": "2026-03-20",
   "l": "https://www.autoblog.com.uy/2026/03/prueba-toyota-yaris-cross-hybrid-seg-15.html",
   "t": "estimado",
@@ -14350,7 +14350,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Toyota Corolla Hybrid XEI 1.8 e-CVT: consumo en ciudad y en ruta",
-  "v": "5,2 y 5,4 L/100 km",
+  "v": "19,2 y 18,5 km por litro (5,2 y 5,4 L/100 km)",
   "f": "2019-10-24",
   "l": "https://www.autoblog.com.uy/2019/10/prueba-toyota-corolla-hybrid-se-g-18-e.html",
   "t": "estimado",
@@ -14370,7 +14370,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Toyota Corolla Hybrid SEG 1.8 e-CVT: consumo en ciudad y en ruta",
-  "v": "5,2 y 5,4 L/100 km",
+  "v": "19,2 y 18,5 km por litro (5,2 y 5,4 L/100 km)",
   "f": "2019-10-24",
   "l": "https://www.autoblog.com.uy/2019/10/prueba-toyota-corolla-hybrid-se-g-18-e.html",
   "t": "estimado",
@@ -14390,7 +14390,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Toyota Corolla Cross Hybrid XEI 1.8 e-CVT: consumo en ciudad y en ruta",
-  "v": "4,5 y 5 L/100 km",
+  "v": "22,2 y 20,0 km por litro (4,5 y 5 L/100 km)",
   "f": "2021-05-07",
   "l": "https://www.autoblog.com.uy/2021/05/prueba-toyota-corolla-cross-hybrid-se-g.html",
   "t": "estimado",
@@ -14410,7 +14410,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Toyota Corolla Cross Hybrid SEG 1.8 e-CVT: consumo en ciudad y en ruta",
-  "v": "4,5 y 5 L/100 km",
+  "v": "22,2 y 20,0 km por litro (4,5 y 5 L/100 km)",
   "f": "2021-05-07",
   "l": "https://www.autoblog.com.uy/2021/05/prueba-toyota-corolla-cross-hybrid-se-g.html",
   "t": "estimado",
@@ -14430,7 +14430,7 @@ const FUENTES = [
  {
   "g": "Más autos a nafta e híbridos",
   "n": "Toyota RAV4 Hybrid S Plus 2.5 e-CVT 2WD: consumo en ciudad y en ruta",
-  "v": "5,2 y 5,1 L/100 km",
+  "v": "19,2 y 19,6 km por litro (5,2 y 5,1 L/100 km)",
   "f": "2019-06-14",
   "l": "https://www.autoblog.com.uy/2019/06/prueba-toyota-rav4-hybrid-limited-25.html",
   "t": "estimado",
