@@ -1,0 +1,76 @@
+ami|Citroën Ami ëlectric (2 plazas)|6990|5.4|citycar
+xiaoma|Bestune Xiaoma|11990|13.9|citycar
+lumin|Changan Lumin|11990|17.65|citycar
+pony|BAW Pony EV|11990|13.7|citycar
+jmev2|JMC JMEV 2|12990|15.86|citycar
+bawe7|BAW E7|12990|18.72|citycar
+bawe7pro|BAW E7 Pro|14490|22.29|citycar
+mcrown|MCrown Mini EV4|13490|16.2|citycar
+kaiyi28|Kaiyi e-Qute 04 28 kWh|15900|28.08|citycar
+kaiyi39|Kaiyi e-Qute 04 40 kWh|16900|39.82|citycar
+jmev3|JMC JMEV 3 Easy|16990|30.24|citycar
+jmev3p|JMC JMEV 3 Easy Plus|18990|30.24|citycar
+ewind|JMC JMEV Ewind Comfort|27990|70.38|suv
+ewindl|JMC JMEV Ewind Luxury|30990|70.38|suv
+nammi330|Dongfeng Nammi 330|18990|31.4|hatch
+nammi330eu|Dongfeng Nammi 330 EU|20990|31.4|hatch
+vigoe2|Dongfeng Vigo E2|25990|44.94|suv_chico
+ex2pro|Geely EX2 Pro|20790|39.4|hatch
+ex5urban|Geely EX5 Urban|27990|49.52|suv
+ex5max|Geely EX5 Max|35990|60.22|suv
+qq|Chery QQ EV Comfort|20990|42.7|hatch
+qql|Chery QQ EV Luxury|23990|42.7|hatch
+surf|BYD Seagull Surf|22990|43.2|citycar
+yuanprox|BYD Yuan Pro X|27990|64.87|suv_chico
+yuanpromax|BYD Yuan Pro Max|29990|64.87|suv_chico
+sealionblue|BYD Sealion Blue EV|36490|71.8|suv
+songev|BYD Song Plus EV GS|41990|71.8|suv
+sealion7|BYD Sealion 7 AWD|46990|82.5|suv
+seal|BYD Seal AWD|59990|82.56|sedan
+mg4urban|MG4 EV Urban Comfort|21490|42.8|hatch
+mg4urband|MG4 EV Urban Deluxe|23990|42.8|hatch
+mg4std|MG4 Standard|24900|51|hatch
+mg4ext|MG4 Deluxe Extended Range|34900|77|hatch
+mgs5c|MG S5 EV Comfort|26990|49|suv
+mgs5lr|MG S5 EV Luxury Long Range|33990|62.2|suv
+aionut44|GAC Aion UT|21990|44.12|hatch
+aiones|GAC Aion ES|26990|55.2|sedan
+aionvplus|GAC Aion V Plus|28990|64.5|suv
+aionvmax|GAC Aion V Max|31990|76.23|suv
+ora5m|GWM ORA 5 Middle|24990|58.3|suv
+jolionev|GWM Haval Jolion Max EV Middle|27990|58.3|suv
+jolionevh|GWM Haval Jolion Max EV High|29990|58.3|suv
+nevoq05|Nevo Q05 Comfort|22990|40.3|suv_chico
+nevoq05l|Nevo Q05 Luxury|26990|51.9|suv_chico
+arcfoxt1|Arcfox T1 Full|23990|42.3|hatch
+omoda4|Omoda 4 EV Comfort|25990|67|suv_chico
+omodae5|Omoda E5 Comfort|25990|51|suv
+omodae5l|Omoda E5 Luxury|30990|59|suv
+jaecoo5|Jaecoo 5 EV Comfort|27990|58.9|suv
+joy03|Bestune Joy 03 Premium|25900|48.35|suv
+joy03e|Bestune Joy 03 Exclusive|27900|61.47|suv
+nat|Bestune NAT Luxury|25990|55|suv
+friday|Forthing Friday EV|27990|65.8|suv
+forthings7|Forthing S7 Luxury|34990|57|sedan
+b10|Leapmotor B10 Life|29990|56.2|suv
+b10d|Leapmotor B10 Design|33990|67.1|suv
+c10|Leapmotor C10|35990|69.9|suv
+deepals5|Deepal S5 BEV|34990|56.12|suv
+v23|iCAUR V23 2WD|28990|59.93|suv
+lynk02|Lynk & Co 02 Pro|33990|66|suv
+captivaev|Chevrolet Captiva EV Premier|31990|60|suv
+equinoxev|Chevrolet Equinox EV|63990|85|suv
+fiat600e|Fiat 600e|32990|54|suv_chico
+elexio|Hyundai Elexio Limited|36990|62|suv
+avenger_ev|Jeep Avenger Summit eléctrico|37990|54|suv_chico
+ev3light|Kia EV3 Light|39990|58.3|suv
+ev5|Kia EV5 Air|49990|64.2|suv
+baiceu5|BAIC EU5|26990|48.3|sedan
+kwidetech|Renault Kwid E-Tech|?|26.8|citycar
+macaron|Wuling Macaron Youth|12490|17.3|citycar
+wulingmini|Wuling Mini EV|13990|26|citycar
+binguo|Wuling Binguo|18990|37.9|hatch
+binguos|Wuling Binguo S|22990|41.9|hatch
+bz4x|Toyota bZ4X|?|?|suv
+evitara|Suzuki e Vitara|?|?|suv
+riddara55|Riddara RD6 Eco 55 (pickup)|29990|55|pickup

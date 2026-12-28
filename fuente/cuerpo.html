@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>¿Eléctrico o nafta?</title>
+<meta name="claude:search" content="Calculadora interactiva para Uruguay que compara comprar un auto eléctrico o uno a nafta: en cuánto tiempo se paga la diferencia y cuál sale más barato en total. Se elige cada auto entre más de 200 o se carga a mano, 0 km o usado, con su precio, los km por mes, dónde se carga y cómo se paga. Portada oscura de vidrio en 3D, cuánto valdrá cada auto y cuánto te queda al venderlo, gráfico de gasto acumulado, desglose de costos y tabla de fuentes.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header id="portada">
+ <div id="quieta">
+  <p class="ante">Uruguay, diciembre de 2026</p>
+  <h1 id="hTit">¿Eléctrico o nafta?</h1>
+  <p class="baja" id="hBaja"></p>
+  <p class="autosq" id="hAutos"></p>
+  <p class="ir"><a class="pildora" href="#cuenta">Hacer mi cuenta</a><a class="flecha" href="#fuentes">De dónde salen los números</a></p>
+ </div>
+ <div id="vidrio"></div>
+</header>
+
+<div id="vista">
+<div class="tope" id="tope"><div id="volver"></div><p id="vivo" aria-live="polite"></p><span class="dos" role="radiogroup" aria-label="Moneda para mostrar los montos"><label><input type="radio" name="ver" id="verUSD" value="USD" checked>Dólares</label><label><input type="radio" name="ver" id="verUYU" value="UYU">Pesos</label></span></div>
+<main class="b" id="cuenta">
+<section class="res">
+ <h2 class="grande" id="titular" tabindex="-1">Calculando…</h2>
+ <p class="baja" id="baja"></p>
+ <p class="nota" id="baja2"></p>
+</section>
+
+<section class="dupla" aria-label="Los autos que comparás">
+ <div class="vid auto" id="auto_ev" style="--c:var(--ev)"></div>
+ <div class="vid auto" id="auto_na" style="--c:var(--na)"></div>
+</section>
+<section class="vid" id="mes">
+ <h2>Cuánto gastás por mes</h2>
+ <p class="texto" id="mesTxt"></p>
+ <div class="queda" id="porMes"></div>
+ <p class="nota" id="mesNota"></p>
+</section>
+<section class="vid" id="patrimonio">
+ <h2 id="hPat">Lo que te queda si lo vendés</h2>
+ <p class="texto" id="patTxt"></p>
+ <div class="queda" id="queda"></div>
+ <p class="aparte" id="quedaAparte"></p>
+ <h3 class="patGraf">Cuánto va valiendo cada auto</h3>
+ <div id="valores" class="scroll"></div>
+ <p class="nota" id="patNota"></p>
+</section>
+<section class="vid">
+ <h3 id="hpar">Comparaciones rápidas, 0 km</h3>
+ <div class="pares" id="pares" role="group" aria-labelledby="hpar"></div>
+</section>
+
+<section class="caso">
+ <div class="vid">
+  <div class="cab"><h2>Cómo lo usás</h2><button class="btn" id="reset" type="button">Restablecer todo</button></div>
+  <div class="esc" id="escenarios" role="group" aria-label="Cuánto lo usás"></div>
+  <p class="nota">Lo que no sabemos de vos está puesto como supuesto. Cambialo y todo se recalcula.</p>
+  <div id="gUso"></div>
+  <div class="grupo"><h3>¿Dónde lo vas a cargar?</h3><div id="gCarga"></div></div>
+  <div class="grupo"><h3>¿Cómo lo pagás?</h3><div class="pagos" id="gPago"></div></div>
+  <div class="grupo"><h3>Ajustes avanzados</h3><div id="avanzado"></div></div>
+ </div>
+ <div class="fijo vid">
+  <h2>Cuánto llevás gastado</h2>
+  <div class="cab"><span class="dos" role="radiogroup" aria-label="Qué muestra el gráfico"><label><input type="radio" name="vista" id="vistaSin" value="sin" checked>Sin la reventa</label><label><input type="radio" name="vista" id="vistaCon" value="con">Contando la reventa</label></span><button class="btn" type="button" id="carrera">Ver de nuevo</button></div>
+  <p class="leys"><span class="ley" style="--c:var(--ev)" id="leyEv"></span><span class="ley" style="--c:var(--na)" id="leyNa"></span></p>
+  <div id="graf"></div>
+  <p class="nota" id="notaGraf"></p>
+  <div class="cifras" id="cifras"></div>
+  <div id="avisos"></div>
+  <details><summary>Ver los números año por año</summary><div class="adentro scroll"><table id="tablaAnios" class="num"></table></div></details>
+ </div>
+</section>
+
+<section class="vid">
+ <h2 id="hDes">En qué se va la plata</h2>
+ <div class="des" id="desglose"></div>
+ <div class="prest" id="prestamo" hidden></div>
+</section>
+
+<section class="vid">
+ <h2 id="hSen">Qué cambia más el resultado</h2>
+ <p class="nota">Movemos una sola cosa por vez y dejamos el resto como está en tu caso. La línea muestra en cuánto tiempo se paga el eléctrico. La raya vertical es tu caso.</p>
+ <div class="sen" id="sensibilidad"></div>
+</section>
+
+<section class="vid" id="fuentes">
+ <h2>De dónde salen los números</h2>
+ <p class="texto">Buscamos estos datos el 27/12/2026 y volvimos a abrir las fuentes de los más importantes. Donde no se pudo confirmar, lo decimos. «Oficial» viene de un organismo, UTE o un banco. «De mercado» viene de prensa, listas de precios o comercios. «Estimado» es un cálculo o un supuesto nuestro.</p>
+ <div class="chips" id="filtro" role="group" aria-label="Filtrar datos"></div>
+ <div id="tfuentes"></div>
+</section>
+
+<section class="vid">
+ <h2>Cómo hacemos la cuenta</h2>
+ <div class="form">
+  <div><h3>Cuándo se paga</h3><p>Sumamos, mes a mes, todo lo que gastás con cada auto. El eléctrico «se paga» el primer mes en que su total queda por debajo del naftero y ya no vuelve a pasarlo en los años que elegiste.</p></div>
+  <div><h3>Total</h3><p>Compra + préstamo + energía + patente + seguro + mantenimiento + cargador + gastos de compra − lo que te dan al venderlo.</p></div>
+  <div><h3>Gasto por mes</h3><p>Energía + seguro + patente + mantenimiento de todos los años, dividido por la cantidad de meses. Si hay préstamo, sumamos la primera cuota. El precio del auto, el cargador y los gastos de compra van aparte.</p></div>
+  <div><h3>Lo que te queda al venderlo</h3><p>Lo que te dan por el auto ese año − la deuda que falte pagar. Lo que gastaste de menos con uno de los dos se muestra aparte y no se suma.</p></div>
+  <div><h3>Contando la reventa</h3><p>Es como si vendieras los dos autos ese mes: gastado hasta ahí + deuda que falte pagar − valor de venta.</p></div>
+  <div><h3>Energía del eléctrico</h3><p>Km ÷ 100 × consumo ÷ (1 − lo que se pierde al cargar) × precio del kWh. En casa sumamos los $&nbsp;163 por mes que cuesta de más el cargo fijo de la tarifa horaria.</p></div>
+  <div><h3>Nafta</h3><p>Km ÷ 100 × consumo × precio del litro. El consumo mezcla ciudad y ruta según tu porcentaje.</p></div>
+  <div><h3>Cuota del préstamo</h3><p>Cuota fija. La tasa que publican los bancos es efectiva anual (TEA). La pasamos a mensual, (1 + TEA) elevado a 1/12 − 1, y le sumamos el IVA de 22% a los intereses.</p></div>
+  <div><h3>Sin contar dos veces</h3><p>Con préstamo no sumamos el precio y además las cuotas. Contamos la entrega y las cuotas. En el desglose separamos qué parte es el auto y qué parte es el costo de financiar.</p></div>
+  <div><h3>Pesos, dólares y UI</h3><p>Todo se compara en dólares del mes en que se paga. La nafta, la luz y las cuotas en pesos o UI se pasan con el dólar esperado para ese mes. Los montos en pesos de esta página usan el dólar de hoy.</p></div>
+  <div><h3>Patente</h3><p>Precio de lista sin IVA × porcentaje × 0,80 por pagar al contado. El naftero 0 km paga 5% el primer año y después 4,5% de lo que vale. El eléctrico 0 km paga 3, 4 o 5% según su precio, siempre sobre el valor de compra. Suponemos que lo empadronás en 2027.</p></div>
+  <div><h3>Precio sugerido de un usado</h3><p>Precio 0 km × lo que conserva un auto de esa edad ÷ 0,93. Ese 0,93 es el regateo: se paga más de lo que después te dan. Es una guía. Poné el precio del aviso que estés mirando.</p></div>
+  <div><h3>Patente de un usado</h3><p>El naftero paga 4,5% de lo que vale cada año. El eléctrico empadronado hasta 2025 paga 2,25%. Al de 1 año lo tomamos como empadronado en 2026: paga 3% de su precio 0 km sin IVA. El mínimo es $&nbsp;8.770 por año, antes del descuento.</p></div>
+  <div><h3>Comprar y mantener un usado</h3><p>Sumamos escribano (2% más IVA, con mínimos), trámites, una revisión mecánica y, en el eléctrico, un informe de batería. El service sale más caro cuando el auto pasa los 80.000 km y los 160.000 km. No sumamos roturas grandes.</p></div>
+  <div><h3>Autonomía</h3><p>Batería ÷ consumo × 100. A un usado le descontamos 2,3% de batería por año.</p></div>
+  <div><h3>Lo que dejamos quieto</h3><p>Seguro, service y cubiertas van en dólares y sin aumentos. Patente y seguro se reparten por mes. No contamos lo que rendiría esa plata si la invirtieras.</p></div>
+ </div>
+
+</section>
+<footer><p>Es una estimación para ayudarte a decidir, no una cotización. Antes de comprar, pedí el precio final, la tasa del préstamo, el seguro y la instalación del cargador. Dólar usado: $&nbsp;<span id="pieTc"></span>.</p></footer>
+</main>
+<div class="barra" id="barra" aria-hidden="true"><span id="barraTxt"></span></div>
+</div>
+
+<dialog id="elegir" aria-labelledby="eTit">
+ <div class="eCab"><h2 id="eTit"></h2><button class="btn" type="button" id="eCerrar">Cerrar</button></div>
+ <label class="caja" for="eBusca"><input type="search" id="eBusca" placeholder="Buscar marca o modelo" autocomplete="off" aria-label="Buscar marca o modelo"></label>
+ <button type="button" class="otro" data-auto-id="otro"><b>Otro auto: lo cargo yo</b><span>Poné el nombre, el precio y el consumo</span></button>
+ <span class="dos" role="radiogroup" aria-label="Ordenar la lista"><label><input type="radio" name="orden" id="ordTam" value="tam" checked>Por tamaño</label><label><input type="radio" name="orden" id="ordPrecio" value="precio">Más baratos</label><label><input type="radio" name="orden" id="ordMarca" value="marca">Por marca</label></span>
+ <p class="nota" id="eCuantos" aria-live="polite"></p>
+ <div id="eLista"></div>
+</dialog>
+<script src="datos.js"></script>
+<script src="motor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
